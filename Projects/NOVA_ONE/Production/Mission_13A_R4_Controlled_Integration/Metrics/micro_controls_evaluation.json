@@ -1,0 +1,65 @@
+{
+  "SHOT_02_D7": {
+    "M13A_Ref": {
+      "tip": {
+        "pixels": 63519,
+        "mean": 190.81,
+        "median": 215.7,
+        "p90": 236.26,
+        "max": 255.0
+      },
+      "body": {
+        "pixels": 184954,
+        "mean": 132.4,
+        "median": 163.58,
+        "p90": 214.74,
+        "max": 255.0
+      }
+    },
+    "R2_Proto": {
+      "tip": {
+        "pixels": 63519,
+        "mean": 195.41,
+        "median": 220.11,
+        "p90": 237.0,
+        "max": 255.0
+      },
+      "body": {
+        "pixels": 184954,
+        "mean": 139.04,
+        "median": 174.28,
+        "p90": 218.44,
+        "max": 255.0
+      }
+    },
+    "R4_D7": {
+      "tip": {
+        "pixels": 63519,
+        "mean": 170.13,
+        "median": 189.33,
+        "p90": 216.11,
+        "max": 255.0
+      },
+      "body": {
+        "pixels": 184954,
+        "mean": 140.03,
+        "median": 163.7,
+        "p90": 207.63,
+        "max": 255.0
+      },
+      "bg_0B0C0F_max_err": 0
+    },
+    "D7_pass": true
+  },
+  "SHOT_05_D8": {
+    "earbud_xmax_px": 837,
+    "fade_x0_px": 854.4,
+    "fade_x1_px": 960.0,
+    "earbud_clipped_px": 0,
+    "logo_zone_max_alpha_raw_1200mm": 115,
+    "logo_zone_max_alpha_faded": 0,
+    "contact_shadow_max_alpha": 255,
+    "bg_pure_EAE4DC_max_err": 0,
+    "D8_pass": true
+  }
+}

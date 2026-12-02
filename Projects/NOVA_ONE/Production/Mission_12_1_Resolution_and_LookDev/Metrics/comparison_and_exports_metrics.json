@@ -1,0 +1,125 @@
+{
+  "shot05_comp_12f_s": 1.408,
+  "comparison_720p_up_vs_1080p": {
+    "SHOT_02_f09": {
+      "mae_rgb_0_255": 0.588,
+      "psnr_db": 40.54,
+      "crop_box": [
+        760,
+        180,
+        1220,
+        620
+      ],
+      "laplacian_var_720_upscaled": 54.43,
+      "laplacian_var_1080_native": 160.44,
+      "detail_ratio_1080_vs_720up": 2.948
+    },
+    "SHOT_05_f14_product_shadow": {
+      "mae_rgb_0_255": 0.544,
+      "psnr_db": 42.94,
+      "crop_box": [
+        220,
+        130,
+        880,
+        960
+      ],
+      "laplacian_var_720_upscaled": 15.18,
+      "laplacian_var_1080_native": 35.76,
+      "detail_ratio_1080_vs_720up": 2.355
+    },
+    "SHOT_05_f14_typo_wave": {
+      "mae_rgb_0_255": 0.544,
+      "psnr_db": 42.94,
+      "crop_box": [
+        920,
+        400,
+        1820,
+        680
+      ],
+      "laplacian_var_720_upscaled": 198.73,
+      "laplacian_var_1080_native": 516.79,
+      "detail_ratio_1080_vs_720up": 2.6
+    }
+  },
+  "audio": {
+    "status": "PROVISOIRE (non fig\u00e9 avant montage 13 s)",
+    "target_lufs": -14.0,
+    "measured_post_lufs": -13.9,
+    "measured_post_peak_dbfs": -4.0
+  },
+  "exports": {
+    "SHOT_02_Cycles_1080p_6f": {
+      "export_s": 0.161,
+      "ffprobe": {
+        "file": "SHOT_02_Cycles_1080p_6f.mp4",
+        "size_bytes": 69995,
+        "duration_s": 0.25,
+        "overall_bitrate_bps": 2239840,
+        "video_codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "nb_frames": 6,
+        "pix_fmt": "yuv420p",
+        "audio_codec": null,
+        "sample_rate": null,
+        "channels": null
+      }
+    },
+    "SHOT_05_Cycles_1080p_12f": {
+      "export_s": 0.188,
+      "ffprobe": {
+        "file": "SHOT_05_Cycles_1080p_12f.mp4",
+        "size_bytes": 91632,
+        "duration_s": 0.5,
+        "overall_bitrate_bps": 1466112,
+        "video_codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "nb_frames": 12,
+        "pix_fmt": "yuv420p",
+        "audio_codec": null,
+        "sample_rate": null,
+        "channels": null
+      }
+    },
+    "Comparison_720p_vs_1080p_SplitScreen_1080p": {
+      "export_s": 0.381,
+      "ffprobe": {
+        "file": "Comparison_720p_vs_1080p_SplitScreen_1080p.mp4",
+        "size_bytes": 251323,
+        "duration_s": 0.75,
+        "overall_bitrate_bps": 2680778,
+        "video_codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "nb_frames": 18,
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2
+      }
+    },
+    "LookDev_Final_Review_Animated_1080p": {
+      "export_s": 0.905,
+      "ffprobe": {
+        "file": "LookDev_Final_Review_Animated_1080p.mp4",
+        "size_bytes": 413416,
+        "duration_s": 1.5,
+        "overall_bitrate_bps": 2204885,
+        "video_codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": "24/1",
+        "nb_frames": 36,
+        "pix_fmt": "yuv420p",
+        "audio_codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2
+      }
+    }
+  },
+  "peak_rss_mb": 692.81
+}

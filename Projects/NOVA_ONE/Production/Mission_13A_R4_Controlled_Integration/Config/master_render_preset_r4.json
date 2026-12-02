@@ -1,0 +1,370 @@
+{
+  "schema_version": "2.0.0-r4",
+  "project": "NOVA_ONE",
+  "title": "Threshold of Silence",
+  "art_direction": "Sculpted Acoustic Studio (C_Revised + R4 Arbitrated)",
+  "blender_target_version": "5.1.0",
+  "source_model_readonly": "Projects/NOVA_ONE/Greybox_v006_A2_Sculptural_Study/Blender/NOVA_ONE_v006_Variant_B.blend",
+  "r4_arbitrations": {
+    "D1_transition_04b_to_05": "Direct Split-Wipe f247..f256 (0 black frame)",
+    "D2_transition_02_to_03": "Acoustic Aperture Reveal f120..f123 (cue ring 0.165H at f119)",
+    "D3_dark_bg_rgba": "#0B0C0F (AgX-calibrated dark compositing background for SHOT_01 & SHOT_02 RGBA)",
+    "D4_shot04b_dof_fstop": 9.0,
+    "D5_light_shots_world_strength": 0.62,
+    "D6_waves_palette": "D1_sober (#C98A54 + #B5ABA0/#7A726A, staggered +5f, strictly behind product)",
+    "D7_shot02_silicone_fix": "Local lighting adjustment on SHOT_02 only; DA_Smoked_Silicone_v2 untouched",
+    "D8_shot05_shadow_floor": "Shadow_Floor 1200mm + FFmpeg horizontal cosine alpha fade (0.445W..0.500W)",
+    "editorial_tagline": "Sound, sculpted. (kept)",
+    "editorial_anti_banding_grain": "deferred (false in R4)"
+  },
+  "global": {
+    "fps": 24,
+    "fps_base": 1.0,
+    "total_frames": 312,
+    "duration_s": 13.0,
+    "aspect_ratio": "16:9",
+    "color_management": {
+      "display_device": "sRGB",
+      "view_transform": "AgX",
+      "look": "AgX - Medium High Contrast",
+      "exposure": 0.0,
+      "gamma": 1.0
+    },
+    "image_settings": {
+      "file_format": "PNG",
+      "color_depth": "8"
+    },
+    "cycles": {
+      "device": "GPU",
+      "compute_device_type": "METAL",
+      "samples": 48,
+      "use_adaptive_sampling": true,
+      "adaptive_threshold": 0.02,
+      "use_denoising": true,
+      "denoiser": "OPENIMAGEDENOISE",
+      "max_bounces": 4,
+      "diffuse_bounces": 2,
+      "glossy_bounces": 2
+    },
+    "eevee": {
+      "taa_render_samples": 32,
+      "use_raytracing": true,
+      "use_shadows": true
+    },
+    "compositing": {
+      "dark_bg_comp_hex": "#0B0C0F",
+      "blade_dark_hex": "#16181C",
+      "light_bg_hex": "#EAE4DC",
+      "accent_hex": "#C98A54",
+      "stone_ring_light_hex": "#B5ABA0",
+      "stone_ring_dark_hex": "#7A726A",
+      "ink_hex": "#1A1C20",
+      "waves_stagger_frames": 5,
+      "transition_a1": {
+        "wipe_start": 247,
+        "wipe_end": 256,
+        "pivot_frame": 252,
+        "blade_width_540p_px": 14,
+        "accent_width_540p_px": 2,
+        "blade_width_1080p_px": 28,
+        "accent_width_1080p_px": 4
+      },
+      "transition_a2": {
+        "cue_start": 116,
+        "cue_end": 119,
+        "reveal_start": 120,
+        "reveal_end": 123,
+        "center_norm": [0.5, 0.44],
+        "cue_start_r_norm_h": 0.32,
+        "match_r_norm_h": 0.165,
+        "reveal_end_r_norm_h": 1.25,
+        "soft_w_540p_px": 18.0,
+        "soft_w_1080p_px": 36.0
+      },
+      "video_codec": "libx264",
+      "crf": 18,
+      "preset": "medium",
+      "pix_fmt": "yuv420p",
+      "audio_codec": "aac",
+      "audio_bitrate": "192k",
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_target_lufs": -14.0,
+      "audio_max_peak_dbfs": -1.0,
+      "anti_banding_grain_cycles_1080p": false,
+      "anti_banding_grain_eevee_preview": false,
+      "anti_banding_grain_status": "REPORTÉ (décision humaine : ne pas activer en R4)"
+    }
+  },
+  "profiles": {
+    "master_cycles_1080p": {
+      "engine_family": "CYCLES",
+      "resolution": [1920, 1080],
+      "resolution_percentage": 100,
+      "samples": 48,
+      "baked_default": true,
+      "description": "Profil maître R4 (Cycles Metal 1080p, 48 spp + OIDN + AgX Medium High Contrast)."
+    },
+    "preview_eevee_540p": {
+      "engine_family": "EEVEE",
+      "resolution": [960, 540],
+      "resolution_percentage": 100,
+      "samples": 32,
+      "baked_default": false,
+      "description": "Profil de prévisualisation rapide EEVEE 540p R4 (312 frames)."
+    }
+  },
+  "shots_order": ["SHOT_01", "SHOT_02", "SHOT_03", "SHOT_04B", "SHOT_05"],
+  "shots": {
+    "SHOT_01": {
+      "blend_file": "Scenes/NOVA_ONE_SHOT_01_r4.blend",
+      "global_start": 0,
+      "global_end": 59,
+      "frame_count": 60,
+      "global_offset": 0,
+      "local_start": 0,
+      "local_end": 59,
+      "duration_s": 2.5,
+      "world_hex": "#16181C",
+      "world_strength": 0.55,
+      "comp_bg_hex": "#0B0C0F",
+      "visible_earbuds": ["R"],
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "ORTHO",
+        "ortho_scale_start_mm": 85.1,
+        "ortho_scale_end_mm": 80.0,
+        "dof_use": false,
+        "dof_aperture_fstop": 2.8
+      },
+      "per_profile_overrides": {
+        "CYCLES": {
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "hide_shadow_catcher_in_render": false,
+          "compositing_order": ["bg:#0B0C0F", "2d:SHOT_01_2d", "3d:SHOT_01"]
+        },
+        "EEVEE": {
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "hide_shadow_catcher_in_render": false,
+          "compositing_order": ["bg:#0B0C0F", "2d:SHOT_01_2d", "3d:SHOT_01"]
+        }
+      },
+      "has_2d_overlay": true,
+      "has_2d_mask": false,
+      "static_hold_global_ranges": [[42, 59]],
+      "milestones": {
+        "rim_awakening_end_global": 18,
+        "key_awakening_end_global": 26,
+        "scale_and_waves_end_global": 42,
+        "hold_start_global": 42
+      }
+    },
+    "SHOT_02": {
+      "blend_file": "Scenes/NOVA_ONE_SHOT_02_r4.blend",
+      "global_start": 60,
+      "global_end": 119,
+      "frame_count": 60,
+      "global_offset": 60,
+      "local_start": 0,
+      "local_end": 59,
+      "duration_s": 2.5,
+      "world_hex": "#16181C",
+      "world_strength": 0.55,
+      "comp_bg_hex": "#0B0C0F",
+      "visible_earbuds": ["R"],
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "PERSP",
+        "lens_mm": 85.0,
+        "dof_use": false,
+        "dof_aperture_fstop": 2.8
+      },
+      "per_profile_overrides": {
+        "CYCLES": {
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "hide_shadow_catcher_in_render": false,
+          "compositing_order": ["bg:#0B0C0F", "2d:SHOT_02_2d", "3d:SHOT_02"]
+        },
+        "EEVEE": {
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "hide_shadow_catcher_in_render": false,
+          "compositing_order": ["bg:#0B0C0F", "2d:SHOT_02_2d", "3d:SHOT_02"]
+        }
+      },
+      "has_2d_overlay": true,
+      "has_2d_mask": false,
+      "static_hold_global_ranges": [],
+      "milestones": {
+        "match_cut_cue_start_global": 116,
+        "match_cut_cut_global": 120
+      }
+    },
+    "SHOT_03": {
+      "blend_file": "Scenes/NOVA_ONE_SHOT_03_r4.blend",
+      "global_start": 120,
+      "global_end": 191,
+      "frame_count": 72,
+      "global_offset": 120,
+      "local_start": 0,
+      "local_end": 71,
+      "duration_s": 3.0,
+      "world_hex": "#EAE4DC",
+      "world_strength": 0.62,
+      "comp_bg_hex": "#EAE4DC",
+      "visible_earbuds": ["L", "R"],
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "ORTHO",
+        "ortho_scale_mm": 118.0,
+        "dof_use": false,
+        "dof_aperture_fstop": 2.8
+      },
+      "per_profile_overrides": {
+        "CYCLES": {
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "hide_shadow_catcher_in_render": false,
+          "compositing_order": ["bg:#EAE4DC", "2d:SHOT_03_2d", "3d:SHOT_03", "aperture:SHOT_03_ap"]
+        },
+        "EEVEE": {
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "hide_shadow_catcher_in_render": false,
+          "compositing_order": ["bg:#EAE4DC", "2d:SHOT_03_2d", "3d:SHOT_03", "aperture:SHOT_03_ap"]
+        }
+      },
+      "has_2d_overlay": true,
+      "has_2d_mask": false,
+      "has_aperture_overlay": true,
+      "static_hold_global_ranges": [[156, 191]],
+      "milestones": {
+        "match_cut_entry_global": 120,
+        "aperture_reveal_end_global": 123,
+        "text_fade_start_global": 134,
+        "text_fade_end_global": 154,
+        "stereo_split_end_global": 156,
+        "waves_end_global": 170
+      }
+    },
+    "SHOT_04B": {
+      "blend_file": "Scenes/NOVA_ONE_SHOT_04B_r4.blend",
+      "global_start": 192,
+      "global_end": 251,
+      "frame_count": 60,
+      "global_offset": 192,
+      "local_start": 0,
+      "local_end": 59,
+      "duration_s": 2.5,
+      "world_hex": "#EAE4DC",
+      "world_strength": 0.62,
+      "comp_bg_hex": "#EAE4DC",
+      "visible_earbuds": ["L", "R"],
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "PERSP",
+        "lens_mm": 85.0,
+        "dof_use": true,
+        "dof_aperture_fstop": 9.0,
+        "focus_target_back_mm": [-16.5, -2.0, 28.0],
+        "focus_target_front_mm": [16.5, -2.0, 28.0]
+      },
+      "per_profile_overrides": {
+        "CYCLES": {
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "hide_shadow_catcher_in_render": false,
+          "compositing_order": ["bg:#EAE4DC", "2d:SHOT_04B_2d", "3d:SHOT_04B"]
+        },
+        "EEVEE": {
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "hide_shadow_catcher_in_render": false,
+          "compositing_order": ["bg:#EAE4DC", "2d:SHOT_04B_2d", "3d:SHOT_04B"]
+        }
+      },
+      "has_2d_overlay": true,
+      "has_2d_mask": false,
+      "static_hold_global_ranges": [[228, 251]],
+      "milestones": {
+        "rack_focus_start_global": 198,
+        "rack_focus_end_global": 228,
+        "split_wipe_start_global": 247
+      }
+    },
+    "SHOT_05": {
+      "blend_file": "Scenes/NOVA_ONE_SHOT_05_r4.blend",
+      "global_start": 252,
+      "global_end": 311,
+      "frame_count": 60,
+      "global_offset": 252,
+      "local_start": 0,
+      "local_end": 59,
+      "duration_s": 2.5,
+      "world_hex": "#EAE4DC",
+      "world_strength": 0.62,
+      "comp_bg_hex": "#EAE4DC",
+      "visible_earbuds": ["R"],
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "PERSP",
+        "lens_mm": 85.0,
+        "dof_use": false,
+        "dof_aperture_fstop": 2.8
+      },
+      "per_profile_overrides": {
+        "CYCLES": {
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "shadow_catcher_object": "Shadow_Floor",
+          "is_shadow_catcher": true,
+          "hide_shadow_catcher_in_render": false,
+          "shadow_alpha_fade": {
+            "enabled": true,
+            "x0_norm": 0.445,
+            "x1_norm": 0.500
+          },
+          "compositing_order": ["bg:#EAE4DC", "2d:SHOT_05_2d", "3d_fade:SHOT_05"]
+        },
+        "EEVEE": {
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "shadow_catcher_object": "Shadow_Floor",
+          "is_shadow_catcher": false,
+          "hide_shadow_catcher_in_render": true,
+          "shadow_alpha_fade": {
+            "enabled": false
+          },
+          "compositing_order": ["bg:#EAE4DC", "2d:SHOT_05_2d", "3d:SHOT_05"]
+        }
+      },
+      "has_2d_overlay": true,
+      "has_2d_mask": false,
+      "static_hold_global_ranges": [[272, 311]],
+      "milestones": {
+        "split_wipe_pivot_global": 252,
+        "split_wipe_end_global": 256,
+        "settle_end_global": 272
+      }
+    }
+  }
+}

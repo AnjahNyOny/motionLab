@@ -1,0 +1,125 @@
+{
+  "blender_version": "5.1.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "bm1_anim_shot02": {
+    "Cycles_Metal": {
+      "config": {
+        "requested": "CYCLES",
+        "samples": 32,
+        "res": [
+          960,
+          540
+        ],
+        "transparent": false,
+        "engine_id": "CYCLES",
+        "device": "METAL (Apple M1 (GPU - 7 cores))"
+      },
+      "frames_rendered": 12,
+      "first_frame_s": 6.072,
+      "subsequent_avg_s": 3.044,
+      "total_12f_s": 39.559,
+      "proj_60f_540p_s": 185.7,
+      "proj_312f_540p_min": 15.88,
+      "single_1080p_s": 13.533,
+      "proj_312f_1080p_min": 70.37,
+      "frame_times_s": [
+        6.072,
+        4.166,
+        3.319,
+        3.61,
+        3.787,
+        3.016,
+        2.454,
+        2.666,
+        2.667,
+        2.556,
+        2.812,
+        2.434
+      ],
+      "peak_rss_mb": 1643.34
+    },
+    "EEVEE_Next": {
+      "config": {
+        "requested": "EEVEE",
+        "samples": 32,
+        "res": [
+          960,
+          540
+        ],
+        "transparent": false,
+        "engine_id": "BLENDER_EEVEE",
+        "device": "Metal/GPU (EEVEE)"
+      },
+      "frames_rendered": 12,
+      "first_frame_s": 2.505,
+      "subsequent_avg_s": 0.546,
+      "total_12f_s": 8.508,
+      "proj_60f_540p_s": 34.7,
+      "proj_312f_540p_min": 2.87,
+      "single_1080p_s": 1.908,
+      "proj_312f_1080p_min": 9.92,
+      "frame_times_s": [
+        2.505,
+        0.582,
+        0.757,
+        0.548,
+        0.527,
+        0.489,
+        0.548,
+        0.515,
+        0.513,
+        0.507,
+        0.518,
+        0.499
+      ],
+      "peak_rss_mb": 2203.3
+    }
+  },
+  "bm2_lookdev": {
+    "Cycles_Metal": {
+      "shot05_sol1_2": {
+        "beauty_540p_s": 4.658,
+        "alpha_540p_s": 9.306,
+        "beauty_1080p_s": 17.957,
+        "eevee_shadow_catcher_native": true
+      },
+      "shot04B_dof": {
+        "focus_front_540p_s": 3.575,
+        "focus_back_540p_s": 3.072,
+        "dof_fstop": 2.8
+      },
+      "peak_rss_mb": 2203.3
+    },
+    "EEVEE_Next": {
+      "shot05_sol1_2": {
+        "beauty_540p_s": 0.792,
+        "alpha_540p_s": 0.504,
+        "beauty_1080p_s": 5.041,
+        "eevee_shadow_catcher_native": false
+      },
+      "shot04B_dof": {
+        "focus_front_540p_s": 2.041,
+        "focus_back_540p_s": 0.877,
+        "dof_fstop": 2.8
+      },
+      "peak_rss_mb": 2203.3
+    }
+  },
+  "bm2_exp_4A_v007": {
+    "Cycles_Metal": {
+      "engine": "CYCLES",
+      "render_540p_s": 3.808,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Tests/Mission_11_Benchmarks/Outputs/BM2_Blender_LookDev/Exp_4A_v007/exp_4A_v007_cycles_540p.png",
+      "peak_rss_mb": 2203.3
+    },
+    "EEVEE_Next": {
+      "engine": "EEVEE",
+      "render_540p_s": 0.924,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Tests/Mission_11_Benchmarks/Outputs/BM2_Blender_LookDev/Exp_4A_v007/exp_4A_v007_eevee_540p.png",
+      "peak_rss_mb": 2203.3
+    }
+  },
+  "total_script_s": 116.54,
+  "overall_peak_rss_mb": 2203.3
+}

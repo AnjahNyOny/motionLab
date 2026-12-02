@@ -1,0 +1,128 @@
+{
+  "family": "C1C2",
+  "blender_version": "5.1.0",
+  "total_wall_s": 59.943,
+  "overall_peak_rss_mb": 2593.22,
+  "renders": [
+    {
+      "label": "C1_Ref_Cycles_f000",
+      "local_frame": 0,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/Cycles_1080p/Family_C1_SHOT01/SHOT_01_Ref_f000.png",
+      "render_s": 9.59,
+      "size_kb": 1692.53,
+      "peak_rss_mb": 2134.47,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "C1_Ref_Cycles_f042",
+      "local_frame": 42,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/Cycles_1080p/Family_C1_SHOT01/SHOT_01_Ref_f042.png",
+      "render_s": 9.942,
+      "size_kb": 1698.76,
+      "peak_rss_mb": 2134.47,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "C1_Proto_EEVEE_f000",
+      "local_frame": 0,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/EEVEE_540p/SHOT_01_proto/SHOT_01_f000.png",
+      "render_s": 1.193,
+      "size_kb": 188.22,
+      "peak_rss_mb": 2134.47,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "C1_Proto_EEVEE_f006",
+      "local_frame": 6,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/EEVEE_540p/SHOT_01_proto/SHOT_01_f006.png",
+      "render_s": 0.548,
+      "size_kb": 193.54,
+      "peak_rss_mb": 2134.47,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "C1_Proto_EEVEE_f015",
+      "local_frame": 15,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/EEVEE_540p/SHOT_01_proto/SHOT_01_f015.png",
+      "render_s": 0.489,
+      "size_kb": 204.89,
+      "peak_rss_mb": 2134.47,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "C1_Proto_EEVEE_f042",
+      "local_frame": 42,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/EEVEE_540p/SHOT_01_proto/SHOT_01_f042.png",
+      "render_s": 0.467,
+      "size_kb": 215.68,
+      "peak_rss_mb": 2134.47,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "C1_Proto_Cycles_f000",
+      "local_frame": 0,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/Cycles_1080p/Family_C1_SHOT01/SHOT_01_Proto_f000.png",
+      "render_s": 9.193,
+      "size_kb": 741.74,
+      "peak_rss_mb": 2134.47,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "C1_Proto_Cycles_f042",
+      "local_frame": 42,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/Cycles_1080p/Family_C1_SHOT01/SHOT_01_Proto_f042.png",
+      "render_s": 8.924,
+      "size_kb": 821.69,
+      "peak_rss_mb": 2279.48,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "C2_Ref_Cycles_f090",
+      "local_frame": 30,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/Cycles_1080p/Family_C2_SHOT02/SHOT_02_Ref_f090.png",
+      "render_s": 9.367,
+      "size_kb": 1691.04,
+      "peak_rss_mb": 2447.92,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "C2_Proto_Cycles_f090",
+      "local_frame": 30,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/Cycles_1080p/Family_C2_SHOT02/SHOT_02_Proto_f090.png",
+      "render_s": 8.915,
+      "size_kb": 881.71,
+      "peak_rss_mb": 2593.22,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "C2_Proto_EEVEE_f060",
+      "local_frame": 0,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/EEVEE_540p/SHOT_02_proto/SHOT_02_f060.png",
+      "render_s": 0.703,
+      "size_kb": 231.72,
+      "peak_rss_mb": 2593.22,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "C2_Proto_EEVEE_f090",
+      "local_frame": 30,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/EEVEE_540p/SHOT_02_proto/SHOT_02_f090.png",
+      "render_s": 0.487,
+      "size_kb": 238.96,
+      "peak_rss_mb": 2593.22,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    }
+  ]
+}

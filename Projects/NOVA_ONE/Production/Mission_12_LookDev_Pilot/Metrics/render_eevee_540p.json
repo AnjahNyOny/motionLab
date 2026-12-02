@@ -1,0 +1,131 @@
+{
+  "blender_version": "5.1.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "shots": {
+    "SHOT_02": {
+      "shot": "SHOT_02",
+      "config": {
+        "requested": "EEVEE",
+        "samples": 32,
+        "res": [
+          960,
+          540
+        ],
+        "transparent": false,
+        "engine_id": "BLENDER_EEVEE",
+        "device": "Metal/GPU (EEVEE)"
+      },
+      "nb_frames": 18,
+      "first_frame_s": 1.003,
+      "avg_frame_s": 0.529,
+      "subsequent_avg_s": 0.501,
+      "total_s": 9.528,
+      "total_output_mb": 7.72,
+      "frame_times_s": [
+        1.003,
+        0.495,
+        0.491,
+        0.5,
+        0.497,
+        0.499,
+        0.502,
+        0.498,
+        0.503,
+        0.504,
+        0.503,
+        0.513,
+        0.501,
+        0.503,
+        0.51,
+        0.507,
+        0.507,
+        0.492
+      ],
+      "peak_rss_mb": 401.89
+    },
+    "SHOT_04B": {
+      "shot": "SHOT_04B",
+      "config": {
+        "requested": "EEVEE",
+        "samples": 32,
+        "res": [
+          960,
+          540
+        ],
+        "transparent": true,
+        "engine_id": "BLENDER_EEVEE",
+        "device": "Metal/GPU (EEVEE)"
+      },
+      "nb_frames": 18,
+      "first_frame_s": 0.82,
+      "avg_frame_s": 0.765,
+      "subsequent_avg_s": 0.762,
+      "total_s": 13.772,
+      "total_output_mb": 6.29,
+      "frame_times_s": [
+        0.82,
+        0.782,
+        0.784,
+        0.774,
+        0.783,
+        0.786,
+        0.768,
+        0.757,
+        0.778,
+        0.766,
+        0.761,
+        0.739,
+        0.745,
+        0.745,
+        0.752,
+        0.744,
+        0.739,
+        0.749
+      ],
+      "peak_rss_mb": 427.62
+    },
+    "SHOT_05": {
+      "shot": "SHOT_05",
+      "config": {
+        "requested": "EEVEE",
+        "samples": 32,
+        "res": [
+          960,
+          540
+        ],
+        "transparent": false,
+        "engine_id": "BLENDER_EEVEE",
+        "device": "Metal/GPU (EEVEE)"
+      },
+      "nb_frames": 18,
+      "first_frame_s": 0.803,
+      "avg_frame_s": 0.808,
+      "subsequent_avg_s": 0.808,
+      "total_s": 14.542,
+      "total_output_mb": 7.4,
+      "frame_times_s": [
+        0.803,
+        0.804,
+        0.807,
+        0.806,
+        0.81,
+        0.809,
+        0.814,
+        0.811,
+        0.804,
+        0.805,
+        0.809,
+        0.81,
+        0.809,
+        0.805,
+        0.807,
+        0.812,
+        0.807,
+        0.81
+      ],
+      "peak_rss_mb": 427.62
+    }
+  },
+  "batch_total_s": 37.88,
+  "overall_peak_rss_mb": 427.62
+}

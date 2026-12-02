@@ -1,0 +1,150 @@
+{
+  "mission": "13A-R4",
+  "profile": "preview_eevee_540p",
+  "all_checks_passed": true,
+  "total_3d_frames_found": 312,
+  "expected_total_frames": 312,
+  "shots": {
+    "SHOT_01": {
+      "expected_count": 60,
+      "actual_count": 60,
+      "missing_indices": [],
+      "extra_indices": [],
+      "naming_errors": [],
+      "corrupted": [],
+      "res_errors": [],
+      "mode_errors": [],
+      "blank_errors": [],
+      "render_json_ok": true,
+      "active_mae_median": 0.129,
+      "active_mae_max": 0.522,
+      "hold_mae_max": 0.0,
+      "continuity_anomalies": [],
+      "passed": true
+    },
+    "SHOT_02": {
+      "expected_count": 60,
+      "actual_count": 60,
+      "missing_indices": [],
+      "extra_indices": [],
+      "naming_errors": [],
+      "corrupted": [],
+      "res_errors": [],
+      "mode_errors": [],
+      "blank_errors": [],
+      "render_json_ok": true,
+      "active_mae_median": 0.185,
+      "active_mae_max": 0.49,
+      "hold_mae_max": null,
+      "continuity_anomalies": [],
+      "passed": true
+    },
+    "SHOT_03": {
+      "expected_count": 72,
+      "actual_count": 72,
+      "missing_indices": [],
+      "extra_indices": [],
+      "naming_errors": [],
+      "corrupted": [],
+      "res_errors": [],
+      "mode_errors": [],
+      "blank_errors": [],
+      "render_json_ok": true,
+      "active_mae_median": 1.657,
+      "active_mae_max": 2.176,
+      "hold_mae_max": 0.0,
+      "continuity_anomalies": [],
+      "passed": true
+    },
+    "SHOT_04B": {
+      "expected_count": 60,
+      "actual_count": 60,
+      "missing_indices": [],
+      "extra_indices": [],
+      "naming_errors": [],
+      "corrupted": [],
+      "res_errors": [],
+      "mode_errors": [],
+      "blank_errors": [],
+      "render_json_ok": true,
+      "active_mae_median": 1.1,
+      "active_mae_max": 1.752,
+      "hold_mae_max": 0.003,
+      "continuity_anomalies": [],
+      "passed": true
+    },
+    "SHOT_05": {
+      "expected_count": 60,
+      "actual_count": 60,
+      "missing_indices": [],
+      "extra_indices": [],
+      "naming_errors": [],
+      "corrupted": [],
+      "res_errors": [],
+      "mode_errors": [],
+      "blank_errors": [],
+      "render_json_ok": true,
+      "active_mae_median": 0.787,
+      "active_mae_max": 1.039,
+      "hold_mae_max": 0.0,
+      "continuity_anomalies": [],
+      "passed": true
+    }
+  },
+  "video_ffprobe": {
+    "file": "NOVA_ONE_R4_Full_Preview_EEVEE_540p_24fps.mp4",
+    "size_bytes": 658905,
+    "duration_s": 13.0,
+    "video_codec": "h264",
+    "width": 960,
+    "height": 540,
+    "fps": "24/1",
+    "nb_frames": 312,
+    "nb_read_frames": 312,
+    "pix_fmt": "yuv420p",
+    "audio_codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  "audio_metrics": {
+    "target_lufs": -14.0,
+    "measured_post_lufs": -14.0,
+    "measured_post_peak_dbfs": -4.0,
+    "transients_s": [
+      5.0,
+      8.25,
+      10.5
+    ]
+  },
+  "video_checks_passed": true,
+  "r4_specific_checks": {
+    "D6_wave_over_product_px": {
+      "SHOT_01_f042": 0,
+      "SHOT_02_f119": 0,
+      "SHOT_03_f156": 0,
+      "SHOT_04B_f228": 0,
+      "SHOT_05_f285": 0
+    },
+    "D6_zero_overlap_ok": true,
+    "A1_max_dark_curtain_pct": 1.4,
+    "A1_zero_black_frames_ok": true,
+    "A2_f120_corner_lum": 11.63,
+    "A2_f120_center_lum": 221.25,
+    "A2_f123_corner_lum": 229.0,
+    "A2_aperture_ok": true,
+    "D3_bg_0B0C0F_max_err": {
+      "SHOT_01_f000": 1,
+      "SHOT_02_f090": 1
+    },
+    "D3_bg_ok": true,
+    "SHOT05_eevee_zero_horizon_std": 0.0,
+    "SHOT05_eevee_bg_err": 1,
+    "SHOT05_f285_logo_min_rgb": 18,
+    "SHOT05_motion_f252_f285_mae": 16.817,
+    "SHOT05_eevee_zero_horizon_ok": true
+  },
+  "protected_integrity": {
+    "all_protected_files_intact": true,
+    "checked_count": 13
+  }
+}

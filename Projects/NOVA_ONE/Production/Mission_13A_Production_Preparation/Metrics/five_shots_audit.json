@@ -1,0 +1,944 @@
+{
+  "mission": "13A",
+  "timestamp_utc": "2026-12-02T07:09:47+00:00",
+  "blender_version": "5.1.0",
+  "preset_schema_version": "1.0.0",
+  "summary": {
+    "all_5_scenes_exist": true,
+    "all_presets_passed": true,
+    "timeline_312f_continuous": true,
+    "total_frames_covered": 312,
+    "materials_identical_across_5_shots": true,
+    "shot03_collision_free": true
+  },
+  "shots": {
+    "SHOT_01": {
+      "blend_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Scenes/NOVA_ONE_SHOT_01_prod.blend",
+      "file_size_bytes": 368678,
+      "global_range": [
+        0,
+        59
+      ],
+      "local_range": [
+        0,
+        59
+      ],
+      "frame_count": 60,
+      "native_master_cycles_1080p_check": {
+        "shot_id": "SHOT_01",
+        "profile": "master_cycles_1080p",
+        "passed": true,
+        "discrepancy_count": 0,
+        "discrepancies": [],
+        "snapshot": {
+          "engine": "CYCLES",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "fps": 24,
+          "frame_range_local": [
+            0,
+            59
+          ],
+          "film_transparent": false,
+          "color_mode": "RGB",
+          "color_depth": "8",
+          "view_transform": "AgX",
+          "look": "AgX - Medium High Contrast",
+          "exposure": 0.0,
+          "cycles_samples": 48,
+          "cycles_adaptive_threshold": 0.019999999552965164,
+          "cycles_use_denoising": true,
+          "cycles_denoiser": "OPENIMAGEDENOISE"
+        }
+      },
+      "runtime_preview_eevee_540p_check": {
+        "shot_id": "SHOT_01",
+        "profile": "preview_eevee_540p",
+        "passed": true,
+        "discrepancy_count": 0,
+        "discrepancies": [],
+        "snapshot": {
+          "engine": "BLENDER_EEVEE",
+          "resolution": [
+            960,
+            540
+          ],
+          "fps": 24,
+          "frame_range_local": [
+            0,
+            59
+          ],
+          "film_transparent": false,
+          "color_mode": "RGB",
+          "color_depth": "8",
+          "view_transform": "AgX",
+          "look": "AgX - Medium High Contrast",
+          "exposure": 0.0,
+          "cycles_samples": 48,
+          "cycles_adaptive_threshold": 0.019999999552965164,
+          "cycles_use_denoising": true,
+          "cycles_denoiser": "OPENIMAGEDENOISE"
+        }
+      },
+      "runtime_legacy_cycles_720p_check": {
+        "shot_id": "SHOT_01",
+        "profile": "legacy_cycles_720p",
+        "passed": true,
+        "discrepancy_count": 0,
+        "discrepancies": [],
+        "snapshot": {
+          "engine": "CYCLES",
+          "resolution": [
+            1280,
+            720
+          ],
+          "fps": 24,
+          "frame_range_local": [
+            0,
+            59
+          ],
+          "film_transparent": false,
+          "color_mode": "RGB",
+          "color_depth": "8",
+          "view_transform": "AgX",
+          "look": "AgX - Medium High Contrast",
+          "exposure": 0.0,
+          "cycles_samples": 36,
+          "cycles_adaptive_threshold": 0.019999999552965164,
+          "cycles_use_denoising": true,
+          "cycles_denoiser": "OPENIMAGEDENOISE"
+        }
+      },
+      "materials": {
+        "DA_Warm_Satin_Titanium_v2": {
+          "exists": true,
+          "base_color": [
+            0.65,
+            0.61,
+            0.55,
+            1.0
+          ],
+          "metallic": 0.92,
+          "anisotropic": 0.22,
+          "noise_scale": 4500.0,
+          "noise_detail": 3.0,
+          "noise_roughness": 0.55,
+          "roughness_range": [
+            0.21,
+            0.27
+          ],
+          "bump_strength": 0.04,
+          "bump_distance": 1.2e-05
+        },
+        "DA_Smoked_Silicone_v2": {
+          "exists": true,
+          "base_color": [
+            0.115,
+            0.12,
+            0.132,
+            1.0
+          ],
+          "metallic": 0.0,
+          "anisotropic": 0.0,
+          "roughness": 0.62
+        }
+      },
+      "lights": [
+        {
+          "name": "L_Profile_Fill",
+          "type": "AREA",
+          "energy_w": 0.0197,
+          "color": [
+            0.94,
+            0.94,
+            0.96
+          ],
+          "spread_deg": 100.0,
+          "has_energy_anim": true,
+          "has_obj_anim": false
+        },
+        {
+          "name": "L_Profile_Key",
+          "type": "AREA",
+          "energy_w": 0.0681,
+          "color": [
+            1.0,
+            0.96,
+            0.91
+          ],
+          "spread_deg": 70.0,
+          "has_energy_anim": true,
+          "has_obj_anim": false
+        },
+        {
+          "name": "L_Profile_Rim",
+          "type": "AREA",
+          "energy_w": 0.1003,
+          "color": [
+            0.98,
+            0.72,
+            0.5
+          ],
+          "spread_deg": 52.0,
+          "has_energy_anim": true,
+          "has_obj_anim": false
+        }
+      ],
+      "extra": {}
+    },
+    "SHOT_02": {
+      "blend_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Scenes/NOVA_ONE_SHOT_02_prod.blend",
+      "file_size_bytes": 369987,
+      "global_range": [
+        60,
+        119
+      ],
+      "local_range": [
+        0,
+        59
+      ],
+      "frame_count": 60,
+      "native_master_cycles_1080p_check": {
+        "shot_id": "SHOT_02",
+        "profile": "master_cycles_1080p",
+        "passed": true,
+        "discrepancy_count": 0,
+        "discrepancies": [],
+        "snapshot": {
+          "engine": "CYCLES",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "fps": 24,
+          "frame_range_local": [
+            0,
+            59
+          ],
+          "film_transparent": false,
+          "color_mode": "RGB",
+          "color_depth": "8",
+          "view_transform": "AgX",
+          "look": "AgX - Medium High Contrast",
+          "exposure": 0.0,
+          "cycles_samples": 48,
+          "cycles_adaptive_threshold": 0.019999999552965164,
+          "cycles_use_denoising": true,
+          "cycles_denoiser": "OPENIMAGEDENOISE"
+        }
+      },
+      "runtime_preview_eevee_540p_check": {
+        "shot_id": "SHOT_02",
+        "profile": "preview_eevee_540p",
+        "passed": true,
+        "discrepancy_count": 0,
+        "discrepancies": [],
+        "snapshot": {
+          "engine": "BLENDER_EEVEE",
+          "resolution": [
+            960,
+            540
+          ],
+          "fps": 24,
+          "frame_range_local": [
+            0,
+            59
+          ],
+          "film_transparent": false,
+          "color_mode": "RGB",
+          "color_depth": "8",
+          "view_transform": "AgX",
+          "look": "AgX - Medium High Contrast",
+          "exposure": 0.0,
+          "cycles_samples": 48,
+          "cycles_adaptive_threshold": 0.019999999552965164,
+          "cycles_use_denoising": true,
+          "cycles_denoiser": "OPENIMAGEDENOISE"
+        }
+      },
+      "runtime_legacy_cycles_720p_check": {
+        "shot_id": "SHOT_02",
+        "profile": "legacy_cycles_720p",
+        "passed": true,
+        "discrepancy_count": 0,
+        "discrepancies": [],
+        "snapshot": {
+          "engine": "CYCLES",
+          "resolution": [
+            1280,
+            720
+          ],
+          "fps": 24,
+          "frame_range_local": [
+            0,
+            59
+          ],
+          "film_transparent": false,
+          "color_mode": "RGB",
+          "color_depth": "8",
+          "view_transform": "AgX",
+          "look": "AgX - Medium High Contrast",
+          "exposure": 0.0,
+          "cycles_samples": 36,
+          "cycles_adaptive_threshold": 0.019999999552965164,
+          "cycles_use_denoising": true,
+          "cycles_denoiser": "OPENIMAGEDENOISE"
+        }
+      },
+      "materials": {
+        "DA_Warm_Satin_Titanium_v2": {
+          "exists": true,
+          "base_color": [
+            0.65,
+            0.61,
+            0.55,
+            1.0
+          ],
+          "metallic": 0.92,
+          "anisotropic": 0.22,
+          "noise_scale": 4500.0,
+          "noise_detail": 3.0,
+          "noise_roughness": 0.55,
+          "roughness_range": [
+            0.21,
+            0.27
+          ],
+          "bump_strength": 0.04,
+          "bump_distance": 1.2e-05
+        },
+        "DA_Smoked_Silicone_v2": {
+          "exists": true,
+          "base_color": [
+            0.115,
+            0.12,
+            0.132,
+            1.0
+          ],
+          "metallic": 0.0,
+          "anisotropic": 0.0,
+          "roughness": 0.62
+        }
+      },
+      "lights": [
+        {
+          "name": "L_Rim_Copper",
+          "type": "AREA",
+          "energy_w": 0.24,
+          "color": [
+            0.95,
+            0.68,
+            0.45
+          ],
+          "spread_deg": 55.0,
+          "has_energy_anim": false,
+          "has_obj_anim": false
+        },
+        {
+          "name": "L_Soft_Fill",
+          "type": "AREA",
+          "energy_w": 0.06,
+          "color": [
+            0.95,
+            0.94,
+            0.92
+          ],
+          "spread_deg": 100.0,
+          "has_energy_anim": false,
+          "has_obj_anim": false
+        },
+        {
+          "name": "L_Strip_Sweep",
+          "type": "AREA",
+          "energy_w": 0.25,
+          "color": [
+            1.0,
+            0.97,
+            0.92
+          ],
+          "spread_deg": 42.0,
+          "has_energy_anim": false,
+          "has_obj_anim": true
+        }
+      ],
+      "extra": {}
+    },
+    "SHOT_03": {
+      "blend_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Scenes/NOVA_ONE_SHOT_03_prod.blend",
+      "file_size_bytes": 368515,
+      "global_range": [
+        120,
+        191
+      ],
+      "local_range": [
+        0,
+        71
+      ],
+      "frame_count": 72,
+      "native_master_cycles_1080p_check": {
+        "shot_id": "SHOT_03",
+        "profile": "master_cycles_1080p",
+        "passed": true,
+        "discrepancy_count": 0,
+        "discrepancies": [],
+        "snapshot": {
+          "engine": "CYCLES",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "fps": 24,
+          "frame_range_local": [
+            0,
+            71
+          ],
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "color_depth": "8",
+          "view_transform": "AgX",
+          "look": "AgX - Medium High Contrast",
+          "exposure": 0.0,
+          "cycles_samples": 48,
+          "cycles_adaptive_threshold": 0.019999999552965164,
+          "cycles_use_denoising": true,
+          "cycles_denoiser": "OPENIMAGEDENOISE"
+        }
+      },
+      "runtime_preview_eevee_540p_check": {
+        "shot_id": "SHOT_03",
+        "profile": "preview_eevee_540p",
+        "passed": true,
+        "discrepancy_count": 0,
+        "discrepancies": [],
+        "snapshot": {
+          "engine": "BLENDER_EEVEE",
+          "resolution": [
+            960,
+            540
+          ],
+          "fps": 24,
+          "frame_range_local": [
+            0,
+            71
+          ],
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "color_depth": "8",
+          "view_transform": "AgX",
+          "look": "AgX - Medium High Contrast",
+          "exposure": 0.0,
+          "cycles_samples": 48,
+          "cycles_adaptive_threshold": 0.019999999552965164,
+          "cycles_use_denoising": true,
+          "cycles_denoiser": "OPENIMAGEDENOISE"
+        }
+      },
+      "runtime_legacy_cycles_720p_check": {
+        "shot_id": "SHOT_03",
+        "profile": "legacy_cycles_720p",
+        "passed": true,
+        "discrepancy_count": 0,
+        "discrepancies": [],
+        "snapshot": {
+          "engine": "CYCLES",
+          "resolution": [
+            1280,
+            720
+          ],
+          "fps": 24,
+          "frame_range_local": [
+            0,
+            71
+          ],
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "color_depth": "8",
+          "view_transform": "AgX",
+          "look": "AgX - Medium High Contrast",
+          "exposure": 0.0,
+          "cycles_samples": 36,
+          "cycles_adaptive_threshold": 0.019999999552965164,
+          "cycles_use_denoising": true,
+          "cycles_denoiser": "OPENIMAGEDENOISE"
+        }
+      },
+      "materials": {
+        "DA_Warm_Satin_Titanium_v2": {
+          "exists": true,
+          "base_color": [
+            0.65,
+            0.61,
+            0.55,
+            1.0
+          ],
+          "metallic": 0.92,
+          "anisotropic": 0.22,
+          "noise_scale": 4500.0,
+          "noise_detail": 3.0,
+          "noise_roughness": 0.55,
+          "roughness_range": [
+            0.21,
+            0.27
+          ],
+          "bump_strength": 0.04,
+          "bump_distance": 1.2e-05
+        },
+        "DA_Smoked_Silicone_v2": {
+          "exists": true,
+          "base_color": [
+            0.115,
+            0.12,
+            0.132,
+            1.0
+          ],
+          "metallic": 0.0,
+          "anisotropic": 0.0,
+          "roughness": 0.62
+        }
+      },
+      "lights": [
+        {
+          "name": "L_Key_Stereo",
+          "type": "AREA",
+          "energy_w": 0.31,
+          "color": [
+            1.0,
+            0.96,
+            0.91
+          ],
+          "spread_deg": 85.0,
+          "has_energy_anim": false,
+          "has_obj_anim": false
+        },
+        {
+          "name": "L_Rim_Stereo",
+          "type": "AREA",
+          "energy_w": 0.19,
+          "color": [
+            1.0,
+            0.93,
+            0.86
+          ],
+          "spread_deg": 75.0,
+          "has_energy_anim": false,
+          "has_obj_anim": false
+        }
+      ],
+      "extra": {
+        "stereo_clearance": {
+          "f120_start": {
+            "left_bbox": {
+              "min_mm": [
+                -26.5,
+                -7.327,
+                9.5
+              ],
+              "max_mm": [
+                -3.686,
+                8.0,
+                40.5
+              ]
+            },
+            "right_bbox": {
+              "min_mm": [
+                3.686,
+                -7.327,
+                9.5
+              ],
+              "max_mm": [
+                26.5,
+                8.0,
+                40.5
+              ]
+            },
+            "inner_tip_gap_x_mm": 7.372,
+            "collision_free": true
+          },
+          "f156_hold": {
+            "left_bbox": {
+              "min_mm": [
+                -36.2,
+                -7.327,
+                9.5
+              ],
+              "max_mm": [
+                -13.386,
+                8.0,
+                40.5
+              ]
+            },
+            "right_bbox": {
+              "min_mm": [
+                13.386,
+                -7.327,
+                9.5
+              ],
+              "max_mm": [
+                36.2,
+                8.0,
+                40.5
+              ]
+            },
+            "inner_tip_gap_x_mm": 26.772,
+            "collision_free": true
+          },
+          "f191_end": {
+            "left_bbox": {
+              "min_mm": [
+                -36.2,
+                -7.327,
+                9.5
+              ],
+              "max_mm": [
+                -13.386,
+                8.0,
+                40.5
+              ]
+            },
+            "right_bbox": {
+              "min_mm": [
+                13.386,
+                -7.327,
+                9.5
+              ],
+              "max_mm": [
+                36.2,
+                8.0,
+                40.5
+              ]
+            },
+            "inner_tip_gap_x_mm": 26.772,
+            "collision_free": true
+          }
+        }
+      }
+    },
+    "SHOT_04B": {
+      "blend_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Scenes/NOVA_ONE_SHOT_04B_prod.blend",
+      "file_size_bytes": 368185,
+      "global_range": [
+        192,
+        251
+      ],
+      "local_range": [
+        0,
+        59
+      ],
+      "frame_count": 60,
+      "native_master_cycles_1080p_check": {
+        "shot_id": "SHOT_04B",
+        "profile": "master_cycles_1080p",
+        "passed": true,
+        "discrepancy_count": 0,
+        "discrepancies": [],
+        "snapshot": {
+          "engine": "CYCLES",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "fps": 24,
+          "frame_range_local": [
+            0,
+            59
+          ],
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "color_depth": "8",
+          "view_transform": "AgX",
+          "look": "AgX - Medium High Contrast",
+          "exposure": 0.0,
+          "cycles_samples": 48,
+          "cycles_adaptive_threshold": 0.019999999552965164,
+          "cycles_use_denoising": true,
+          "cycles_denoiser": "OPENIMAGEDENOISE"
+        }
+      },
+      "runtime_preview_eevee_540p_check": {
+        "shot_id": "SHOT_04B",
+        "profile": "preview_eevee_540p",
+        "passed": true,
+        "discrepancy_count": 0,
+        "discrepancies": [],
+        "snapshot": {
+          "engine": "BLENDER_EEVEE",
+          "resolution": [
+            960,
+            540
+          ],
+          "fps": 24,
+          "frame_range_local": [
+            0,
+            59
+          ],
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "color_depth": "8",
+          "view_transform": "AgX",
+          "look": "AgX - Medium High Contrast",
+          "exposure": 0.0,
+          "cycles_samples": 48,
+          "cycles_adaptive_threshold": 0.019999999552965164,
+          "cycles_use_denoising": true,
+          "cycles_denoiser": "OPENIMAGEDENOISE"
+        }
+      },
+      "runtime_legacy_cycles_720p_check": {
+        "shot_id": "SHOT_04B",
+        "profile": "legacy_cycles_720p",
+        "passed": true,
+        "discrepancy_count": 0,
+        "discrepancies": [],
+        "snapshot": {
+          "engine": "CYCLES",
+          "resolution": [
+            1280,
+            720
+          ],
+          "fps": 24,
+          "frame_range_local": [
+            0,
+            59
+          ],
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "color_depth": "8",
+          "view_transform": "AgX",
+          "look": "AgX - Medium High Contrast",
+          "exposure": 0.0,
+          "cycles_samples": 36,
+          "cycles_adaptive_threshold": 0.019999999552965164,
+          "cycles_use_denoising": true,
+          "cycles_denoiser": "OPENIMAGEDENOISE"
+        }
+      },
+      "materials": {
+        "DA_Warm_Satin_Titanium_v2": {
+          "exists": true,
+          "base_color": [
+            0.65,
+            0.61,
+            0.55,
+            1.0
+          ],
+          "metallic": 0.92,
+          "anisotropic": 0.22,
+          "noise_scale": 4500.0,
+          "noise_detail": 3.0,
+          "noise_roughness": 0.55,
+          "roughness_range": [
+            0.21,
+            0.27
+          ],
+          "bump_strength": 0.04,
+          "bump_distance": 1.2e-05
+        },
+        "DA_Smoked_Silicone_v2": {
+          "exists": true,
+          "base_color": [
+            0.115,
+            0.12,
+            0.132,
+            1.0
+          ],
+          "metallic": 0.0,
+          "anisotropic": 0.0,
+          "roughness": 0.62
+        }
+      },
+      "lights": [
+        {
+          "name": "L_Key",
+          "type": "AREA",
+          "energy_w": 0.3,
+          "color": [
+            1.0,
+            0.96,
+            0.91
+          ],
+          "spread_deg": 85.0,
+          "has_energy_anim": false,
+          "has_obj_anim": false
+        },
+        {
+          "name": "L_Rim",
+          "type": "AREA",
+          "energy_w": 0.18,
+          "color": [
+            1.0,
+            0.92,
+            0.84
+          ],
+          "spread_deg": 70.0,
+          "has_energy_anim": false,
+          "has_obj_anim": false
+        }
+      ],
+      "extra": {}
+    },
+    "SHOT_05": {
+      "blend_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Scenes/NOVA_ONE_SHOT_05_prod.blend",
+      "file_size_bytes": 369309,
+      "global_range": [
+        252,
+        311
+      ],
+      "local_range": [
+        0,
+        59
+      ],
+      "frame_count": 60,
+      "native_master_cycles_1080p_check": {
+        "shot_id": "SHOT_05",
+        "profile": "master_cycles_1080p",
+        "passed": true,
+        "discrepancy_count": 0,
+        "discrepancies": [],
+        "snapshot": {
+          "engine": "CYCLES",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "fps": 24,
+          "frame_range_local": [
+            0,
+            59
+          ],
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "color_depth": "8",
+          "view_transform": "AgX",
+          "look": "AgX - Medium High Contrast",
+          "exposure": 0.0,
+          "cycles_samples": 48,
+          "cycles_adaptive_threshold": 0.019999999552965164,
+          "cycles_use_denoising": true,
+          "cycles_denoiser": "OPENIMAGEDENOISE"
+        }
+      },
+      "runtime_preview_eevee_540p_check": {
+        "shot_id": "SHOT_05",
+        "profile": "preview_eevee_540p",
+        "passed": true,
+        "discrepancy_count": 0,
+        "discrepancies": [],
+        "snapshot": {
+          "engine": "BLENDER_EEVEE",
+          "resolution": [
+            960,
+            540
+          ],
+          "fps": 24,
+          "frame_range_local": [
+            0,
+            59
+          ],
+          "film_transparent": false,
+          "color_mode": "RGB",
+          "color_depth": "8",
+          "view_transform": "AgX",
+          "look": "AgX - Medium High Contrast",
+          "exposure": 0.0,
+          "cycles_samples": 48,
+          "cycles_adaptive_threshold": 0.019999999552965164,
+          "cycles_use_denoising": true,
+          "cycles_denoiser": "OPENIMAGEDENOISE"
+        }
+      },
+      "runtime_legacy_cycles_720p_check": {
+        "shot_id": "SHOT_05",
+        "profile": "legacy_cycles_720p",
+        "passed": true,
+        "discrepancy_count": 0,
+        "discrepancies": [],
+        "snapshot": {
+          "engine": "CYCLES",
+          "resolution": [
+            1280,
+            720
+          ],
+          "fps": 24,
+          "frame_range_local": [
+            0,
+            59
+          ],
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "color_depth": "8",
+          "view_transform": "AgX",
+          "look": "AgX - Medium High Contrast",
+          "exposure": 0.0,
+          "cycles_samples": 36,
+          "cycles_adaptive_threshold": 0.019999999552965164,
+          "cycles_use_denoising": true,
+          "cycles_denoiser": "OPENIMAGEDENOISE"
+        }
+      },
+      "materials": {
+        "DA_Warm_Satin_Titanium_v2": {
+          "exists": true,
+          "base_color": [
+            0.65,
+            0.61,
+            0.55,
+            1.0
+          ],
+          "metallic": 0.92,
+          "anisotropic": 0.22,
+          "noise_scale": 4500.0,
+          "noise_detail": 3.0,
+          "noise_roughness": 0.55,
+          "roughness_range": [
+            0.21,
+            0.27
+          ],
+          "bump_strength": 0.04,
+          "bump_distance": 1.2e-05
+        },
+        "DA_Smoked_Silicone_v2": {
+          "exists": true,
+          "base_color": [
+            0.115,
+            0.12,
+            0.132,
+            1.0
+          ],
+          "metallic": 0.0,
+          "anisotropic": 0.0,
+          "roughness": 0.62
+        }
+      },
+      "lights": [
+        {
+          "name": "L_Key_Lateral",
+          "type": "AREA",
+          "energy_w": 0.33,
+          "color": [
+            1.0,
+            0.96,
+            0.9
+          ],
+          "spread_deg": 70.0,
+          "has_energy_anim": false,
+          "has_obj_anim": false
+        },
+        {
+          "name": "L_Rim_Subtle",
+          "type": "AREA",
+          "energy_w": 0.15,
+          "color": [
+            1.0,
+            0.94,
+            0.88
+          ],
+          "spread_deg": 65.0,
+          "has_energy_anim": false,
+          "has_obj_anim": false
+        }
+      ],
+      "extra": {}
+    }
+  }
+}

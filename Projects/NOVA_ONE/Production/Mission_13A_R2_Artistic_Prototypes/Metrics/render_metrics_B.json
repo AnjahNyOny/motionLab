@@ -1,0 +1,48 @@
+{
+  "family": "B",
+  "blender_version": "5.1.0",
+  "total_wall_s": 47.07,
+  "overall_peak_rss_mb": 2478.88,
+  "renders": [
+    {
+      "label": "B_Ref_M13A_f2.8",
+      "local_frame": 36,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/Cycles_1080p/Family_B_DoF/SHOT_04B_Ref_M13A_f2.8.png",
+      "render_s": 12.278,
+      "size_kb": 1501.98,
+      "peak_rss_mb": 2262.95,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "B_Proto_f2.8",
+      "local_frame": 36,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/Cycles_1080p/Family_B_DoF/SHOT_04B_Proto_f2.8.png",
+      "render_s": 11.713,
+      "size_kb": 1531.66,
+      "peak_rss_mb": 2262.95,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "B_Proto_f6.3",
+      "local_frame": 36,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/Cycles_1080p/Family_B_DoF/SHOT_04B_Proto_f6.3.png",
+      "render_s": 11.316,
+      "size_kb": 1316.42,
+      "peak_rss_mb": 2478.88,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "B_Proto_f9.0",
+      "local_frame": 36,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/Cycles_1080p/Family_B_DoF/SHOT_04B_Proto_f9.0.png",
+      "render_s": 11.71,
+      "size_kb": 1266.09,
+      "peak_rss_mb": 2478.88,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    }
+  ]
+}

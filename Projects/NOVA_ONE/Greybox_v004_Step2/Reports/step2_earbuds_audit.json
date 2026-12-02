@@ -1,0 +1,542 @@
+{
+  "units": {
+    "system": "METRIC",
+    "scale_length": 1.0,
+    "length_unit": "MILLIMETERS"
+  },
+  "device": "METAL (Apple M1 (GPU - 7 cores))",
+  "topology": {
+    "NOVA_Earbud_Left": {
+      "verts": 2850,
+      "faces": 2848,
+      "quads": 2848,
+      "tris": 0,
+      "ngons": 0,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "connected_islands": 1,
+      "bbox_mm": {
+        "x": [
+          -20.6273,
+          -10.554
+        ],
+        "y": [
+          -6.3067,
+          5.906
+        ],
+        "z": [
+          11.0102,
+          42.4771
+        ],
+        "dims": [
+          10.0734,
+          12.2127,
+          31.4669
+        ]
+      }
+    },
+    "NOVA_Earbud_Left_Nozzle": {
+      "verts": 354,
+      "faces": 384,
+      "quads": 320,
+      "tris": 64,
+      "ngons": 0,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "connected_islands": 1,
+      "bbox_mm": {
+        "x": [
+          -13.2239,
+          -6.5847
+        ],
+        "y": [
+          -4.9846,
+          1.4802
+        ],
+        "z": [
+          34.0029,
+          39.03
+        ],
+        "dims": [
+          6.6392,
+          6.4647,
+          5.0271
+        ]
+      }
+    },
+    "NOVA_Earbud_Left_Tip": {
+      "verts": 544,
+      "faces": 544,
+      "quads": 544,
+      "tris": 0,
+      "ngons": 0,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "connected_islands": 1,
+      "bbox_mm": {
+        "x": [
+          -11.0138,
+          -3.308
+        ],
+        "y": [
+          -7.7341,
+          2.0547
+        ],
+        "z": [
+          32.1624,
+          41.3676
+        ],
+        "dims": [
+          7.7058,
+          9.7888,
+          9.2052
+        ]
+      }
+    },
+    "NOVA_Earbud_Right": {
+      "verts": 2850,
+      "faces": 2848,
+      "quads": 2848,
+      "tris": 0,
+      "ngons": 0,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "connected_islands": 1,
+      "bbox_mm": {
+        "x": [
+          10.554,
+          20.6273
+        ],
+        "y": [
+          -6.3067,
+          5.906
+        ],
+        "z": [
+          11.0102,
+          42.4771
+        ],
+        "dims": [
+          10.0734,
+          12.2127,
+          31.4669
+        ]
+      }
+    },
+    "NOVA_Earbud_Right_Nozzle": {
+      "verts": 354,
+      "faces": 384,
+      "quads": 320,
+      "tris": 64,
+      "ngons": 0,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "connected_islands": 1,
+      "bbox_mm": {
+        "x": [
+          6.5847,
+          13.2239
+        ],
+        "y": [
+          -4.9846,
+          1.4802
+        ],
+        "z": [
+          34.0029,
+          39.03
+        ],
+        "dims": [
+          6.6392,
+          6.4647,
+          5.0271
+        ]
+      }
+    },
+    "NOVA_Earbud_Right_Tip": {
+      "verts": 544,
+      "faces": 544,
+      "quads": 544,
+      "tris": 0,
+      "ngons": 0,
+      "non_manifold_edges": 0,
+      "degenerate_faces": 0,
+      "connected_islands": 1,
+      "bbox_mm": {
+        "x": [
+          3.308,
+          11.0138
+        ],
+        "y": [
+          -7.7341,
+          2.0547
+        ],
+        "z": [
+          32.1624,
+          41.3676
+        ],
+        "dims": [
+          7.7058,
+          9.7888,
+          9.2052
+        ]
+      }
+    }
+  },
+  "assemblies_bbox_mm": {
+    "Assembly_Left": {
+      "x": [
+        -20.6273,
+        -3.308
+      ],
+      "y": [
+        -7.7341,
+        5.906
+      ],
+      "z": [
+        11.0102,
+        42.4771
+      ],
+      "dims": [
+        17.3193,
+        13.6401,
+        31.4669
+      ]
+    },
+    "Assembly_Right": {
+      "x": [
+        3.308,
+        20.6273
+      ],
+      "y": [
+        -7.7341,
+        5.906
+      ],
+      "z": [
+        11.0102,
+        42.4771
+      ],
+      "dims": [
+        17.3193,
+        13.6401,
+        31.4669
+      ]
+    }
+  },
+  "symmetry_error_mm": {
+    "NOVA_Earbud_Left<->NOVA_Earbud_Right": {
+      "err_x_min_max_mm": 0.0,
+      "err_y_mm": 0.0,
+      "err_z_mm": 0.0
+    },
+    "NOVA_Earbud_Left_Nozzle<->NOVA_Earbud_Right_Nozzle": {
+      "err_x_min_max_mm": 0.0,
+      "err_y_mm": 0.0,
+      "err_z_mm": 0.0
+    },
+    "NOVA_Earbud_Left_Tip<->NOVA_Earbud_Right_Tip": {
+      "err_x_min_max_mm": 0.0,
+      "err_y_mm": 0.0,
+      "err_z_mm": 0.0
+    }
+  },
+  "intra_inter_pairs": {
+    "Right_Body <-> Right_Nozzle (intentional mount)": {
+      "status": "OVERLAP",
+      "dist_mm": 0.0,
+      "overlap_pairs": 120,
+      "contained": false
+    },
+    "Right_Nozzle <-> Right_Tip (intentional mount)": {
+      "status": "OVERLAP",
+      "dist_mm": 0.0,
+      "overlap_pairs": 229,
+      "contained": false
+    },
+    "Right_Body <-> Right_Tip (must be SEPARATED)": {
+      "status": "SEPARATED",
+      "dist_mm": 1.4194,
+      "d_vf_mm": 1.4194,
+      "cand_pairs": 1680,
+      "overlap_pairs": 0,
+      "contained": false
+    },
+    "Left_Body <-> Left_Nozzle (intentional mount)": {
+      "status": "OVERLAP",
+      "dist_mm": 0.0,
+      "overlap_pairs": 120,
+      "contained": false
+    },
+    "Left_Nozzle <-> Left_Tip (intentional mount)": {
+      "status": "OVERLAP",
+      "dist_mm": 0.0,
+      "overlap_pairs": 231,
+      "contained": false
+    },
+    "Left_Body <-> Left_Tip (must be SEPARATED)": {
+      "status": "SEPARATED",
+      "dist_mm": 1.4194,
+      "d_vf_mm": 1.4194,
+      "cand_pairs": 1682,
+      "overlap_pairs": 0,
+      "contained": false
+    },
+    "Assembly_Left <-> Assembly_Right": {
+      "status": "SEPARATED",
+      "dist_mm": 6.6161,
+      "d_vf_mm": 6.6161,
+      "cand_pairs": 0,
+      "overlap_pairs": 0,
+      "contained": false
+    }
+  },
+  "fixed_case_clearances": {
+    "Assembly_Left <-> NOVA_Case_Base": {
+      "status": "SEPARATED",
+      "dist_mm": 6.2102,
+      "d_vf_mm": 6.2102,
+      "cand_pairs": 0,
+      "overlap_pairs": 0,
+      "contained": false
+    },
+    "Assembly_Right <-> NOVA_Case_Base": {
+      "status": "SEPARATED",
+      "dist_mm": 6.2102,
+      "d_vf_mm": 6.2102,
+      "cand_pairs": 0,
+      "overlap_pairs": 0,
+      "contained": false
+    },
+    "Assembly_Left <-> NOVA_Case_Hinge_Base": {
+      "status": "SEPARATED",
+      "dist_mm": 8.2403,
+      "d_vf_mm": 8.2403,
+      "cand_pairs": 0,
+      "overlap_pairs": 0,
+      "contained": false
+    },
+    "Assembly_Right <-> NOVA_Case_Hinge_Base": {
+      "status": "SEPARATED",
+      "dist_mm": 8.2403,
+      "d_vf_mm": 8.2403,
+      "cand_pairs": 0,
+      "overlap_pairs": 0,
+      "contained": false
+    }
+  },
+  "lid_trajectory_vs_earbuds": {
+    "NOVA_Case_Lid <-> Both_Earbuds": {
+      "r_axis_mm": 29.7528,
+      "angles_tested": 20,
+      "key_angles": {
+        "0.0": {
+          "status": "SEPARATED",
+          "dist_mm": 2.7179,
+          "d_vf_mm": 2.7179,
+          "cand_pairs": 75580,
+          "overlap_pairs": 0,
+          "contained": false
+        },
+        "-45.0": {
+          "status": "SEPARATED",
+          "dist_mm": 5.2378,
+          "d_vf_mm": 5.2378,
+          "cand_pairs": 60542,
+          "overlap_pairs": 0,
+          "contained": false
+        },
+        "-95.0": {
+          "status": "SEPARATED",
+          "dist_mm": 8.8445,
+          "d_vf_mm": 8.8445,
+          "cand_pairs": 0,
+          "overlap_pairs": 0,
+          "contained": false
+        }
+      },
+      "min_dist_mm": 1.9745,
+      "min_dist_angle_deg": -20.0,
+      "collision_count": 0,
+      "uncertified_count": 0
+    },
+    "NOVA_Case_Lid_Liner <-> Both_Earbuds": {
+      "r_axis_mm": 27.715,
+      "angles_tested": 20,
+      "key_angles": {
+        "0.0": {
+          "status": "SEPARATED",
+          "dist_mm": 2.0123,
+          "d_vf_mm": 2.0123,
+          "cand_pairs": 42684,
+          "overlap_pairs": 0,
+          "contained": false
+        },
+        "-45.0": {
+          "status": "SEPARATED",
+          "dist_mm": 4.2682,
+          "d_vf_mm": 4.2682,
+          "cand_pairs": 35129,
+          "overlap_pairs": 0,
+          "contained": false
+        },
+        "-95.0": {
+          "status": "SEPARATED",
+          "dist_mm": 8.6543,
+          "d_vf_mm": 8.6543,
+          "cand_pairs": 0,
+          "overlap_pairs": 0,
+          "contained": false
+        }
+      },
+      "min_dist_mm": 1.3095,
+      "min_dist_angle_deg": -25.0,
+      "collision_count": 0,
+      "uncertified_count": 0
+    },
+    "NOVA_Case_Hinge_Lid <-> Both_Earbuds": {
+      "r_axis_mm": 2.6239,
+      "angles_tested": 20,
+      "key_angles": {
+        "0.0": {
+          "status": "SEPARATED",
+          "dist_mm": 7.1869,
+          "d_vf_mm": 7.1869,
+          "cand_pairs": 0,
+          "overlap_pairs": 0,
+          "contained": false
+        },
+        "-45.0": {
+          "status": "SEPARATED",
+          "dist_mm": 8.5833,
+          "d_vf_mm": 8.5833,
+          "cand_pairs": 0,
+          "overlap_pairs": 0,
+          "contained": false
+        },
+        "-95.0": {
+          "status": "SEPARATED",
+          "dist_mm": 10.2314,
+          "d_vf_mm": 10.2314,
+          "cand_pairs": 0,
+          "overlap_pairs": 0,
+          "contained": false
+        }
+      },
+      "min_dist_mm": 7.1869,
+      "min_dist_angle_deg": 0.0,
+      "collision_count": 0,
+      "uncertified_count": 0
+    }
+  },
+  "vertical_extraction_test": {
+    "collisions": 0,
+    "min_dist_mm": 6.2102,
+    "steps": [
+      {
+        "dz_mm": 0,
+        "status": "SEPARATED",
+        "dist_mm": 6.2102
+      },
+      {
+        "dz_mm": 2,
+        "status": "SEPARATED",
+        "dist_mm": 7.4219
+      },
+      {
+        "dz_mm": 4,
+        "status": "SEPARATED",
+        "dist_mm": 8.2457
+      },
+      {
+        "dz_mm": 6,
+        "status": "SEPARATED",
+        "dist_mm": 8.2457
+      },
+      {
+        "dz_mm": 8,
+        "status": "SEPARATED",
+        "dist_mm": 8.2457
+      },
+      {
+        "dz_mm": 10,
+        "status": "SEPARATED",
+        "dist_mm": 8.2457
+      },
+      {
+        "dz_mm": 12,
+        "status": "SEPARATED",
+        "dist_mm": 8.2457
+      },
+      {
+        "dz_mm": 14,
+        "status": "SEPARATED",
+        "dist_mm": 8.2457
+      },
+      {
+        "dz_mm": 16,
+        "status": "SEPARATED",
+        "dist_mm": 8.2457
+      },
+      {
+        "dz_mm": 18,
+        "status": "SEPARATED",
+        "dist_mm": 8.2893
+      },
+      {
+        "dz_mm": 20,
+        "status": "SEPARATED",
+        "dist_mm": 8.625
+      },
+      {
+        "dz_mm": 22,
+        "status": "SEPARATED",
+        "dist_mm": 9.278
+      },
+      {
+        "dz_mm": 24,
+        "status": "SEPARATED",
+        "dist_mm": 10.1976
+      },
+      {
+        "dz_mm": 26,
+        "status": "SEPARATED",
+        "dist_mm": 11.2091
+      },
+      {
+        "dz_mm": 28,
+        "status": "SEPARATED",
+        "dist_mm": 12.1019
+      },
+      {
+        "dz_mm": 30,
+        "status": "SEPARATED",
+        "dist_mm": 13.1461
+      },
+      {
+        "dz_mm": 32,
+        "status": "SEPARATED",
+        "dist_mm": 13.4886
+      },
+      {
+        "dz_mm": 34,
+        "status": "SEPARATED",
+        "dist_mm": 13.3554
+      },
+      {
+        "dz_mm": 36,
+        "status": "SEPARATED",
+        "dist_mm": 13.2298
+      },
+      {
+        "dz_mm": 38,
+        "status": "SEPARATED",
+        "dist_mm": 13.0992
+      },
+      {
+        "dz_mm": 40,
+        "status": "SEPARATED",
+        "dist_mm": 12.9824
+      }
+    ]
+  },
+  "runtime_s": 20.402,
+  "peak_rss_mb": 743.08
+}

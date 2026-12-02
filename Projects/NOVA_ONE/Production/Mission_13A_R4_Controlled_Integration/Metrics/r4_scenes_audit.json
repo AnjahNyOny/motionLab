@@ -1,0 +1,74 @@
+{
+  "mission": "13A-R4",
+  "all_passed": true,
+  "materials_identical_to_m13a": true,
+  "total_continuous_frames": 312,
+  "shots": {
+    "SHOT_01": {
+      "blend_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Scenes/NOVA_ONE_SHOT_01_r4.blend",
+      "native_cycles_passed": true,
+      "runtime_cycles_passed": true,
+      "runtime_eevee_passed": true,
+      "materials_identical": {
+        "DA_Warm_Satin_Titanium_v2": true,
+        "DA_Smoked_Silicone_v2": true
+      },
+      "continuity_ok": true,
+      "discrepancies": [],
+      "passed": true
+    },
+    "SHOT_02": {
+      "blend_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Scenes/NOVA_ONE_SHOT_02_r4.blend",
+      "native_cycles_passed": true,
+      "runtime_cycles_passed": true,
+      "runtime_eevee_passed": true,
+      "materials_identical": {
+        "DA_Warm_Satin_Titanium_v2": true,
+        "DA_Smoked_Silicone_v2": true
+      },
+      "continuity_ok": true,
+      "discrepancies": [],
+      "passed": true
+    },
+    "SHOT_03": {
+      "blend_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Scenes/NOVA_ONE_SHOT_03_r4.blend",
+      "native_cycles_passed": true,
+      "runtime_cycles_passed": true,
+      "runtime_eevee_passed": true,
+      "materials_identical": {
+        "DA_Warm_Satin_Titanium_v2": true,
+        "DA_Smoked_Silicone_v2": true
+      },
+      "continuity_ok": true,
+      "discrepancies": [],
+      "passed": true
+    },
+    "SHOT_04B": {
+      "blend_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Scenes/NOVA_ONE_SHOT_04B_r4.blend",
+      "native_cycles_passed": true,
+      "runtime_cycles_passed": true,
+      "runtime_eevee_passed": true,
+      "materials_identical": {
+        "DA_Warm_Satin_Titanium_v2": true,
+        "DA_Smoked_Silicone_v2": true
+      },
+      "continuity_ok": true,
+      "discrepancies": [],
+      "passed": true
+    },
+    "SHOT_05": {
+      "blend_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Scenes/NOVA_ONE_SHOT_05_r4.blend",
+      "native_cycles_passed": true,
+      "runtime_cycles_passed": true,
+      "runtime_eevee_passed": true,
+      "materials_identical": {
+        "DA_Warm_Satin_Titanium_v2": true,
+        "DA_Smoked_Silicone_v2": true
+      },
+      "continuity_ok": true,
+      "discrepancies": [],
+      "passed": true
+    }
+  },
+  "continuity_312_ok": true
+}

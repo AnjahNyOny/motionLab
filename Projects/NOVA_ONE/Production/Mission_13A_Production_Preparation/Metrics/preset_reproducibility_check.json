@@ -1,0 +1,9 @@
+{
+  "reference_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_12_1_Resolution_and_LookDev/Renders/Cycles_1080p/SHOT_02/SHOT_02_f009.png",
+  "reproduced_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Renders/Controls/repro_SHOT_02_f009_1080p.png",
+  "resolution_match": true,
+  "mae_rgb_0_255": 0.0,
+  "max_abs_diff": 1,
+  "psnr_db": 97.81,
+  "reproducible_pass": true
+}

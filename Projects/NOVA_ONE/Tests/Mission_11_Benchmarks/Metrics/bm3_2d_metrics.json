@@ -1,0 +1,38 @@
+{
+  "svg_rsvg": {
+    "engine": "SVG + rsvg-convert",
+    "frames_24_540p_s": 2.789,
+    "ms_per_frame_540p": 116.21,
+    "proj_312f_540p_s": 36.26,
+    "single_1080p_s": 0.168,
+    "avg_png_540p_kb": 28.48,
+    "hero_1080p_kb": 55.37,
+    "alpha_stats_1080p": {
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "opaque_pixels": 22165,
+      "antialiased_edge_pixels": 14450
+    },
+    "peak_rss_mb": 58.05
+  },
+  "pillow_ss2x": {
+    "engine": "Python Pillow 13.0.0 (SS 2x LANCZOS)",
+    "frames_24_540p_s": 0.748,
+    "ms_per_frame_540p": 31.17,
+    "proj_312f_540p_s": 9.72,
+    "single_1080p_s": 0.12,
+    "avg_png_540p_kb": 33.92,
+    "hero_1080p_kb": 70.06,
+    "alpha_stats_1080p": {
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "opaque_pixels": 18905,
+      "antialiased_edge_pixels": 25399
+    },
+    "peak_rss_mb": 178.11
+  },
+  "absent_candidates_not_installed": [
+    "Motion Canvas",
+    "Remotion"
+  ]
+}

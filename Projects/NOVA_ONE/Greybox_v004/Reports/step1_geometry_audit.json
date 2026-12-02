@@ -1,0 +1,566 @@
+{
+  "units": {
+    "system": "METRIC",
+    "scale_length": 1.0,
+    "length_unit": "MILLIMETERS"
+  },
+  "device": "METAL (Apple M1 (GPU - 7 cores))",
+  "pivot_world_mm": [
+    0.0,
+    13.4,
+    29.1
+  ],
+  "axis_world": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "rigid_hierarchy": {
+    "ok": true,
+    "angles": {
+      "0.0": {
+        "max_rel_dist_err_mm": 0.0,
+        "max_r_axis_err_mm": 0.0,
+        "objects": {
+          "NOVA_Lid_Pivot": {
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "det": 1.0,
+            "ortho_err": 0.0
+          },
+          "NOVA_Case_Lid": {
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "det": 1.0,
+            "ortho_err": 0.0
+          },
+          "NOVA_Case_Lid_Liner": {
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "det": 1.0,
+            "ortho_err": 0.0
+          },
+          "NOVA_Case_Hinge_Lid": {
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "det": 1.0,
+            "ortho_err": 0.0
+          }
+        }
+      },
+      "-45.0": {
+        "max_rel_dist_err_mm": 2.98e-06,
+        "max_r_axis_err_mm": 3.73e-06,
+        "objects": {
+          "NOVA_Lid_Pivot": {
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "det": 1.0,
+            "ortho_err": 5.96e-08
+          },
+          "NOVA_Case_Lid": {
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "det": 1.0,
+            "ortho_err": 5.96e-08
+          },
+          "NOVA_Case_Lid_Liner": {
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "det": 1.0,
+            "ortho_err": 5.96e-08
+          },
+          "NOVA_Case_Hinge_Lid": {
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "det": 1.0,
+            "ortho_err": 5.96e-08
+          }
+        }
+      },
+      "-95.0": {
+        "max_rel_dist_err_mm": 1.53e-06,
+        "max_r_axis_err_mm": 1.17e-06,
+        "objects": {
+          "NOVA_Lid_Pivot": {
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "det": 1.0,
+            "ortho_err": 0.0
+          },
+          "NOVA_Case_Lid": {
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "det": 1.0,
+            "ortho_err": 0.0
+          },
+          "NOVA_Case_Lid_Liner": {
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "det": 1.0,
+            "ortho_err": 0.0
+          },
+          "NOVA_Case_Hinge_Lid": {
+            "scale": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "det": 1.0,
+            "ortho_err": 0.0
+          }
+        }
+      }
+    },
+    "children": [
+      "NOVA_Case_Lid",
+      "NOVA_Case_Lid_Liner",
+      "NOVA_Case_Hinge_Lid"
+    ]
+  },
+  "radii_mm": {
+    "R_axis": {
+      "NOVA_Case_Lid": 29.7528,
+      "NOVA_Case_Lid_Liner": 27.715,
+      "NOVA_Case_Hinge_Lid": 2.6239
+    },
+    "R_3D": {
+      "NOVA_Case_Lid": 38.7854,
+      "NOVA_Case_Lid_Liner": 36.3485,
+      "NOVA_Case_Hinge_Lid": 13.7526
+    }
+  },
+  "seat_dims_mm": {
+    "width_x": 47.0,
+    "depth_y": 15.0
+  },
+  "closed_alignment_mm": {
+    "dx_width": 0.0,
+    "dy_depth": 0.0,
+    "closed_total_height": 47.0
+  },
+  "bbox_closed_mm": {
+    "NOVA_Case_Base": {
+      "x": [
+        -32.0,
+        32.0
+      ],
+      "y": [
+        -13.8,
+        13.8
+      ],
+      "z": [
+        0.0,
+        30.3
+      ],
+      "dims": [
+        64.0,
+        27.6,
+        30.3
+      ]
+    },
+    "NOVA_Case_Lid": {
+      "x": [
+        -32.0,
+        32.0
+      ],
+      "y": [
+        -13.8,
+        13.8
+      ],
+      "z": [
+        29.2,
+        47.0
+      ],
+      "dims": [
+        64.0,
+        27.6,
+        17.8
+      ]
+    },
+    "NOVA_Case_Lid_Liner": {
+      "x": [
+        -29.55,
+        29.55
+      ],
+      "y": [
+        -11.35,
+        11.35
+      ],
+      "z": [
+        29.5,
+        45.22
+      ],
+      "dims": [
+        59.1,
+        22.7,
+        15.72
+      ]
+    },
+    "NOVA_Case_Hinge_Base": {
+      "x": [
+        -13.6,
+        13.6
+      ],
+      "y": [
+        12.0,
+        14.5
+      ],
+      "z": [
+        26.6,
+        30.2
+      ],
+      "dims": [
+        27.2,
+        2.5,
+        3.6
+      ]
+    },
+    "NOVA_Case_Hinge_Lid": {
+      "x": [
+        -13.5,
+        13.5
+      ],
+      "y": [
+        12.05,
+        14.5
+      ],
+      "z": [
+        28.0,
+        31.35
+      ],
+      "dims": [
+        27.0,
+        2.45,
+        3.35
+      ]
+    }
+  },
+  "bbox_open_mm": {
+    "NOVA_Case_Base": {
+      "x": [
+        -32.0,
+        32.0
+      ],
+      "y": [
+        -13.8,
+        13.8
+      ],
+      "z": [
+        0.0,
+        30.3
+      ],
+      "dims": [
+        64.0,
+        27.6,
+        30.3
+      ]
+    },
+    "NOVA_Case_Lid": {
+      "x": [
+        -32.0,
+        32.0
+      ],
+      "y": [
+        13.5279,
+        32.6895
+      ],
+      "z": [
+        27.8086,
+        56.1355
+      ],
+      "dims": [
+        64.0,
+        19.1616,
+        28.3268
+      ]
+    },
+    "NOVA_Case_Lid_Liner": {
+      "x": [
+        -29.55,
+        29.55
+      ],
+      "y": [
+        13.9902,
+        31.0075
+      ],
+      "z": [
+        30.2707,
+        53.6992
+      ],
+      "dims": [
+        59.1,
+        17.0173,
+        23.4285
+      ]
+    },
+    "NOVA_Case_Hinge_Base": {
+      "x": [
+        -13.6,
+        13.6
+      ],
+      "y": [
+        12.0,
+        14.5
+      ],
+      "z": [
+        26.6,
+        30.2
+      ],
+      "dims": [
+        27.2,
+        2.5,
+        3.6
+      ]
+    },
+    "NOVA_Case_Hinge_Lid": {
+      "x": [
+        -13.5,
+        13.5
+      ],
+      "y": [
+        12.3042,
+        15.7591
+      ],
+      "z": [
+        28.0042,
+        30.3185
+      ],
+      "dims": [
+        27.0,
+        3.4549,
+        2.3143
+      ]
+    }
+  },
+  "non_manifold_edges": {
+    "NOVA_Case_Base": 0,
+    "NOVA_Case_Lid": 0,
+    "NOVA_Case_Lid_Liner": 0,
+    "NOVA_Case_Hinge_Base": 0,
+    "NOVA_Case_Hinge_Lid": 0
+  },
+  "tri_counts": {
+    "NOVA_Case_Base": 7048,
+    "NOVA_Case_Lid": 5690,
+    "NOVA_Case_Lid_Liner": 4576,
+    "NOVA_Case_Hinge_Base": 376,
+    "NOVA_Case_Hinge_Lid": 280
+  },
+  "static_pairs": {
+    "NOVA_Case_Lid <-> NOVA_Case_Lid_Liner": {
+      "status": "SEPARATED",
+      "dist_mm": 0.0377,
+      "d_vf_mm": 0.0377,
+      "cand_pairs": 59516,
+      "overlap_pairs": 0,
+      "contained": false
+    },
+    "NOVA_Case_Lid <-> NOVA_Case_Hinge_Lid": {
+      "status": "SEPARATED",
+      "dist_mm": 0.4,
+      "d_vf_mm": 0.4,
+      "cand_pairs": 6102,
+      "overlap_pairs": 0,
+      "contained": false
+    },
+    "NOVA_Case_Hinge_Base <-> NOVA_Case_Base": {
+      "status": "SEPARATED",
+      "dist_mm": 0.1118,
+      "d_vf_mm": 0.1118,
+      "cand_pairs": 40409,
+      "overlap_pairs": 0,
+      "contained": false
+    }
+  },
+  "optical_labyrinth_test": {
+    "total_rays": 216,
+    "leak_count": 0,
+    "leaks": []
+  },
+  "trajectory_audit": {
+    "NOVA_Case_Lid <-> NOVA_Case_Base": {
+      "r_axis_mm": 29.7528,
+      "angles_tested_count": 141,
+      "key_angles": {
+        "0.0": {
+          "status": "SEPARATED",
+          "dist_mm": 0.2,
+          "d_vf_mm": 0.2,
+          "cand_pairs": 21076,
+          "overlap_pairs": 0,
+          "contained": false
+        },
+        "-45.0": {
+          "status": "SEPARATED",
+          "dist_mm": 0.558,
+          "d_vf_mm": 0.558,
+          "cand_pairs": 5119,
+          "overlap_pairs": 0,
+          "contained": false
+        },
+        "-95.0": {
+          "status": "SEPARATED",
+          "dist_mm": 0.7592,
+          "d_vf_mm": 0.7632,
+          "cand_pairs": 4763,
+          "overlap_pairs": 0,
+          "contained": false
+        }
+      },
+      "min_dist_mm": 0.183,
+      "min_dist_angle_deg": -1.75,
+      "collision_count": 0,
+      "collisions": [],
+      "intervals_total": 140,
+      "uncertified_count": 0,
+      "uncertified_intervals": []
+    },
+    "NOVA_Case_Lid_Liner <-> NOVA_Case_Base": {
+      "r_axis_mm": 27.715,
+      "angles_tested_count": 68,
+      "key_angles": {
+        "0.0": {
+          "status": "SEPARATED",
+          "dist_mm": 0.3999,
+          "d_vf_mm": 0.3999,
+          "cand_pairs": 20380,
+          "overlap_pairs": 0,
+          "contained": false
+        },
+        "-45.0": {
+          "status": "SEPARATED",
+          "dist_mm": 0.8236,
+          "d_vf_mm": 0.8236,
+          "cand_pairs": 2353,
+          "overlap_pairs": 0,
+          "contained": false
+        },
+        "-95.0": {
+          "status": "SEPARATED",
+          "dist_mm": 2.3116,
+          "d_vf_mm": 2.3163,
+          "cand_pairs": 3221,
+          "overlap_pairs": 0,
+          "contained": false
+        }
+      },
+      "min_dist_mm": 0.2566,
+      "min_dist_angle_deg": -12.0,
+      "collision_count": 0,
+      "collisions": [],
+      "intervals_total": 67,
+      "uncertified_count": 0,
+      "uncertified_intervals": []
+    },
+    "NOVA_Case_Hinge_Lid <-> NOVA_Case_Base": {
+      "r_axis_mm": 2.6239,
+      "angles_tested_count": 20,
+      "key_angles": {
+        "0.0": {
+          "status": "SEPARATED",
+          "dist_mm": 0.3841,
+          "d_vf_mm": 0.3841,
+          "cand_pairs": 19812,
+          "overlap_pairs": 0,
+          "contained": false
+        },
+        "-45.0": {
+          "status": "SEPARATED",
+          "dist_mm": 0.6799,
+          "d_vf_mm": 0.6799,
+          "cand_pairs": 20999,
+          "overlap_pairs": 0,
+          "contained": false
+        },
+        "-95.0": {
+          "status": "SEPARATED",
+          "dist_mm": 0.6844,
+          "d_vf_mm": 0.6849,
+          "cand_pairs": 21143,
+          "overlap_pairs": 0,
+          "contained": false
+        }
+      },
+      "min_dist_mm": 0.3841,
+      "min_dist_angle_deg": 0.0,
+      "collision_count": 0,
+      "collisions": [],
+      "intervals_total": 19,
+      "uncertified_count": 0,
+      "uncertified_intervals": []
+    },
+    "NOVA_Case_Hinge_Lid <-> NOVA_Case_Hinge_Base": {
+      "r_axis_mm": 2.6239,
+      "angles_tested_count": 20,
+      "key_angles": {
+        "0.0": {
+          "status": "SEPARATED",
+          "dist_mm": 0.1469,
+          "d_vf_mm": 0.15,
+          "cand_pairs": 26907,
+          "overlap_pairs": 0,
+          "contained": false
+        },
+        "-45.0": {
+          "status": "SEPARATED",
+          "dist_mm": 0.1469,
+          "d_vf_mm": 0.15,
+          "cand_pairs": 26919,
+          "overlap_pairs": 0,
+          "contained": false
+        },
+        "-95.0": {
+          "status": "SEPARATED",
+          "dist_mm": 0.1467,
+          "d_vf_mm": 0.1506,
+          "cand_pairs": 27114,
+          "overlap_pairs": 0,
+          "contained": false
+        }
+      },
+      "min_dist_mm": 0.1467,
+      "min_dist_angle_deg": -5.0,
+      "collision_count": 0,
+      "collisions": [],
+      "intervals_total": 19,
+      "uncertified_count": 0,
+      "uncertified_intervals": []
+    }
+  },
+  "runtime_s": 40.438,
+  "peak_rss_mb": 1003.73
+}

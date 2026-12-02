@@ -1,0 +1,2173 @@
+{
+  "mission": "13A-R4-D5-Compliance-Fix",
+  "all_acceptance_criteria_passed": true,
+  "criteria": {
+    "world_strength_0_88": true,
+    "L_Key_0_30": true,
+    "L_Rim_0_18": true,
+    "NegFill_Right_identical_to_M13A": true,
+    "NegFill_Right_identical_to_R2": true,
+    "DoF_f_9_0_preserved": true,
+    "materials_identical_to_M13A": true,
+    "only_authorized_parameters_changed": true,
+    "preset_verification_passed": true,
+    "all_protected_files_intact": true
+  },
+  "created_files": {
+    "preset_compliant": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Config/master_render_preset_r4_compliant.json",
+    "scene_compliant": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Scenes/NOVA_ONE_SHOT_04B_r4_compliant.blend"
+  },
+  "diff_r4_original_vs_r4_compliant": {
+    "NegFill_Right.location_m": {
+      "before_r4_orig": [
+        0.086,
+        -0.012,
+        0.028
+      ],
+      "after_r4_compliant": [
+        0.072,
+        -0.02,
+        0.026
+      ]
+    },
+    "NegFill_Right.rotation_euler": {
+      "before_r4_orig": [
+        1.611873,
+        -0.0,
+        -1.735945
+      ],
+      "after_r4_compliant": [
+        1.587095,
+        -0.0,
+        -1.902856
+      ]
+    },
+    "NegFill_Right.scale": {
+      "before_r4_orig": [
+        0.16,
+        0.16,
+        1.0
+      ],
+      "after_r4_compliant": [
+        0.11,
+        0.11,
+        1.0
+      ]
+    },
+    "lights.L_Key.energy": {
+      "before_r4_orig": 0.38,
+      "after_r4_compliant": 0.3
+    },
+    "lights.L_Rim.energy": {
+      "before_r4_orig": 0.2,
+      "after_r4_compliant": 0.18
+    },
+    "world.strength": {
+      "before_r4_orig": 0.62,
+      "after_r4_compliant": 0.88
+    }
+  },
+  "comparison": {
+    "M13A_prod": {
+      "objects": [
+        "Camera_Main_3Q",
+        "L_Key",
+        "L_Rim",
+        "NOVA_Earbud_L_Body",
+        "NOVA_Earbud_L_Nozzle",
+        "NOVA_Earbud_L_Tip",
+        "NOVA_Earbud_R_Body",
+        "NOVA_Earbud_R_Nozzle",
+        "NOVA_Earbud_R_Tip",
+        "NOVA_Lid_Pivot",
+        "NegFill_Right"
+      ],
+      "world": {
+        "color_linear": [
+          0.822786,
+          0.775822,
+          0.715693,
+          1.0
+        ],
+        "strength": 0.88
+      },
+      "lights": {
+        "L_Key": {
+          "type": "AREA",
+          "energy": 0.3,
+          "size_m": 0.16,
+          "size_y_m": 0.11,
+          "spread_rad": 1.48353,
+          "color": [
+            1.0,
+            0.96,
+            0.91
+          ],
+          "location_m": [
+            -0.065,
+            -0.09,
+            0.062
+          ],
+          "rotation_euler": [
+            1.249094,
+            -0.0,
+            -0.625485
+          ]
+        },
+        "L_Rim": {
+          "type": "AREA",
+          "energy": 0.18,
+          "size_m": 0.14,
+          "size_y_m": 0.08,
+          "spread_rad": 1.22173,
+          "color": [
+            1.0,
+            0.92,
+            0.84
+          ],
+          "location_m": [
+            0.045,
+            0.095,
+            0.05
+          ],
+          "rotation_euler": [
+            1.337308,
+            -0.0,
+            2.699219
+          ]
+        }
+      },
+      "NegFill_Right": {
+        "location_m": [
+          0.072,
+          -0.02,
+          0.026
+        ],
+        "rotation_euler": [
+          1.587095,
+          -0.0,
+          -1.902856
+        ],
+        "scale": [
+          0.11,
+          0.11,
+          1.0
+        ],
+        "visible_camera": false
+      },
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "PERSP",
+        "lens_mm": 85.0,
+        "dof_use": true,
+        "dof_aperture_fstop": 2.8,
+        "keyframes_evaluated": {
+          "f00": {
+            "location_m": [
+              0.098,
+              -0.128,
+              0.043
+            ],
+            "rotation_euler": [
+              1.455683,
+              -0.0,
+              0.643501
+            ],
+            "focus_distance_m": 0.172018
+          },
+          "f06": {
+            "location_m": [
+              0.097704,
+              -0.128296,
+              0.042889
+            ],
+            "rotation_euler": [
+              1.456412,
+              -0.0,
+              0.640923
+            ],
+            "focus_distance_m": 0.172018
+          },
+          "f36": {
+            "location_m": [
+              0.094,
+              -0.132,
+              0.0415
+            ],
+            "rotation_euler": [
+              1.46553,
+              0.0,
+              0.608689
+            ],
+            "focus_distance_m": 0.154462
+          },
+          "f59": {
+            "location_m": [
+              0.094,
+              -0.132,
+              0.0415
+            ],
+            "rotation_euler": [
+              1.46553,
+              0.0,
+              0.608689
+            ],
+            "focus_distance_m": 0.154462
+          }
+        }
+      },
+      "render_settings": {
+        "engine": "CYCLES",
+        "resolution": [
+          1920,
+          1080
+        ],
+        "fps": 24,
+        "frame_range": [
+          0,
+          59
+        ],
+        "film_transparent": true,
+        "color_mode": "RGBA",
+        "view_transform": "AgX",
+        "look": "AgX - Medium High Contrast",
+        "cycles_samples": 48
+      },
+      "materials": {
+        "DA_Warm_Satin_Titanium_v2": {
+          "name": "DA_Warm_Satin_Titanium_v2",
+          "nodes": {
+            "Bump": {
+              "type": "BUMP",
+              "inputs": {
+                "Strength": 0.04,
+                "Distance": 1.2e-05,
+                "Filter Width": 0.1,
+                "Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Map Range": {
+              "type": "MAP_RANGE",
+              "inputs": {
+                "From Min": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "From Max": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "To Min": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "To Max": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Steps": [
+                  4.0,
+                  4.0,
+                  4.0
+                ],
+                "Vector": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Material Output": {
+              "type": "OUTPUT_MATERIAL",
+              "inputs": {
+                "Displacement": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Thickness": 0.0
+              }
+            },
+            "Noise Texture": {
+              "type": "TEX_NOISE",
+              "inputs": {
+                "W": 0.0,
+                "Scale": 4500.0,
+                "Detail": 3.0,
+                "Roughness": 0.55,
+                "Lacunarity": 2.0,
+                "Offset": 0.0,
+                "Gain": 1.0,
+                "Distortion": 0.0
+              }
+            },
+            "Principled BSDF": {
+              "type": "BSDF_PRINCIPLED",
+              "inputs": {
+                "Base Color": [
+                  0.65,
+                  0.61,
+                  0.55,
+                  1.0
+                ],
+                "Metallic": 0.92,
+                "IOR": 1.5,
+                "Alpha": 1.0,
+                "Weight": 0.0,
+                "Diffuse Roughness": 0.0,
+                "Subsurface Weight": 0.0,
+                "Subsurface Radius": [
+                  1.0,
+                  0.2,
+                  0.1
+                ],
+                "Subsurface Scale": 0.05,
+                "Subsurface IOR": 1.4,
+                "Subsurface Anisotropy": 0.0,
+                "Specular IOR Level": 0.5,
+                "Specular Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Anisotropic": 0.22,
+                "Anisotropic Rotation": 0.0,
+                "Tangent": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Transmission Weight": 0.0,
+                "Coat Weight": 0.0,
+                "Coat Roughness": 0.03,
+                "Coat IOR": 1.5,
+                "Coat Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Coat Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Sheen Weight": 0.0,
+                "Sheen Roughness": 0.5,
+                "Sheen Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Strength": 0.0,
+                "Thin Film Thickness": 0.0,
+                "Thin Film IOR": 1.33
+              }
+            },
+            "Texture Coordinate": {
+              "type": "TEX_COORD",
+              "inputs": {}
+            }
+          }
+        },
+        "DA_Smoked_Silicone_v2": {
+          "name": "DA_Smoked_Silicone_v2",
+          "nodes": {
+            "Material Output": {
+              "type": "OUTPUT_MATERIAL",
+              "inputs": {
+                "Displacement": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Thickness": 0.0
+              }
+            },
+            "Principled BSDF": {
+              "type": "BSDF_PRINCIPLED",
+              "inputs": {
+                "Base Color": [
+                  0.115,
+                  0.12,
+                  0.132,
+                  1.0
+                ],
+                "Metallic": 0.0,
+                "Roughness": 0.62,
+                "IOR": 1.5,
+                "Alpha": 1.0,
+                "Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Weight": 0.0,
+                "Diffuse Roughness": 0.0,
+                "Subsurface Weight": 0.0,
+                "Subsurface Radius": [
+                  1.0,
+                  0.2,
+                  0.1
+                ],
+                "Subsurface Scale": 0.05,
+                "Subsurface IOR": 1.4,
+                "Subsurface Anisotropy": 0.0,
+                "Specular IOR Level": 0.5,
+                "Specular Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Anisotropic": 0.0,
+                "Anisotropic Rotation": 0.0,
+                "Tangent": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Transmission Weight": 0.0,
+                "Coat Weight": 0.0,
+                "Coat Roughness": 0.03,
+                "Coat IOR": 1.5,
+                "Coat Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Coat Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Sheen Weight": 0.0,
+                "Sheen Roughness": 0.5,
+                "Sheen Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Strength": 0.0,
+                "Thin Film Thickness": 0.0,
+                "Thin Film IOR": 1.33
+              }
+            }
+          }
+        },
+        "DA_Negative_Fill_v2": {
+          "name": "DA_Negative_Fill_v2",
+          "nodes": {
+            "Material Output": {
+              "type": "OUTPUT_MATERIAL",
+              "inputs": {
+                "Displacement": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Thickness": 0.0
+              }
+            },
+            "Principled BSDF": {
+              "type": "BSDF_PRINCIPLED",
+              "inputs": {
+                "Base Color": [
+                  0.006,
+                  0.006,
+                  0.007,
+                  1.0
+                ],
+                "Metallic": 0.0,
+                "Roughness": 1.0,
+                "IOR": 1.5,
+                "Alpha": 1.0,
+                "Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Weight": 0.0,
+                "Diffuse Roughness": 0.0,
+                "Subsurface Weight": 0.0,
+                "Subsurface Radius": [
+                  1.0,
+                  0.2,
+                  0.1
+                ],
+                "Subsurface Scale": 0.05,
+                "Subsurface IOR": 1.4,
+                "Subsurface Anisotropy": 0.0,
+                "Specular IOR Level": 0.0,
+                "Specular Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Anisotropic": 0.0,
+                "Anisotropic Rotation": 0.0,
+                "Tangent": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Transmission Weight": 0.0,
+                "Coat Weight": 0.0,
+                "Coat Roughness": 0.03,
+                "Coat IOR": 1.5,
+                "Coat Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Coat Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Sheen Weight": 0.0,
+                "Sheen Roughness": 0.5,
+                "Sheen Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Strength": 0.0,
+                "Thin Film Thickness": 0.0,
+                "Thin Film IOR": 1.33
+              }
+            }
+          }
+        }
+      }
+    },
+    "R2_proto": {
+      "objects": [
+        "Camera_Main_3Q",
+        "L_Key",
+        "L_Rim",
+        "NOVA_Earbud_L_Body",
+        "NOVA_Earbud_L_Nozzle",
+        "NOVA_Earbud_L_Tip",
+        "NOVA_Earbud_R_Body",
+        "NOVA_Earbud_R_Nozzle",
+        "NOVA_Earbud_R_Tip",
+        "NOVA_Lid_Pivot",
+        "NegFill_Right"
+      ],
+      "world": {
+        "color_linear": [
+          0.822786,
+          0.775822,
+          0.715693,
+          1.0
+        ],
+        "strength": 0.88
+      },
+      "lights": {
+        "L_Key": {
+          "type": "AREA",
+          "energy": 0.3,
+          "size_m": 0.16,
+          "size_y_m": 0.11,
+          "spread_rad": 1.48353,
+          "color": [
+            1.0,
+            0.96,
+            0.91
+          ],
+          "location_m": [
+            -0.065,
+            -0.09,
+            0.062
+          ],
+          "rotation_euler": [
+            1.249094,
+            -0.0,
+            -0.625485
+          ]
+        },
+        "L_Rim": {
+          "type": "AREA",
+          "energy": 0.18,
+          "size_m": 0.14,
+          "size_y_m": 0.08,
+          "spread_rad": 1.22173,
+          "color": [
+            1.0,
+            0.92,
+            0.84
+          ],
+          "location_m": [
+            0.045,
+            0.095,
+            0.05
+          ],
+          "rotation_euler": [
+            1.337308,
+            -0.0,
+            2.699219
+          ]
+        }
+      },
+      "NegFill_Right": {
+        "location_m": [
+          0.072,
+          -0.02,
+          0.026
+        ],
+        "rotation_euler": [
+          1.587095,
+          -0.0,
+          -1.902856
+        ],
+        "scale": [
+          0.11,
+          0.11,
+          1.0
+        ],
+        "visible_camera": false
+      },
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "PERSP",
+        "lens_mm": 85.0,
+        "dof_use": true,
+        "dof_aperture_fstop": 6.3,
+        "keyframes_evaluated": {
+          "f00": {
+            "location_m": [
+              0.098,
+              -0.128,
+              0.043
+            ],
+            "rotation_euler": [
+              1.455683,
+              -0.0,
+              0.643501
+            ],
+            "focus_distance_m": 0.170913
+          },
+          "f06": {
+            "location_m": [
+              0.097704,
+              -0.128296,
+              0.042889
+            ],
+            "rotation_euler": [
+              1.456412,
+              -0.0,
+              0.640923
+            ],
+            "focus_distance_m": 0.170913
+          },
+          "f36": {
+            "location_m": [
+              0.094,
+              -0.132,
+              0.0415
+            ],
+            "rotation_euler": [
+              1.46553,
+              0.0,
+              0.608689
+            ],
+            "focus_distance_m": 0.151949
+          },
+          "f59": {
+            "location_m": [
+              0.094,
+              -0.132,
+              0.0415
+            ],
+            "rotation_euler": [
+              1.46553,
+              0.0,
+              0.608689
+            ],
+            "focus_distance_m": 0.151949
+          }
+        }
+      },
+      "render_settings": {
+        "engine": "CYCLES",
+        "resolution": [
+          1920,
+          1080
+        ],
+        "fps": 24,
+        "frame_range": [
+          0,
+          59
+        ],
+        "film_transparent": true,
+        "color_mode": "RGBA",
+        "view_transform": "AgX",
+        "look": "AgX - Medium High Contrast",
+        "cycles_samples": 48
+      },
+      "materials": {
+        "DA_Warm_Satin_Titanium_v2": {
+          "name": "DA_Warm_Satin_Titanium_v2",
+          "nodes": {
+            "Bump": {
+              "type": "BUMP",
+              "inputs": {
+                "Strength": 0.04,
+                "Distance": 1.2e-05,
+                "Filter Width": 0.1,
+                "Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Map Range": {
+              "type": "MAP_RANGE",
+              "inputs": {
+                "From Min": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "From Max": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "To Min": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "To Max": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Steps": [
+                  4.0,
+                  4.0,
+                  4.0
+                ],
+                "Vector": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Material Output": {
+              "type": "OUTPUT_MATERIAL",
+              "inputs": {
+                "Displacement": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Thickness": 0.0
+              }
+            },
+            "Noise Texture": {
+              "type": "TEX_NOISE",
+              "inputs": {
+                "W": 0.0,
+                "Scale": 4500.0,
+                "Detail": 3.0,
+                "Roughness": 0.55,
+                "Lacunarity": 2.0,
+                "Offset": 0.0,
+                "Gain": 1.0,
+                "Distortion": 0.0
+              }
+            },
+            "Principled BSDF": {
+              "type": "BSDF_PRINCIPLED",
+              "inputs": {
+                "Base Color": [
+                  0.65,
+                  0.61,
+                  0.55,
+                  1.0
+                ],
+                "Metallic": 0.92,
+                "IOR": 1.5,
+                "Alpha": 1.0,
+                "Weight": 0.0,
+                "Diffuse Roughness": 0.0,
+                "Subsurface Weight": 0.0,
+                "Subsurface Radius": [
+                  1.0,
+                  0.2,
+                  0.1
+                ],
+                "Subsurface Scale": 0.05,
+                "Subsurface IOR": 1.4,
+                "Subsurface Anisotropy": 0.0,
+                "Specular IOR Level": 0.5,
+                "Specular Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Anisotropic": 0.22,
+                "Anisotropic Rotation": 0.0,
+                "Tangent": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Transmission Weight": 0.0,
+                "Coat Weight": 0.0,
+                "Coat Roughness": 0.03,
+                "Coat IOR": 1.5,
+                "Coat Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Coat Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Sheen Weight": 0.0,
+                "Sheen Roughness": 0.5,
+                "Sheen Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Strength": 0.0,
+                "Thin Film Thickness": 0.0,
+                "Thin Film IOR": 1.33
+              }
+            },
+            "Texture Coordinate": {
+              "type": "TEX_COORD",
+              "inputs": {}
+            }
+          }
+        },
+        "DA_Smoked_Silicone_v2": {
+          "name": "DA_Smoked_Silicone_v2",
+          "nodes": {
+            "Material Output": {
+              "type": "OUTPUT_MATERIAL",
+              "inputs": {
+                "Displacement": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Thickness": 0.0
+              }
+            },
+            "Principled BSDF": {
+              "type": "BSDF_PRINCIPLED",
+              "inputs": {
+                "Base Color": [
+                  0.115,
+                  0.12,
+                  0.132,
+                  1.0
+                ],
+                "Metallic": 0.0,
+                "Roughness": 0.62,
+                "IOR": 1.5,
+                "Alpha": 1.0,
+                "Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Weight": 0.0,
+                "Diffuse Roughness": 0.0,
+                "Subsurface Weight": 0.0,
+                "Subsurface Radius": [
+                  1.0,
+                  0.2,
+                  0.1
+                ],
+                "Subsurface Scale": 0.05,
+                "Subsurface IOR": 1.4,
+                "Subsurface Anisotropy": 0.0,
+                "Specular IOR Level": 0.5,
+                "Specular Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Anisotropic": 0.0,
+                "Anisotropic Rotation": 0.0,
+                "Tangent": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Transmission Weight": 0.0,
+                "Coat Weight": 0.0,
+                "Coat Roughness": 0.03,
+                "Coat IOR": 1.5,
+                "Coat Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Coat Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Sheen Weight": 0.0,
+                "Sheen Roughness": 0.5,
+                "Sheen Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Strength": 0.0,
+                "Thin Film Thickness": 0.0,
+                "Thin Film IOR": 1.33
+              }
+            }
+          }
+        },
+        "DA_Negative_Fill_v2": {
+          "name": "DA_Negative_Fill_v2",
+          "nodes": {
+            "Material Output": {
+              "type": "OUTPUT_MATERIAL",
+              "inputs": {
+                "Displacement": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Thickness": 0.0
+              }
+            },
+            "Principled BSDF": {
+              "type": "BSDF_PRINCIPLED",
+              "inputs": {
+                "Base Color": [
+                  0.006,
+                  0.006,
+                  0.007,
+                  1.0
+                ],
+                "Metallic": 0.0,
+                "Roughness": 1.0,
+                "IOR": 1.5,
+                "Alpha": 1.0,
+                "Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Weight": 0.0,
+                "Diffuse Roughness": 0.0,
+                "Subsurface Weight": 0.0,
+                "Subsurface Radius": [
+                  1.0,
+                  0.2,
+                  0.1
+                ],
+                "Subsurface Scale": 0.05,
+                "Subsurface IOR": 1.4,
+                "Subsurface Anisotropy": 0.0,
+                "Specular IOR Level": 0.0,
+                "Specular Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Anisotropic": 0.0,
+                "Anisotropic Rotation": 0.0,
+                "Tangent": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Transmission Weight": 0.0,
+                "Coat Weight": 0.0,
+                "Coat Roughness": 0.03,
+                "Coat IOR": 1.5,
+                "Coat Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Coat Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Sheen Weight": 0.0,
+                "Sheen Roughness": 0.5,
+                "Sheen Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Strength": 0.0,
+                "Thin Film Thickness": 0.0,
+                "Thin Film IOR": 1.33
+              }
+            }
+          }
+        }
+      }
+    },
+    "R4_original": {
+      "objects": [
+        "Camera_Main_3Q",
+        "L_Key",
+        "L_Rim",
+        "NOVA_Earbud_L_Body",
+        "NOVA_Earbud_L_Nozzle",
+        "NOVA_Earbud_L_Tip",
+        "NOVA_Earbud_R_Body",
+        "NOVA_Earbud_R_Nozzle",
+        "NOVA_Earbud_R_Tip",
+        "NOVA_Lid_Pivot",
+        "NegFill_Right"
+      ],
+      "world": {
+        "color_linear": [
+          0.822786,
+          0.775822,
+          0.715693,
+          1.0
+        ],
+        "strength": 0.62
+      },
+      "lights": {
+        "L_Key": {
+          "type": "AREA",
+          "energy": 0.38,
+          "size_m": 0.16,
+          "size_y_m": 0.11,
+          "spread_rad": 1.48353,
+          "color": [
+            1.0,
+            0.96,
+            0.91
+          ],
+          "location_m": [
+            -0.065,
+            -0.09,
+            0.062
+          ],
+          "rotation_euler": [
+            1.249094,
+            -0.0,
+            -0.625485
+          ]
+        },
+        "L_Rim": {
+          "type": "AREA",
+          "energy": 0.2,
+          "size_m": 0.14,
+          "size_y_m": 0.08,
+          "spread_rad": 1.22173,
+          "color": [
+            1.0,
+            0.92,
+            0.84
+          ],
+          "location_m": [
+            0.045,
+            0.095,
+            0.05
+          ],
+          "rotation_euler": [
+            1.337308,
+            -0.0,
+            2.699219
+          ]
+        }
+      },
+      "NegFill_Right": {
+        "location_m": [
+          0.086,
+          -0.012,
+          0.028
+        ],
+        "rotation_euler": [
+          1.611873,
+          -0.0,
+          -1.735945
+        ],
+        "scale": [
+          0.16,
+          0.16,
+          1.0
+        ],
+        "visible_camera": false
+      },
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "PERSP",
+        "lens_mm": 85.0,
+        "dof_use": true,
+        "dof_aperture_fstop": 9.0,
+        "keyframes_evaluated": {
+          "f00": {
+            "location_m": [
+              0.098,
+              -0.128,
+              0.043
+            ],
+            "rotation_euler": [
+              1.455683,
+              -0.0,
+              0.643501
+            ],
+            "focus_distance_m": 0.170913
+          },
+          "f06": {
+            "location_m": [
+              0.097704,
+              -0.128296,
+              0.042889
+            ],
+            "rotation_euler": [
+              1.456412,
+              -0.0,
+              0.640923
+            ],
+            "focus_distance_m": 0.170913
+          },
+          "f36": {
+            "location_m": [
+              0.094,
+              -0.132,
+              0.0415
+            ],
+            "rotation_euler": [
+              1.46553,
+              0.0,
+              0.608689
+            ],
+            "focus_distance_m": 0.151949
+          },
+          "f59": {
+            "location_m": [
+              0.094,
+              -0.132,
+              0.0415
+            ],
+            "rotation_euler": [
+              1.46553,
+              0.0,
+              0.608689
+            ],
+            "focus_distance_m": 0.151949
+          }
+        }
+      },
+      "render_settings": {
+        "engine": "CYCLES",
+        "resolution": [
+          1920,
+          1080
+        ],
+        "fps": 24,
+        "frame_range": [
+          0,
+          59
+        ],
+        "film_transparent": true,
+        "color_mode": "RGBA",
+        "view_transform": "AgX",
+        "look": "AgX - Medium High Contrast",
+        "cycles_samples": 48
+      },
+      "materials": {
+        "DA_Warm_Satin_Titanium_v2": {
+          "name": "DA_Warm_Satin_Titanium_v2",
+          "nodes": {
+            "Bump": {
+              "type": "BUMP",
+              "inputs": {
+                "Strength": 0.04,
+                "Distance": 1.2e-05,
+                "Filter Width": 0.1,
+                "Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Map Range": {
+              "type": "MAP_RANGE",
+              "inputs": {
+                "From Min": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "From Max": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "To Min": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "To Max": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Steps": [
+                  4.0,
+                  4.0,
+                  4.0
+                ],
+                "Vector": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Material Output": {
+              "type": "OUTPUT_MATERIAL",
+              "inputs": {
+                "Displacement": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Thickness": 0.0
+              }
+            },
+            "Noise Texture": {
+              "type": "TEX_NOISE",
+              "inputs": {
+                "W": 0.0,
+                "Scale": 4500.0,
+                "Detail": 3.0,
+                "Roughness": 0.55,
+                "Lacunarity": 2.0,
+                "Offset": 0.0,
+                "Gain": 1.0,
+                "Distortion": 0.0
+              }
+            },
+            "Principled BSDF": {
+              "type": "BSDF_PRINCIPLED",
+              "inputs": {
+                "Base Color": [
+                  0.65,
+                  0.61,
+                  0.55,
+                  1.0
+                ],
+                "Metallic": 0.92,
+                "IOR": 1.5,
+                "Alpha": 1.0,
+                "Weight": 0.0,
+                "Diffuse Roughness": 0.0,
+                "Subsurface Weight": 0.0,
+                "Subsurface Radius": [
+                  1.0,
+                  0.2,
+                  0.1
+                ],
+                "Subsurface Scale": 0.05,
+                "Subsurface IOR": 1.4,
+                "Subsurface Anisotropy": 0.0,
+                "Specular IOR Level": 0.5,
+                "Specular Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Anisotropic": 0.22,
+                "Anisotropic Rotation": 0.0,
+                "Tangent": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Transmission Weight": 0.0,
+                "Coat Weight": 0.0,
+                "Coat Roughness": 0.03,
+                "Coat IOR": 1.5,
+                "Coat Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Coat Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Sheen Weight": 0.0,
+                "Sheen Roughness": 0.5,
+                "Sheen Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Strength": 0.0,
+                "Thin Film Thickness": 0.0,
+                "Thin Film IOR": 1.33
+              }
+            },
+            "Texture Coordinate": {
+              "type": "TEX_COORD",
+              "inputs": {}
+            }
+          }
+        },
+        "DA_Smoked_Silicone_v2": {
+          "name": "DA_Smoked_Silicone_v2",
+          "nodes": {
+            "Material Output": {
+              "type": "OUTPUT_MATERIAL",
+              "inputs": {
+                "Displacement": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Thickness": 0.0
+              }
+            },
+            "Principled BSDF": {
+              "type": "BSDF_PRINCIPLED",
+              "inputs": {
+                "Base Color": [
+                  0.115,
+                  0.12,
+                  0.132,
+                  1.0
+                ],
+                "Metallic": 0.0,
+                "Roughness": 0.62,
+                "IOR": 1.5,
+                "Alpha": 1.0,
+                "Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Weight": 0.0,
+                "Diffuse Roughness": 0.0,
+                "Subsurface Weight": 0.0,
+                "Subsurface Radius": [
+                  1.0,
+                  0.2,
+                  0.1
+                ],
+                "Subsurface Scale": 0.05,
+                "Subsurface IOR": 1.4,
+                "Subsurface Anisotropy": 0.0,
+                "Specular IOR Level": 0.5,
+                "Specular Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Anisotropic": 0.0,
+                "Anisotropic Rotation": 0.0,
+                "Tangent": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Transmission Weight": 0.0,
+                "Coat Weight": 0.0,
+                "Coat Roughness": 0.03,
+                "Coat IOR": 1.5,
+                "Coat Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Coat Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Sheen Weight": 0.0,
+                "Sheen Roughness": 0.5,
+                "Sheen Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Strength": 0.0,
+                "Thin Film Thickness": 0.0,
+                "Thin Film IOR": 1.33
+              }
+            }
+          }
+        },
+        "DA_Negative_Fill_v2": {
+          "name": "DA_Negative_Fill_v2",
+          "nodes": {
+            "Material Output": {
+              "type": "OUTPUT_MATERIAL",
+              "inputs": {
+                "Displacement": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Thickness": 0.0
+              }
+            },
+            "Principled BSDF": {
+              "type": "BSDF_PRINCIPLED",
+              "inputs": {
+                "Base Color": [
+                  0.006,
+                  0.006,
+                  0.007,
+                  1.0
+                ],
+                "Metallic": 0.0,
+                "Roughness": 1.0,
+                "IOR": 1.5,
+                "Alpha": 1.0,
+                "Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Weight": 0.0,
+                "Diffuse Roughness": 0.0,
+                "Subsurface Weight": 0.0,
+                "Subsurface Radius": [
+                  1.0,
+                  0.2,
+                  0.1
+                ],
+                "Subsurface Scale": 0.05,
+                "Subsurface IOR": 1.4,
+                "Subsurface Anisotropy": 0.0,
+                "Specular IOR Level": 0.0,
+                "Specular Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Anisotropic": 0.0,
+                "Anisotropic Rotation": 0.0,
+                "Tangent": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Transmission Weight": 0.0,
+                "Coat Weight": 0.0,
+                "Coat Roughness": 0.03,
+                "Coat IOR": 1.5,
+                "Coat Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Coat Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Sheen Weight": 0.0,
+                "Sheen Roughness": 0.5,
+                "Sheen Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Strength": 0.0,
+                "Thin Film Thickness": 0.0,
+                "Thin Film IOR": 1.33
+              }
+            }
+          }
+        }
+      }
+    },
+    "R4_compliant": {
+      "objects": [
+        "Camera_Main_3Q",
+        "L_Key",
+        "L_Rim",
+        "NOVA_Earbud_L_Body",
+        "NOVA_Earbud_L_Nozzle",
+        "NOVA_Earbud_L_Tip",
+        "NOVA_Earbud_R_Body",
+        "NOVA_Earbud_R_Nozzle",
+        "NOVA_Earbud_R_Tip",
+        "NOVA_Lid_Pivot",
+        "NegFill_Right"
+      ],
+      "world": {
+        "color_linear": [
+          0.822786,
+          0.775822,
+          0.715693,
+          1.0
+        ],
+        "strength": 0.88
+      },
+      "lights": {
+        "L_Key": {
+          "type": "AREA",
+          "energy": 0.3,
+          "size_m": 0.16,
+          "size_y_m": 0.11,
+          "spread_rad": 1.48353,
+          "color": [
+            1.0,
+            0.96,
+            0.91
+          ],
+          "location_m": [
+            -0.065,
+            -0.09,
+            0.062
+          ],
+          "rotation_euler": [
+            1.249094,
+            -0.0,
+            -0.625485
+          ]
+        },
+        "L_Rim": {
+          "type": "AREA",
+          "energy": 0.18,
+          "size_m": 0.14,
+          "size_y_m": 0.08,
+          "spread_rad": 1.22173,
+          "color": [
+            1.0,
+            0.92,
+            0.84
+          ],
+          "location_m": [
+            0.045,
+            0.095,
+            0.05
+          ],
+          "rotation_euler": [
+            1.337308,
+            -0.0,
+            2.699219
+          ]
+        }
+      },
+      "NegFill_Right": {
+        "location_m": [
+          0.072,
+          -0.02,
+          0.026
+        ],
+        "rotation_euler": [
+          1.587095,
+          -0.0,
+          -1.902856
+        ],
+        "scale": [
+          0.11,
+          0.11,
+          1.0
+        ],
+        "visible_camera": false
+      },
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "PERSP",
+        "lens_mm": 85.0,
+        "dof_use": true,
+        "dof_aperture_fstop": 9.0,
+        "keyframes_evaluated": {
+          "f00": {
+            "location_m": [
+              0.098,
+              -0.128,
+              0.043
+            ],
+            "rotation_euler": [
+              1.455683,
+              -0.0,
+              0.643501
+            ],
+            "focus_distance_m": 0.170913
+          },
+          "f06": {
+            "location_m": [
+              0.097704,
+              -0.128296,
+              0.042889
+            ],
+            "rotation_euler": [
+              1.456412,
+              -0.0,
+              0.640923
+            ],
+            "focus_distance_m": 0.170913
+          },
+          "f36": {
+            "location_m": [
+              0.094,
+              -0.132,
+              0.0415
+            ],
+            "rotation_euler": [
+              1.46553,
+              0.0,
+              0.608689
+            ],
+            "focus_distance_m": 0.151949
+          },
+          "f59": {
+            "location_m": [
+              0.094,
+              -0.132,
+              0.0415
+            ],
+            "rotation_euler": [
+              1.46553,
+              0.0,
+              0.608689
+            ],
+            "focus_distance_m": 0.151949
+          }
+        }
+      },
+      "render_settings": {
+        "engine": "CYCLES",
+        "resolution": [
+          1920,
+          1080
+        ],
+        "fps": 24,
+        "frame_range": [
+          0,
+          59
+        ],
+        "film_transparent": true,
+        "color_mode": "RGBA",
+        "view_transform": "AgX",
+        "look": "AgX - Medium High Contrast",
+        "cycles_samples": 48
+      },
+      "materials": {
+        "DA_Warm_Satin_Titanium_v2": {
+          "name": "DA_Warm_Satin_Titanium_v2",
+          "nodes": {
+            "Bump": {
+              "type": "BUMP",
+              "inputs": {
+                "Strength": 0.04,
+                "Distance": 1.2e-05,
+                "Filter Width": 0.1,
+                "Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Map Range": {
+              "type": "MAP_RANGE",
+              "inputs": {
+                "From Min": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "From Max": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "To Min": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "To Max": [
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Steps": [
+                  4.0,
+                  4.0,
+                  4.0
+                ],
+                "Vector": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "Material Output": {
+              "type": "OUTPUT_MATERIAL",
+              "inputs": {
+                "Displacement": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Thickness": 0.0
+              }
+            },
+            "Noise Texture": {
+              "type": "TEX_NOISE",
+              "inputs": {
+                "W": 0.0,
+                "Scale": 4500.0,
+                "Detail": 3.0,
+                "Roughness": 0.55,
+                "Lacunarity": 2.0,
+                "Offset": 0.0,
+                "Gain": 1.0,
+                "Distortion": 0.0
+              }
+            },
+            "Principled BSDF": {
+              "type": "BSDF_PRINCIPLED",
+              "inputs": {
+                "Base Color": [
+                  0.65,
+                  0.61,
+                  0.55,
+                  1.0
+                ],
+                "Metallic": 0.92,
+                "IOR": 1.5,
+                "Alpha": 1.0,
+                "Weight": 0.0,
+                "Diffuse Roughness": 0.0,
+                "Subsurface Weight": 0.0,
+                "Subsurface Radius": [
+                  1.0,
+                  0.2,
+                  0.1
+                ],
+                "Subsurface Scale": 0.05,
+                "Subsurface IOR": 1.4,
+                "Subsurface Anisotropy": 0.0,
+                "Specular IOR Level": 0.5,
+                "Specular Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Anisotropic": 0.22,
+                "Anisotropic Rotation": 0.0,
+                "Tangent": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Transmission Weight": 0.0,
+                "Coat Weight": 0.0,
+                "Coat Roughness": 0.03,
+                "Coat IOR": 1.5,
+                "Coat Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Coat Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Sheen Weight": 0.0,
+                "Sheen Roughness": 0.5,
+                "Sheen Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Strength": 0.0,
+                "Thin Film Thickness": 0.0,
+                "Thin Film IOR": 1.33
+              }
+            },
+            "Texture Coordinate": {
+              "type": "TEX_COORD",
+              "inputs": {}
+            }
+          }
+        },
+        "DA_Smoked_Silicone_v2": {
+          "name": "DA_Smoked_Silicone_v2",
+          "nodes": {
+            "Material Output": {
+              "type": "OUTPUT_MATERIAL",
+              "inputs": {
+                "Displacement": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Thickness": 0.0
+              }
+            },
+            "Principled BSDF": {
+              "type": "BSDF_PRINCIPLED",
+              "inputs": {
+                "Base Color": [
+                  0.115,
+                  0.12,
+                  0.132,
+                  1.0
+                ],
+                "Metallic": 0.0,
+                "Roughness": 0.62,
+                "IOR": 1.5,
+                "Alpha": 1.0,
+                "Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Weight": 0.0,
+                "Diffuse Roughness": 0.0,
+                "Subsurface Weight": 0.0,
+                "Subsurface Radius": [
+                  1.0,
+                  0.2,
+                  0.1
+                ],
+                "Subsurface Scale": 0.05,
+                "Subsurface IOR": 1.4,
+                "Subsurface Anisotropy": 0.0,
+                "Specular IOR Level": 0.5,
+                "Specular Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Anisotropic": 0.0,
+                "Anisotropic Rotation": 0.0,
+                "Tangent": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Transmission Weight": 0.0,
+                "Coat Weight": 0.0,
+                "Coat Roughness": 0.03,
+                "Coat IOR": 1.5,
+                "Coat Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Coat Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Sheen Weight": 0.0,
+                "Sheen Roughness": 0.5,
+                "Sheen Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Strength": 0.0,
+                "Thin Film Thickness": 0.0,
+                "Thin Film IOR": 1.33
+              }
+            }
+          }
+        },
+        "DA_Negative_Fill_v2": {
+          "name": "DA_Negative_Fill_v2",
+          "nodes": {
+            "Material Output": {
+              "type": "OUTPUT_MATERIAL",
+              "inputs": {
+                "Displacement": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Thickness": 0.0
+              }
+            },
+            "Principled BSDF": {
+              "type": "BSDF_PRINCIPLED",
+              "inputs": {
+                "Base Color": [
+                  0.006,
+                  0.006,
+                  0.007,
+                  1.0
+                ],
+                "Metallic": 0.0,
+                "Roughness": 1.0,
+                "IOR": 1.5,
+                "Alpha": 1.0,
+                "Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Weight": 0.0,
+                "Diffuse Roughness": 0.0,
+                "Subsurface Weight": 0.0,
+                "Subsurface Radius": [
+                  1.0,
+                  0.2,
+                  0.1
+                ],
+                "Subsurface Scale": 0.05,
+                "Subsurface IOR": 1.4,
+                "Subsurface Anisotropy": 0.0,
+                "Specular IOR Level": 0.0,
+                "Specular Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Anisotropic": 0.0,
+                "Anisotropic Rotation": 0.0,
+                "Tangent": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Transmission Weight": 0.0,
+                "Coat Weight": 0.0,
+                "Coat Roughness": 0.03,
+                "Coat IOR": 1.5,
+                "Coat Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Coat Normal": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "Sheen Weight": 0.0,
+                "Sheen Roughness": 0.5,
+                "Sheen Tint": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Color": [
+                  1.0,
+                  1.0,
+                  1.0,
+                  1.0
+                ],
+                "Emission Strength": 0.0,
+                "Thin Film Thickness": 0.0,
+                "Thin Film IOR": 1.33
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "protected_integrity": {
+    "Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Scenes/NOVA_ONE_SHOT_04B_prod.blend": {
+      "intact": true,
+      "sha256": "d83a487c12b8d09b4588537c481d341c44a6450eb17c07f2d96a20a7da853c5b",
+      "size_bytes": 368185
+    },
+    "Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Config/master_render_preset.json": {
+      "intact": true,
+      "sha256": "f5255e5724b73a423d15a12c3c269082b7a55b3fdd14c65a869910f180d00311",
+      "size_bytes": 11340
+    },
+    "Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Scenes/NOVA_ONE_SHOT_04B_proto.blend": {
+      "intact": true,
+      "sha256": "37ca342d20c7c58fcef097c2fa244ee1dfbbfbf03a4f3c690ae226a1b2f2bd39",
+      "size_bytes": 368197
+    },
+    "Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Scenes/NOVA_ONE_SHOT_01_r4.blend": {
+      "intact": true,
+      "sha256": "aa68994e121de4f8b5598eb8da3f3b2ad32d234f1df415891532614553722aad",
+      "size_bytes": 368019
+    },
+    "Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Scenes/NOVA_ONE_SHOT_02_r4.blend": {
+      "intact": true,
+      "sha256": "c6ed19f787eb056ff3c464b8309bef65b95cafdf2ed18c3bd59341b4e39b5ed1",
+      "size_bytes": 379939
+    },
+    "Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Scenes/NOVA_ONE_SHOT_03_r4.blend": {
+      "intact": true,
+      "sha256": "25292ca793e08624c941d6da50af286b360359aac2ca108e855802f3ae167697",
+      "size_bytes": 371021
+    },
+    "Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Scenes/NOVA_ONE_SHOT_04B_r4.blend": {
+      "intact": true,
+      "sha256": "e8e7ee1bc401850a31b527e66cf8952017e8bed7c9c8b73cde28cdc00bb8a943",
+      "size_bytes": 368393
+    },
+    "Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Scenes/NOVA_ONE_SHOT_05_r4.blend": {
+      "intact": true,
+      "sha256": "c3773ea822c48ed44e3d2da48db634fbf222aaad4218cf299d6e1c1fe5694397",
+      "size_bytes": 369301
+    },
+    "Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Config/master_render_preset_r4.json": {
+      "intact": true,
+      "sha256": "f68274a8dab6d4ef330bae2cfba61e274afc77386140dde5056d909f839ff09a",
+      "size_bytes": 11893
+    },
+    "Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Videos/NOVA_ONE_R4_Full_Preview_EEVEE_540p_24fps.mp4": {
+      "intact": true,
+      "sha256": "4116b7490392a86a6f133883ba9ee9e0a3c3d32d3171cdebfbc8105bde1acc1c",
+      "size_bytes": 658905
+    },
+    "LAB_STATUS.md": {
+      "intact": true,
+      "sha256": "e8e5018b95d2678eda9f7b9263d8e120f7ce5a062aaf6b8c95c7ad99ec5bd289",
+      "size_bytes": 8201
+    },
+    "AGENTS.md": {
+      "intact": true,
+      "sha256": "ad690a0f4b686ec00ecf16d21ba9fdd5a56d326825f4a1eb152017c356ecacd1",
+      "size_bytes": 5433
+    },
+    "Motion_Graphics_Production_Lab_Charte_et_Architecture_v0.4.md": {
+      "intact": true,
+      "sha256": "f3b448c2f80a76f3d7763a347c5cc5affb72bcff77f5050f76cb30c11ee3d8da",
+      "size_bytes": 15425
+    },
+    "Motion_Graphics_Production_Lab_Guide_Maitre_Agents_IA_v1.3.md": {
+      "intact": true,
+      "sha256": "7f861ba7ee2be038e55d1cebeea079907bbc766717c350dd1d803a7fd3aa049b",
+      "size_bytes": 16180
+    },
+    "Motion_Graphics_Production_Lab_Journal_de_Progression_v0.8.md": {
+      "intact": true,
+      "sha256": "585faef1ae3bc702abece3532fa578862d991f4d0ca19fa97c556ef79c4fa557",
+      "size_bytes": 112653
+    }
+  }
+}

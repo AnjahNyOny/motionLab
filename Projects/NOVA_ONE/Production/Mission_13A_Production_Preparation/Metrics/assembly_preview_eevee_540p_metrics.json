@@ -1,0 +1,31 @@
+{
+  "profile": "preview_eevee_540p",
+  "output_video": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Videos/NOVA_ONE_Full_Preview_EEVEE_540p_24fps.mp4",
+  "export_s": 1.161,
+  "audio": {
+    "target_lufs": -14.0,
+    "measured_post_lufs": -14.0,
+    "measured_post_peak_dbfs": -4.0,
+    "transients_s": [
+      5.0,
+      8.25,
+      10.5
+    ]
+  },
+  "ffprobe": {
+    "file": "NOVA_ONE_Full_Preview_EEVEE_540p_24fps.mp4",
+    "size_bytes": 771282,
+    "duration_s": 13.0,
+    "overall_bitrate_bps": 474635,
+    "video_codec": "h264",
+    "width": 960,
+    "height": 540,
+    "fps": "24/1",
+    "nb_frames": 312,
+    "nb_read_frames": 312,
+    "pix_fmt": "yuv420p",
+    "audio_codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2
+  }
+}

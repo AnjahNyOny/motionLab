@@ -1,0 +1,21 @@
+{
+  "engine": "SVG + rsvg-convert (1920x1080 RGBA)",
+  "SHOT_04B_18f_1080p": {
+    "nb_frames": 18,
+    "total_s": 1.84,
+    "ms_per_frame": 102.22,
+    "avg_png_kb": 76.53
+  },
+  "SHOT_05_12f_1080p": {
+    "nb_frames": 12,
+    "range": [
+      6,
+      17
+    ],
+    "total_s": 2.665,
+    "ms_per_pair": 222.08,
+    "avg_overlay_kb": 73.31,
+    "avg_mask_kb": 8.16
+  },
+  "peak_rss_mb": 20.16
+}

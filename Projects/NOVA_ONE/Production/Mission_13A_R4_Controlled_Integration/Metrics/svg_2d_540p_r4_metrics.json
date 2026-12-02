@@ -1,0 +1,66 @@
+{
+  "mission": "13A-R4",
+  "resolution": [
+    960,
+    540
+  ],
+  "res_key": "540p",
+  "shots": {
+    "SHOT_01": {
+      "global_range": [
+        0,
+        59
+      ],
+      "frame_count": 60,
+      "png_files_generated": 60,
+      "elapsed_s": 2.256,
+      "total_kb": 1278.1
+    },
+    "SHOT_02": {
+      "global_range": [
+        60,
+        119
+      ],
+      "frame_count": 60,
+      "png_files_generated": 60,
+      "elapsed_s": 2.197,
+      "total_kb": 163.4
+    },
+    "SHOT_03": {
+      "global_range": [
+        120,
+        191
+      ],
+      "frame_count": 72,
+      "png_files_generated": 144,
+      "elapsed_s": 5.316,
+      "total_kb": 2375.25
+    },
+    "SHOT_04B": {
+      "global_range": [
+        192,
+        251
+      ],
+      "frame_count": 60,
+      "png_files_generated": 60,
+      "elapsed_s": 2.315,
+      "total_kb": 1687.98
+    },
+    "SHOT_05": {
+      "global_range": [
+        252,
+        311
+      ],
+      "frame_count": 60,
+      "png_files_generated": 60,
+      "elapsed_s": 6.281,
+      "total_kb": 1738.31
+    }
+  },
+  "transition_a1": {
+    "files_generated": 20,
+    "total_kb": 48.16
+  },
+  "total_elapsed_s": 18.405,
+  "peak_rss_mb": 87.86
+}

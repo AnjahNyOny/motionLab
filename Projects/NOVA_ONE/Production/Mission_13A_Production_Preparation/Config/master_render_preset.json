@@ -1,0 +1,338 @@
+{
+  "schema_version": "1.0.0",
+  "project": "NOVA_ONE",
+  "title": "Threshold of Silence",
+  "art_direction": "Sculpted Acoustic Studio (C_Revised)",
+  "blender_target_version": "5.1.0",
+  "source_model_readonly": "Projects/NOVA_ONE/Greybox_v006_A2_Sculptural_Study/Blender/NOVA_ONE_v006_Variant_B.blend",
+  "global": {
+    "fps": 24,
+    "fps_base": 1.0,
+    "total_frames": 312,
+    "duration_s": 13.0,
+    "aspect_ratio": "16:9",
+    "color_management": {
+      "display_device": "sRGB",
+      "view_transform": "AgX",
+      "look": "AgX - Medium High Contrast",
+      "exposure": 0.0,
+      "gamma": 1.0
+    },
+    "image_settings": {
+      "file_format": "PNG",
+      "color_depth": "8"
+    },
+    "cycles": {
+      "device": "GPU",
+      "compute_device_type": "METAL",
+      "samples": 48,
+      "use_adaptive_sampling": true,
+      "adaptive_threshold": 0.02,
+      "use_denoising": true,
+      "denoiser": "OPENIMAGEDENOISE",
+      "max_bounces": 4,
+      "diffuse_bounces": 2,
+      "glossy_bounces": 2
+    },
+    "eevee": {
+      "taa_render_samples": 32,
+      "use_raytracing": true,
+      "use_shadows": true
+    },
+    "compositing": {
+      "dark_bg_hex": "#16181C",
+      "light_bg_hex": "#EAE4DC",
+      "accent_hex": "#C98A54",
+      "stone_ring_hex": "#C4BCB0",
+      "ink_hex": "#1A1C20",
+      "video_codec": "libx264",
+      "crf": 18,
+      "preset": "medium",
+      "pix_fmt": "yuv420p",
+      "audio_codec": "aac",
+      "audio_bitrate": "192k",
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_target_lufs": -14.0,
+      "audio_max_peak_dbfs": -1.0,
+      "anti_banding_grain_cycles_1080p": false,
+      "anti_banding_grain_cycles_720p_legacy": true,
+      "anti_banding_grain_eevee_preview": false,
+      "anti_banding_grain_status": "NON CERTIFIÉ (arbitrage humain requis avant Mission 13B)"
+    }
+  },
+  "profiles": {
+    "master_cycles_1080p": {
+      "engine_family": "CYCLES",
+      "resolution": [1920, 1080],
+      "resolution_percentage": 100,
+      "samples": 48,
+      "baked_default": true,
+      "description": "Profil maître de production final (Cycles Metal 1080p, 48 spp + OIDN + AgX Medium High Contrast)."
+    },
+    "preview_eevee_540p": {
+      "engine_family": "EEVEE",
+      "resolution": [960, 540],
+      "resolution_percentage": 100,
+      "samples": 32,
+      "baked_default": false,
+      "description": "Profil de prévisualisation rapide EEVEE 540p pour validation des 312 frames avant Cycles."
+    },
+    "legacy_cycles_720p": {
+      "engine_family": "CYCLES",
+      "resolution": [1280, 720],
+      "resolution_percentage": 100,
+      "samples": 36,
+      "baked_default": false,
+      "description": "Profil de reproductibilité du pilote Mission 12 (Cycles Metal 720p, 36 spp)."
+    }
+  },
+  "shots_order": ["SHOT_01", "SHOT_02", "SHOT_03", "SHOT_04B", "SHOT_05"],
+  "shots": {
+    "SHOT_01": {
+      "blend_file": "Scenes/NOVA_ONE_SHOT_01_prod.blend",
+      "global_start": 0,
+      "global_end": 59,
+      "frame_count": 60,
+      "global_offset": 0,
+      "local_start": 0,
+      "local_end": 59,
+      "duration_s": 2.5,
+      "world_hex": "#16181C",
+      "world_strength": 0.55,
+      "visible_earbuds": ["R"],
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "ORTHO",
+        "ortho_scale_start_mm": 85.1,
+        "ortho_scale_end_mm": 80.0,
+        "dof_use": false,
+        "dof_aperture_fstop": 2.8
+      },
+      "per_profile_overrides": {
+        "CYCLES": {
+          "film_transparent": false,
+          "color_mode": "RGB",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "compositing_order": ["3d:SHOT_01", "2d:SHOT_01_2d"]
+        },
+        "EEVEE": {
+          "film_transparent": false,
+          "color_mode": "RGB",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "compositing_order": ["3d:SHOT_01", "2d:SHOT_01_2d"]
+        }
+      },
+      "has_2d_overlay": true,
+      "has_2d_mask": false,
+      "static_hold_global_ranges": [[42, 59]],
+      "milestones": {
+        "awakening_end_global": 15,
+        "scale_and_waves_end_global": 42,
+        "hold_start_global": 42
+      },
+      "differences_from_global": [
+        "Monde anthracite #16181C (strength 0.55), rendu opaque RGB.",
+        "Caméra orthographique profil pur (+X), éveil lumineux f000..f015 (35%->100%), stabilisation calme f042..f059."
+      ]
+    },
+    "SHOT_02": {
+      "blend_file": "Scenes/NOVA_ONE_SHOT_02_prod.blend",
+      "global_start": 60,
+      "global_end": 119,
+      "frame_count": 60,
+      "global_offset": 60,
+      "local_start": 0,
+      "local_end": 59,
+      "duration_s": 2.5,
+      "world_hex": "#16181C",
+      "world_strength": 0.55,
+      "visible_earbuds": ["R"],
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "PERSP",
+        "lens_mm": 85.0,
+        "dof_use": false,
+        "dof_aperture_fstop": 2.8
+      },
+      "per_profile_overrides": {
+        "CYCLES": {
+          "film_transparent": false,
+          "color_mode": "RGB",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "compositing_order": ["3d:SHOT_02", "2d:SHOT_02_2d"]
+        },
+        "EEVEE": {
+          "film_transparent": false,
+          "color_mode": "RGB",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "compositing_order": ["3d:SHOT_02", "2d:SHOT_02_2d"]
+        }
+      },
+      "has_2d_overlay": true,
+      "has_2d_mask": false,
+      "static_hold_global_ranges": [],
+      "milestones": {
+        "match_cut_cue_start_global": 116,
+        "match_cut_cut_global": 120
+      },
+      "differences_from_global": [
+        "Monde anthracite #16181C (strength 0.55), rendu opaque RGB.",
+        "Caméra perspective 85 mm avec push-in +6% et Light Sweep continu f060..f119 ; amorce cercle cuivre Match Cut #1 sur f116..f119."
+      ]
+    },
+    "SHOT_03": {
+      "blend_file": "Scenes/NOVA_ONE_SHOT_03_prod.blend",
+      "global_start": 120,
+      "global_end": 191,
+      "frame_count": 72,
+      "global_offset": 120,
+      "local_start": 0,
+      "local_end": 71,
+      "duration_s": 3.0,
+      "world_hex": "#EAE4DC",
+      "world_strength": 0.88,
+      "visible_earbuds": ["L", "R"],
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "ORTHO",
+        "ortho_scale_mm": 118.0,
+        "dof_use": false,
+        "dof_aperture_fstop": 2.8
+      },
+      "per_profile_overrides": {
+        "CYCLES": {
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "compositing_order": ["bg:#EAE4DC", "2d:SHOT_03_2d", "3d:SHOT_03"]
+        },
+        "EEVEE": {
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "compositing_order": ["bg:#EAE4DC", "2d:SHOT_03_2d", "3d:SHOT_03"]
+        }
+      },
+      "has_2d_overlay": true,
+      "has_2d_mask": false,
+      "static_hold_global_ranges": [[156, 191]],
+      "milestones": {
+        "match_cut_entry_global": 120,
+        "text_fade_start_global": 134,
+        "text_fade_end_global": 154,
+        "stereo_split_end_global": 156,
+        "waves_end_global": 160
+      },
+      "differences_from_global": [
+        "film_transparent=True et RGBA obligatoires (CYCLES et EEVEE) pour placer les 3 ondes 2D et 'Sound, sculpted.' derrière le duo sur fond exact #EAE4DC.",
+        "Caméra orthographique face fixe, écartement stéréo symétrique L/R f120..f156 puis grande respiration calme f156..f191."
+      ]
+    },
+    "SHOT_04B": {
+      "blend_file": "Scenes/NOVA_ONE_SHOT_04B_prod.blend",
+      "global_start": 192,
+      "global_end": 251,
+      "frame_count": 60,
+      "global_offset": 192,
+      "local_start": 0,
+      "local_end": 59,
+      "duration_s": 2.5,
+      "world_hex": "#EAE4DC",
+      "world_strength": 0.88,
+      "visible_earbuds": ["L", "R"],
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "PERSP",
+        "lens_mm": 85.0,
+        "dof_use": true,
+        "dof_aperture_fstop": 2.8
+      },
+      "per_profile_overrides": {
+        "CYCLES": {
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "compositing_order": ["bg:#EAE4DC", "2d:SHOT_04B_2d", "3d:SHOT_04B", "mask:SHOT_04B_mask"]
+        },
+        "EEVEE": {
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "shadow_catcher_object": null,
+          "is_shadow_catcher": false,
+          "compositing_order": ["bg:#EAE4DC", "2d:SHOT_04B_2d", "3d:SHOT_04B", "mask:SHOT_04B_mask"]
+        }
+      },
+      "has_2d_overlay": true,
+      "has_2d_mask": true,
+      "static_hold_global_ranges": [[228, 243]],
+      "milestones": {
+        "rack_focus_start_global": 198,
+        "rack_focus_end_global": 228,
+        "hard_mask_close_start_global": 244,
+        "hard_mask_close_end_global": 251
+      },
+      "differences_from_global": [
+        "film_transparent=True et RGBA obligatoires (CYCLES et EEVEE) pour superposer les ondes 2D derrière le duo.",
+        "Seul plan avec profondeur de champ active (DoF ON, f/2.8, rack focus f198..f228).",
+        "Calque masque 2D Hard Masking #2 (fermeture rideau gauche->droite f244..f251)."
+      ]
+    },
+    "SHOT_05": {
+      "blend_file": "Scenes/NOVA_ONE_SHOT_05_prod.blend",
+      "global_start": 252,
+      "global_end": 311,
+      "frame_count": 60,
+      "global_offset": 252,
+      "local_start": 0,
+      "local_end": 59,
+      "duration_s": 2.5,
+      "world_hex": "#EAE4DC",
+      "world_strength": 0.88,
+      "visible_earbuds": ["R"],
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "PERSP",
+        "lens_mm": 85.0,
+        "dof_use": false,
+        "dof_aperture_fstop": 2.8
+      },
+      "per_profile_overrides": {
+        "CYCLES": {
+          "film_transparent": true,
+          "color_mode": "RGBA",
+          "shadow_catcher_object": "Shadow_Floor",
+          "is_shadow_catcher": true,
+          "compositing_order": ["bg:#EAE4DC", "2d:SHOT_05_2d", "3d:SHOT_05", "mask:SHOT_05_mask"]
+        },
+        "EEVEE": {
+          "film_transparent": false,
+          "color_mode": "RGB",
+          "shadow_catcher_object": "Shadow_Floor",
+          "is_shadow_catcher": false,
+          "compositing_order": ["3d:SHOT_05", "2d:SHOT_05_2d", "mask:SHOT_05_mask"]
+        }
+      },
+      "has_2d_overlay": true,
+      "has_2d_mask": true,
+      "static_hold_global_ranges": [[272, 311]],
+      "milestones": {
+        "hard_mask_open_start_global": 252,
+        "hard_mask_open_end_global": 259,
+        "settle_end_global": 272
+      },
+      "differences_from_global": [
+        "Seul plan utilisant Shadow_Floor : en CYCLES film_transparent=True RGBA + is_shadow_catcher=True (2D derrière l'écouteur) ; en EEVEE préviz film_transparent=False RGB + is_shadow_catcher=False (sol pierre visible pour juger l'ombre de contact).",
+        "Caméra 85 mm avec shift_x animé (0.24 -> 0.21 sur f252..f272) puis packshot immobile f272..f311.",
+        "Calque masque 2D Hard Masking #2 (ouverture rideau gauche->droite f252..f259)."
+      ]
+    }
+  }
+}

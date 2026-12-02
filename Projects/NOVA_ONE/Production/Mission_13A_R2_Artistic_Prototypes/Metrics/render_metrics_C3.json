@@ -1,0 +1,58 @@
+{
+  "family": "C3",
+  "blender_version": "5.1.0",
+  "total_wall_s": 67.018,
+  "overall_peak_rss_mb": 2825.09,
+  "renders": [
+    {
+      "label": "C3_SHOT03_Cycles_w0.62",
+      "local_frame": 36,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/Cycles_1080p/Family_C3_Lighting/SHOT_03_Proto_w0.62_f156.png",
+      "render_s": 8.863,
+      "size_kb": 785.09,
+      "peak_rss_mb": 2690.64,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "C3_SHOT03_Cycles_w0.52",
+      "local_frame": 36,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/Cycles_1080p/Family_C3_Lighting/SHOT_03_Proto_w0.52_f156.png",
+      "render_s": 8.767,
+      "size_kb": 787.22,
+      "peak_rss_mb": 2825.09,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "C3_SHOT03_EEVEE_w0.62",
+      "local_frame": 36,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/EEVEE_540p/SHOT_03_proto/SHOT_03_f156.png",
+      "render_s": 1.374,
+      "size_kb": 200.4,
+      "peak_rss_mb": 2825.09,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "C3_SHOT05_Cycles_w0.62",
+      "local_frame": 33,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/Cycles_1080p/Family_C3_Lighting/SHOT_05_Proto_w0.62_f285.png",
+      "render_s": 24.08,
+      "size_kb": 1126.87,
+      "peak_rss_mb": 2825.09,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "C3_SHOT05_Cycles_w0.72",
+      "local_frame": 33,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R2_Artistic_Prototypes/Renders/Cycles_1080p/Family_C3_Lighting/SHOT_05_Proto_w0.72_f285.png",
+      "render_s": 23.86,
+      "size_kb": 1138.14,
+      "peak_rss_mb": 2825.09,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    }
+  ]
+}

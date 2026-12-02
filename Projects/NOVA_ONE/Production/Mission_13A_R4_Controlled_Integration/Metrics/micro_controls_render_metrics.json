@@ -1,0 +1,27 @@
+{
+  "mission": "13A-R4",
+  "blender_version": "5.1.0",
+  "overall_peak_rss_mb": 2246.11,
+  "renders": [
+    {
+      "label": "MC1_SHOT02_D7_f090",
+      "local_frame": 30,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Renders/Micro_Controls_Cycles_1080p/SHOT_02_r4_cycles_1080p_f090.png",
+      "render_s": 9.929,
+      "size_kb": 877.26,
+      "peak_rss_mb": 2246.11,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    },
+    {
+      "label": "MC2_SHOT05_D8_f285",
+      "local_frame": 33,
+      "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_R4_Controlled_Integration/Renders/Micro_Controls_Cycles_1080p/SHOT_05_r4_cycles_1080p_f285.png",
+      "render_s": 31.933,
+      "size_kb": 1196.12,
+      "peak_rss_mb": 2246.11,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "mission": "13A-R2",
+  "purpose": "Prototypage ciblé des corrections artistiques P0+P1 (isolé des scènes de production M13A)",
+  "source_model_readonly": "Projects/NOVA_ONE/Greybox_v006_A2_Sculptural_Study/Blender/NOVA_ONE_v006_Variant_B.blend",
+  "family_A_transitions": {
+    "A1_direct_split_wipe": {
+      "global_start": 240,
+      "global_end": 260,
+      "wipe_start": 247,
+      "wipe_end": 256,
+      "pivot_frame": 252,
+      "blade_width_540p_px": 14,
+      "accent_width_540p_px": 2,
+      "dark_hex": "#16181C",
+      "accent_hex": "#C98A54"
+    },
+    "A2_acoustic_aperture_reveal": {
+      "global_start": 115,
+      "global_end": 124,
+      "cue_start": 116,
+      "cue_end": 119,
+      "reveal_start": 120,
+      "reveal_end": 123,
+      "center_norm": [0.50, 0.44],
+      "cue_start_r_norm_h": 0.320,
+      "match_r_norm_h": 0.165,
+      "reveal_end_r_norm_h": 1.250
+    }
+  },
+  "family_B_shot04b_dof": {
+    "test_global_frame": 228,
+    "test_local_frame": 36,
+    "focus_target_back_mm": [-16.5, -2.0, 28.0],
+    "focus_target_front_mm": [16.5, -2.0, 28.0],
+    "apertures_fstop": [2.8, 6.3, 9.0]
+  },
+  "family_C_lighting": {
+    "C1_shot01": {
+      "world_hex": "#16181C",
+      "world_strength": 0.55,
+      "rim_energy_start": 0.042,
+      "rim_energy_end": 0.28,
+      "rim_end_frame": 18,
+      "key_energy_start": 0.008,
+      "key_energy_end": 0.145,
+      "key_end_frame": 26,
+      "fill_energy_start": 0.0,
+      "fill_energy_end": 0.040
+    },
+    "C2_shot02": {
+      "world_hex": "#16181C",
+      "world_strength": 0.55,
+      "soft_fill_energy": 0.038,
+      "sweep_energy": 0.27,
+      "sweep_size_mm": [18.0, 135.0],
+      "sweep_spread_deg": 34.0
+    },
+    "C3_shot03_shot05": {
+      "shot03_world_strengths": [0.62, 0.52],
+      "shot03_spec_strip_energy": 0.14,
+      "shot03_neg_fill_x_mm": 95.0,
+      "shot05_world_strengths": [0.62, 0.72],
+      "shot05_neg_fill_pos_mm": [86.0, -12.0, 28.0],
+      "shot05_neg_fill_size_mm": [180.0, 180.0],
+      "shot05_shadow_floor_size_mm": [380.0, 380.0],
+      "shot05_key_energy": 0.42,
+      "shot05_key_spread_deg": 58.0
+    }
+  },
+  "family_D_waves": {
+    "stagger_frames": 5,
+    "variants": {
+      "D1_sober": {
+        "primary_hex": "#C98A54",
+        "secondary_light_hex": "#B5ABA0",
+        "secondary_dark_hex": "#7A726A"
+      },
+      "D2_warm": {
+        "primary_hex": "#C98A54",
+        "secondary_light_hex": "#C4A488",
+        "secondary_dark_hex": "#8F7660"
+      }
+    }
+  }
+}

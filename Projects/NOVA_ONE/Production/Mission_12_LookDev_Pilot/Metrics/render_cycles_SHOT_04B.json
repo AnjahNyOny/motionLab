@@ -1,0 +1,57 @@
+{
+  "blender_version": "5.1.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "shots": {
+    "SHOT_04B": {
+      "shot": "SHOT_04B",
+      "config": {
+        "requested": "CYCLES",
+        "samples": 36,
+        "res": [
+          1280,
+          720
+        ],
+        "transparent": true,
+        "engine_id": "CYCLES",
+        "device": "METAL (Apple M1 (GPU - 7 cores))"
+      },
+      "nb_frames": 18,
+      "first_frame_s": 6.121,
+      "avg_frame_s": 4.544,
+      "subsequent_avg_s": 4.451,
+      "total_s": 81.792,
+      "total_output_mb": 12.37,
+      "frame_times_s": [
+        6.121,
+        5.246,
+        4.484,
+        4.5,
+        4.539,
+        4.341,
+        4.263,
+        4.52,
+        4.553,
+        4.332,
+        4.407,
+        4.285,
+        4.211,
+        4.193,
+        4.356,
+        4.418,
+        4.558,
+        4.465
+      ],
+      "peak_rss_mb": 1795.23,
+      "hero_1080p": {
+        "frame_index": 14,
+        "samples": 48,
+        "render_s": 11.406,
+        "size_kb": 1503.41,
+        "file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_12_LookDev_Pilot/Renders/Hero_Cycles_1080p/SHOT_04B_hero_1080p.png",
+        "peak_rss_mb": 2360.14
+      }
+    }
+  },
+  "batch_total_s": 93.24,
+  "overall_peak_rss_mb": 2360.14
+}

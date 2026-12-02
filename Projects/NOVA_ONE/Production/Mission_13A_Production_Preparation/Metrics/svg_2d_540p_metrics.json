@@ -1,0 +1,61 @@
+{
+  "resolution": [
+    960,
+    540
+  ],
+  "res_key": "540p",
+  "shots": {
+    "SHOT_01": {
+      "global_range": [
+        0,
+        59
+      ],
+      "frame_count": 60,
+      "png_files_generated": 60,
+      "elapsed_s": 2.18,
+      "total_kb": 1326.43
+    },
+    "SHOT_02": {
+      "global_range": [
+        60,
+        119
+      ],
+      "frame_count": 60,
+      "png_files_generated": 60,
+      "elapsed_s": 2.125,
+      "total_kb": 166.82
+    },
+    "SHOT_03": {
+      "global_range": [
+        120,
+        191
+      ],
+      "frame_count": 72,
+      "png_files_generated": 72,
+      "elapsed_s": 4.98,
+      "total_kb": 2441.7
+    },
+    "SHOT_04B": {
+      "global_range": [
+        192,
+        251
+      ],
+      "frame_count": 60,
+      "png_files_generated": 120,
+      "elapsed_s": 4.361,
+      "total_kb": 2023.82
+    },
+    "SHOT_05": {
+      "global_range": [
+        252,
+        311
+      ],
+      "frame_count": 60,
+      "png_files_generated": 120,
+      "elapsed_s": 7.304,
+      "total_kb": 1946.6
+    }
+  },
+  "total_elapsed_s": 20.951,
+  "peak_rss_mb": 30.88
+}

@@ -1,0 +1,98 @@
+{
+  "tag": "T0_SHOT_05_720p_cause_control",
+  "blender_version": "5.1.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "shot": "SHOT_05",
+  "scene_file_read_only": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_12_LookDev_Pilot/Scenes/NOVA_ONE_SHOT_05.blend",
+  "config": {
+    "requested": "CYCLES",
+    "samples": 36,
+    "res": [
+      1280,
+      720
+    ],
+    "transparent": true,
+    "engine_id": "CYCLES",
+    "device": "METAL (Apple M1 (GPU - 7 cores))"
+  },
+  "frames": [
+    16,
+    2,
+    16
+  ],
+  "pre_pause_s": 0.0,
+  "scene_load_s": 0.013,
+  "nb_frames": 3,
+  "nb_errors": 0,
+  "errors": [],
+  "first_frame_s": 11.299,
+  "avg_frame_s": 10.424,
+  "avg_excl_first_s": 9.986,
+  "min_frame_s": 9.5,
+  "max_frame_s": 11.299,
+  "render_total_s": 31.272,
+  "job_total_s": 31.504,
+  "total_output_mb": 1.66,
+  "peak_rss_mb": 1799.94,
+  "sys_start": {
+    "t": "00:20:27",
+    "pmset_therm": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded",
+    "swapusage": "total = 3072.00M  used = 2189.94M  free = 882.06M  (encrypted)",
+    "mem_free_pct": 50,
+    "rss_mb": 203.97
+  },
+  "sys_after_pause": {
+    "t": "00:20:27",
+    "pmset_therm": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded",
+    "swapusage": "total = 3072.00M  used = 2189.94M  free = 882.06M  (encrypted)",
+    "mem_free_pct": 50,
+    "rss_mb": 203.97
+  },
+  "per_frame": [
+    {
+      "order": 0,
+      "frame": 16,
+      "render_s": 11.299,
+      "ok": true,
+      "size_kb": 567.42,
+      "peak_rss_mb": 1585.8,
+      "sys": {
+        "t": "00:20:38",
+        "pmset_therm": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded",
+        "swapusage": "total = 3072.00M  used = 2638.56M  free = 433.44M  (encrypted)",
+        "mem_free_pct": 52,
+        "rss_mb": 1496.0
+      }
+    },
+    {
+      "order": 1,
+      "frame": 2,
+      "render_s": 10.473,
+      "ok": true,
+      "size_kb": 566.82,
+      "peak_rss_mb": 1799.94,
+      "sys": {
+        "t": "00:20:49",
+        "pmset_therm": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded",
+        "swapusage": "total = 3072.00M  used = 2660.56M  free = 411.44M  (encrypted)",
+        "mem_free_pct": 48,
+        "rss_mb": 1373.7
+      }
+    },
+    {
+      "order": 2,
+      "frame": 16,
+      "render_s": 9.5,
+      "ok": true,
+      "size_kb": 567.5,
+      "peak_rss_mb": 1799.94,
+      "sys": {
+        "t": "00:20:58",
+        "pmset_therm": "Note: No thermal warning level has been recorded | Note: No performance warning level has been recorded | Note: No CPU power status has been recorded",
+        "swapusage": "total = 4096.00M  used = 2843.69M  free = 1252.31M  (encrypted)",
+        "mem_free_pct": 51,
+        "rss_mb": 852.2
+      }
+    }
+  ]
+}

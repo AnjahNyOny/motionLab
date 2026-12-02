@@ -1,0 +1,441 @@
+{
+  "mission": "12.2",
+  "timestamp_utc": "2026-12-02T06:41:38+00:00",
+  "blender_version": "5.1.0",
+  "scenes": {
+    "SHOT_02": {
+      "blend_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_12_LookDev_Pilot/Scenes/NOVA_ONE_SHOT_02.blend",
+      "file_size_bytes": 369187,
+      "stored_render": {
+        "engine": "CYCLES",
+        "resolution_x": 1920,
+        "resolution_y": 1080,
+        "resolution_percentage": 100,
+        "fps": 24,
+        "frame_start": 0,
+        "frame_end": 17,
+        "film_transparent": false,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8"
+      },
+      "stored_cycles": {
+        "device": "GPU",
+        "samples": 32,
+        "use_adaptive_sampling": true,
+        "adaptive_threshold": 0.01,
+        "use_denoising": false,
+        "denoiser": "OPENIMAGEDENOISE",
+        "max_bounces": 4,
+        "diffuse_bounces": 2,
+        "glossy_bounces": 2
+      },
+      "stored_eevee": {
+        "taa_render_samples": 64,
+        "use_raytracing": false,
+        "use_shadows": true
+      },
+      "color_management": {
+        "display_device": "sRGB",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0
+      },
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "PERSP",
+        "lens_mm": 85.0,
+        "shift_x": 0.0,
+        "dof_use": false,
+        "dof_aperture_fstop": 2.8,
+        "dof_focus_distance": 10.0,
+        "has_obj_anim": true,
+        "has_data_anim": false
+      },
+      "world": {
+        "name": "DarkNeutralWorld",
+        "color_lin": [
+          0.008,
+          0.0091,
+          0.0116,
+          1.0
+        ],
+        "strength": 0.55
+      },
+      "lights": [
+        {
+          "name": "L_Rim_Copper",
+          "type": "AREA",
+          "energy_w": 0.24,
+          "color": [
+            0.95,
+            0.68,
+            0.45
+          ],
+          "spread_deg": 55.0,
+          "hide_render": false
+        },
+        {
+          "name": "L_Soft_Fill",
+          "type": "AREA",
+          "energy_w": 0.06,
+          "color": [
+            0.95,
+            0.94,
+            0.92
+          ],
+          "spread_deg": 100.0,
+          "hide_render": false
+        },
+        {
+          "name": "L_Strip_Sweep",
+          "type": "AREA",
+          "energy_w": 0.25,
+          "color": [
+            1.0,
+            0.97,
+            0.92
+          ],
+          "spread_deg": 42.0,
+          "hide_render": false
+        }
+      ],
+      "special_objects": {},
+      "earbuds": [
+        {
+          "name": "NOVA_Earbud_L_Body",
+          "visible_render": false,
+          "materials": [
+            "DA_Warm_Satin_Titanium_v2"
+          ]
+        },
+        {
+          "name": "NOVA_Earbud_L_Nozzle",
+          "visible_render": false,
+          "materials": [
+            "DA_Warm_Satin_Titanium_v2"
+          ]
+        },
+        {
+          "name": "NOVA_Earbud_L_Tip",
+          "visible_render": false,
+          "materials": [
+            "DA_Smoked_Silicone_v2"
+          ]
+        },
+        {
+          "name": "NOVA_Earbud_R_Body",
+          "visible_render": true,
+          "materials": [
+            "DA_Warm_Satin_Titanium_v2"
+          ]
+        },
+        {
+          "name": "NOVA_Earbud_R_Nozzle",
+          "visible_render": true,
+          "materials": [
+            "DA_Warm_Satin_Titanium_v2"
+          ]
+        },
+        {
+          "name": "NOVA_Earbud_R_Tip",
+          "visible_render": true,
+          "materials": [
+            "DA_Smoked_Silicone_v2"
+          ]
+        }
+      ]
+    },
+    "SHOT_04B": {
+      "blend_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_12_LookDev_Pilot/Scenes/NOVA_ONE_SHOT_04B.blend",
+      "file_size_bytes": 368916,
+      "stored_render": {
+        "engine": "CYCLES",
+        "resolution_x": 1920,
+        "resolution_y": 1080,
+        "resolution_percentage": 100,
+        "fps": 24,
+        "frame_start": 0,
+        "frame_end": 17,
+        "film_transparent": false,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8"
+      },
+      "stored_cycles": {
+        "device": "GPU",
+        "samples": 32,
+        "use_adaptive_sampling": true,
+        "adaptive_threshold": 0.01,
+        "use_denoising": false,
+        "denoiser": "OPENIMAGEDENOISE",
+        "max_bounces": 4,
+        "diffuse_bounces": 2,
+        "glossy_bounces": 2
+      },
+      "stored_eevee": {
+        "taa_render_samples": 64,
+        "use_raytracing": false,
+        "use_shadows": true
+      },
+      "color_management": {
+        "display_device": "sRGB",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0
+      },
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "PERSP",
+        "lens_mm": 85.0,
+        "shift_x": 0.0,
+        "dof_use": true,
+        "dof_aperture_fstop": 2.8,
+        "dof_focus_distance": 0.172,
+        "has_obj_anim": true,
+        "has_data_anim": true
+      },
+      "world": {
+        "name": "DarkNeutralWorld",
+        "color_lin": [
+          0.8228,
+          0.7758,
+          0.7157,
+          1.0
+        ],
+        "strength": 0.88
+      },
+      "lights": [
+        {
+          "name": "L_Key",
+          "type": "AREA",
+          "energy_w": 0.3,
+          "color": [
+            1.0,
+            0.96,
+            0.91
+          ],
+          "spread_deg": 85.0,
+          "hide_render": false
+        },
+        {
+          "name": "L_Rim",
+          "type": "AREA",
+          "energy_w": 0.18,
+          "color": [
+            1.0,
+            0.92,
+            0.84
+          ],
+          "spread_deg": 70.0,
+          "hide_render": false
+        }
+      ],
+      "special_objects": {
+        "NegFill_Right": {
+          "visible_render": true,
+          "visible_camera": false,
+          "is_shadow_catcher": false,
+          "materials": [
+            "DA_Negative_Fill_v2"
+          ]
+        }
+      },
+      "earbuds": [
+        {
+          "name": "NOVA_Earbud_L_Body",
+          "visible_render": true,
+          "materials": [
+            "DA_Warm_Satin_Titanium_v2"
+          ]
+        },
+        {
+          "name": "NOVA_Earbud_L_Nozzle",
+          "visible_render": true,
+          "materials": [
+            "DA_Warm_Satin_Titanium_v2"
+          ]
+        },
+        {
+          "name": "NOVA_Earbud_L_Tip",
+          "visible_render": true,
+          "materials": [
+            "DA_Smoked_Silicone_v2"
+          ]
+        },
+        {
+          "name": "NOVA_Earbud_R_Body",
+          "visible_render": true,
+          "materials": [
+            "DA_Warm_Satin_Titanium_v2"
+          ]
+        },
+        {
+          "name": "NOVA_Earbud_R_Nozzle",
+          "visible_render": true,
+          "materials": [
+            "DA_Warm_Satin_Titanium_v2"
+          ]
+        },
+        {
+          "name": "NOVA_Earbud_R_Tip",
+          "visible_render": true,
+          "materials": [
+            "DA_Smoked_Silicone_v2"
+          ]
+        }
+      ]
+    },
+    "SHOT_05": {
+      "blend_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_12_LookDev_Pilot/Scenes/NOVA_ONE_SHOT_05.blend",
+      "file_size_bytes": 372014,
+      "stored_render": {
+        "engine": "CYCLES",
+        "resolution_x": 1920,
+        "resolution_y": 1080,
+        "resolution_percentage": 100,
+        "fps": 24,
+        "frame_start": 0,
+        "frame_end": 17,
+        "film_transparent": false,
+        "file_format": "PNG",
+        "color_mode": "RGBA",
+        "color_depth": "8"
+      },
+      "stored_cycles": {
+        "device": "GPU",
+        "samples": 32,
+        "use_adaptive_sampling": true,
+        "adaptive_threshold": 0.01,
+        "use_denoising": false,
+        "denoiser": "OPENIMAGEDENOISE",
+        "max_bounces": 4,
+        "diffuse_bounces": 2,
+        "glossy_bounces": 2
+      },
+      "stored_eevee": {
+        "taa_render_samples": 64,
+        "use_raytracing": false,
+        "use_shadows": true
+      },
+      "color_management": {
+        "display_device": "sRGB",
+        "view_transform": "AgX",
+        "look": "None",
+        "exposure": 0.0,
+        "gamma": 1.0
+      },
+      "camera": {
+        "name": "Camera_Main_3Q",
+        "type": "PERSP",
+        "lens_mm": 85.0,
+        "shift_x": 0.239,
+        "dof_use": false,
+        "dof_aperture_fstop": 2.8,
+        "dof_focus_distance": 10.0,
+        "has_obj_anim": false,
+        "has_data_anim": true
+      },
+      "world": {
+        "name": "DarkNeutralWorld",
+        "color_lin": [
+          0.8228,
+          0.7758,
+          0.7157,
+          1.0
+        ],
+        "strength": 0.88
+      },
+      "lights": [
+        {
+          "name": "L_Key_Lateral",
+          "type": "AREA",
+          "energy_w": 0.33,
+          "color": [
+            1.0,
+            0.96,
+            0.9
+          ],
+          "spread_deg": 70.0,
+          "hide_render": false
+        },
+        {
+          "name": "L_Rim_Subtle",
+          "type": "AREA",
+          "energy_w": 0.15,
+          "color": [
+            1.0,
+            0.94,
+            0.88
+          ],
+          "spread_deg": 65.0,
+          "hide_render": false
+        }
+      ],
+      "special_objects": {
+        "NegFill_Right": {
+          "visible_render": true,
+          "visible_camera": false,
+          "is_shadow_catcher": false,
+          "materials": [
+            "DA_Negative_Fill_v2"
+          ]
+        },
+        "Shadow_Floor": {
+          "visible_render": true,
+          "visible_camera": true,
+          "is_shadow_catcher": false,
+          "materials": [
+            "DA_Warm_Stone_Bg_v2"
+          ]
+        }
+      },
+      "earbuds": [
+        {
+          "name": "NOVA_Earbud_L_Body",
+          "visible_render": false,
+          "materials": [
+            "DA_Warm_Satin_Titanium_v2"
+          ]
+        },
+        {
+          "name": "NOVA_Earbud_L_Nozzle",
+          "visible_render": false,
+          "materials": [
+            "DA_Warm_Satin_Titanium_v2"
+          ]
+        },
+        {
+          "name": "NOVA_Earbud_L_Tip",
+          "visible_render": false,
+          "materials": [
+            "DA_Smoked_Silicone_v2"
+          ]
+        },
+        {
+          "name": "NOVA_Earbud_R_Body",
+          "visible_render": true,
+          "materials": [
+            "DA_Warm_Satin_Titanium_v2"
+          ]
+        },
+        {
+          "name": "NOVA_Earbud_R_Nozzle",
+          "visible_render": true,
+          "materials": [
+            "DA_Warm_Satin_Titanium_v2"
+          ]
+        },
+        {
+          "name": "NOVA_Earbud_R_Tip",
+          "visible_render": true,
+          "materials": [
+            "DA_Smoked_Silicone_v2"
+          ]
+        }
+      ]
+    }
+  }
+}

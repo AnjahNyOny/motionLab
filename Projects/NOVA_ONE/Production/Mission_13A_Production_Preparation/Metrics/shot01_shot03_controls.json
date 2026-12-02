@@ -1,0 +1,42 @@
+{
+  "reproducibility": {
+    "reference_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_12_1_Resolution_and_LookDev/Renders/Cycles_1080p/SHOT_02/SHOT_02_f009.png",
+    "reproduced_file": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Renders/Controls/repro_SHOT_02_f009_1080p.png",
+    "resolution_match": true,
+    "mae_rgb_0_255": 0.0,
+    "max_abs_diff": 1,
+    "psnr_db": 97.81,
+    "reproducible_pass": true
+  },
+  "shot01": {
+    "f042_height_pct": 68.7,
+    "bbox_540p": [
+      396,
+      84,
+      576,
+      454
+    ],
+    "head_center_norm": [
+      0.5058,
+      0.287
+    ]
+  },
+  "shot03": {
+    "cycles_1080p_f156": {
+      "pure_bg_pixels": 1882730,
+      "bg_exact_EAE4DC_max_err": 0,
+      "wave_occluded_pixels": 1829,
+      "wave_occluded_max_err": 0,
+      "edge_pixels_0_lt_a_lt_255": 6221,
+      "edge_lum_min": 96.97,
+      "edge_lum_mean": 216.9,
+      "dark_halo_pixels_lt25": 0,
+      "earbud_vertical_span_pct": [
+        20.65,
+        67.22
+      ],
+      "earbud_vertical_center_pct": 43.94,
+      "rgba_compositing_pass": true
+    }
+  }
+}

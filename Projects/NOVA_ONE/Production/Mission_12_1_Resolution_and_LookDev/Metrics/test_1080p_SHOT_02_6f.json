@@ -1,0 +1,122 @@
+{
+  "mission": "12.1",
+  "shot": "SHOT_02",
+  "range": [
+    6,
+    11
+  ],
+  "nb_frames": 6,
+  "blender_version": "5.1.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "timestamp_utc_end": "2026-12-02T06:27:58+00:00",
+  "config": {
+    "engine_id": "CYCLES",
+    "device": "METAL (Apple M1 (GPU - 7 cores))",
+    "res": [
+      1920,
+      1080
+    ],
+    "samples": 48,
+    "adaptive_sampling": true,
+    "adaptive_threshold": 0.02,
+    "denoiser": "OPENIMAGEDENOISE",
+    "max_bounces": 4,
+    "transparent": false,
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast"
+  },
+  "pre_telemetry": {
+    "thermal_state_raw": 0,
+    "thermal_state_label": "nominal",
+    "memory_free_pct": 63,
+    "swap_used_mb": 3292.94,
+    "peak_rss_mb": 211.09
+  },
+  "post_telemetry": {
+    "thermal_state_raw": 0,
+    "thermal_state_label": "nominal",
+    "memory_free_pct": 57,
+    "swap_used_mb": 3781.0,
+    "peak_rss_mb": 2681.27
+  },
+  "batch_wall_s": 59.4,
+  "total_render_s": 59.232,
+  "first_frame_s": 11.149,
+  "avg_frame_s": 9.872,
+  "subsequent_avg_s": 9.617,
+  "min_frame_s": 9.331,
+  "max_frame_s": 11.149,
+  "median_frame_s": 9.614,
+  "total_output_mb": 9.91,
+  "avg_file_kb": 1692.13,
+  "overall_peak_rss_mb": 2681.27,
+  "errors": [],
+  "frames": [
+    {
+      "frame_index": 6,
+      "file": "SHOT_02_f006.png",
+      "render_s": 11.149,
+      "size_kb": 1685.88,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal",
+      "memory_free_pct": 46,
+      "swap_used_mb": 3247.44,
+      "peak_rss_mb": 2125.0
+    },
+    {
+      "frame_index": 7,
+      "file": "SHOT_02_f007.png",
+      "render_s": 10.07,
+      "size_kb": 1687.55,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal",
+      "memory_free_pct": 56,
+      "swap_used_mb": 3734.75,
+      "peak_rss_mb": 2125.0
+    },
+    {
+      "frame_index": 8,
+      "file": "SHOT_02_f008.png",
+      "render_s": 9.569,
+      "size_kb": 1690.43,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal",
+      "memory_free_pct": 53,
+      "swap_used_mb": 3702.75,
+      "peak_rss_mb": 2448.88
+    },
+    {
+      "frame_index": 9,
+      "file": "SHOT_02_f009.png",
+      "render_s": 9.453,
+      "size_kb": 1692.15,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal",
+      "memory_free_pct": 53,
+      "swap_used_mb": 3702.75,
+      "peak_rss_mb": 2549.0
+    },
+    {
+      "frame_index": 10,
+      "file": "SHOT_02_f010.png",
+      "render_s": 9.66,
+      "size_kb": 1696.58,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal",
+      "memory_free_pct": 53,
+      "swap_used_mb": 3678.69,
+      "peak_rss_mb": 2681.27
+    },
+    {
+      "frame_index": 11,
+      "file": "SHOT_02_f011.png",
+      "render_s": 9.331,
+      "size_kb": 1700.16,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal",
+      "memory_free_pct": 57,
+      "swap_used_mb": 3781.0,
+      "peak_rss_mb": 2681.27
+    }
+  ]
+}

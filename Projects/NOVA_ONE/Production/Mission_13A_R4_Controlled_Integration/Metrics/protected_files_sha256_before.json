@@ -1,0 +1,54 @@
+{
+  "Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Scenes/NOVA_ONE_SHOT_01_prod.blend": {
+    "sha256": "4114cf9d02afded17330adaa4cc84d67f29b248e568a03297b99abfafed2ede7",
+    "size_bytes": 368678
+  },
+  "Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Scenes/NOVA_ONE_SHOT_02_prod.blend": {
+    "sha256": "9d7d8b622c63fa63b275b7baa1410f5c6db3cceae7f59ba7c8c45b0ad3e08486",
+    "size_bytes": 369987
+  },
+  "Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Scenes/NOVA_ONE_SHOT_03_prod.blend": {
+    "sha256": "6f80950f4be0b9ef9b9c8ea0071048ea7d99a68312f39d6efa13fe3491a2a3b0",
+    "size_bytes": 368515
+  },
+  "Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Scenes/NOVA_ONE_SHOT_04B_prod.blend": {
+    "sha256": "d83a487c12b8d09b4588537c481d341c44a6450eb17c07f2d96a20a7da853c5b",
+    "size_bytes": 368185
+  },
+  "Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Scenes/NOVA_ONE_SHOT_05_prod.blend": {
+    "sha256": "fdc11d3ae086b001c430d519c3550e7386d6fd42e6e83d1345ac114b46a9417f",
+    "size_bytes": 369309
+  },
+  "Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Config/master_render_preset.json": {
+    "sha256": "f5255e5724b73a423d15a12c3c269082b7a55b3fdd14c65a869910f180d00311",
+    "size_bytes": 11340
+  },
+  "Projects/NOVA_ONE/Production/Mission_13A_Production_Preparation/Scripts/render_preset_lib.py": {
+    "sha256": "22fe846db7efbe28746766cf45f71ba815bda82f8bf01c19952325a9c1d35b7c",
+    "size_bytes": 19507
+  },
+  "Projects/NOVA_ONE/Greybox_v006_A2_Sculptural_Study/Blender/NOVA_ONE_v006_Variant_B.blend": {
+    "sha256": "5dc279541a400872923f993005d1bf2898f393c101926436f6e1fbcca1ede0ba",
+    "size_bytes": 684915
+  },
+  "LAB_STATUS.md": {
+    "sha256": "aa82aeccbce5e4eb10ab2cdfc65a72829f80148af02fe0324f23fe5be1756ac8",
+    "size_bytes": 8139
+  },
+  "AGENTS.md": {
+    "sha256": "31bafd935a12b659f7c068ebbc6a7491843ee2f5dc1e35f150a6fc7f93728ccc",
+    "size_bytes": 4120
+  },
+  "Motion_Graphics_Production_Lab_Charte_et_Architecture_v0.3.md": {
+    "sha256": "0f124b7f9447a30442376828332ddcb0ad5d137ef6a68d33f5633548c4cd8a75",
+    "size_bytes": 10872
+  },
+  "Motion_Graphics_Production_Lab_Guide_Maitre_Agents_IA_v1.2.md": {
+    "sha256": "db87bb185c19a8ffee475a211c4c03583a0237dfc393458c5bdddb1cf4631062",
+    "size_bytes": 12207
+  },
+  "Motion_Graphics_Production_Lab_Journal_de_Progression_v0.8.md": {
+    "sha256": "585e42fe5e3f82cc0f49bb2a792fbf13f5f8926906c5b5666a758d8d67045a42",
+    "size_bytes": 104815
+  }
+}

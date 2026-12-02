@@ -1,0 +1,53 @@
+{
+  "notes": "pmset -g therm (0xe00002bc) et sysctl machdep.xcpm indisponibles sur ce Mac M1; mesure via NSProcessInfo.thermalState + memory_pressure + vm.swapusage.",
+  "snapshots": [
+    {
+      "label": "pre_SHOT_05_12f",
+      "timestamp_utc": "2026-12-02T06:19:52+00:00",
+      "monotonic_s": 45803.721,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal",
+      "memory_free_pct": 48,
+      "swap_total_mb": 4096.0,
+      "swap_used_mb": 2356.62,
+      "swap_free_mb": 1739.38,
+      "disk_avail_gb": 44.63
+    },
+    {
+      "label": "post_SHOT_05_12f_t0",
+      "timestamp_utc": "2026-12-02T06:25:44+00:00",
+      "monotonic_s": 46156.076,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal",
+      "memory_free_pct": 64,
+      "swap_total_mb": 4096.0,
+      "swap_used_mb": 3444.94,
+      "swap_free_mb": 651.06,
+      "disk_avail_gb": 44.25
+    },
+    {
+      "label": "post_SHOT_05_pause_60s",
+      "timestamp_utc": "2026-12-02T06:26:49+00:00",
+      "monotonic_s": 46221.284,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal",
+      "memory_free_pct": 68,
+      "swap_total_mb": 4096.0,
+      "swap_used_mb": 3300.94,
+      "swap_free_mb": 795.06,
+      "disk_avail_gb": 44.63
+    },
+    {
+      "label": "post_SHOT_02_6f",
+      "timestamp_utc": "2026-12-02T06:28:07+00:00",
+      "monotonic_s": 46298.68,
+      "thermal_state_raw": 0,
+      "thermal_state_label": "nominal",
+      "memory_free_pct": 68,
+      "swap_total_mb": 4096.0,
+      "swap_used_mb": 3749.0,
+      "swap_free_mb": 347.0,
+      "disk_avail_gb": 44.25
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "engine": "SVG + rsvg-convert",
+  "shot05_ring_norm": {
+    "cx": 0.279,
+    "cy": 0.352,
+    "r": 0.255
+  },
+  "SHOT_04B_18f_720p": {
+    "total_s": 1.037,
+    "ms_per_frame": 57.61,
+    "avg_png_kb": 45.47
+  },
+  "SHOT_05_18f_720p": {
+    "total_s": 2.785,
+    "ms_per_frame": 154.72,
+    "avg_png_kb": 46.7
+  },
+  "SHOT_05_hero_1080p": {
+    "render_s": 0.141,
+    "size_kb": 73.26,
+    "alpha_stats": {
+      "min_alpha": 0,
+      "max_alpha": 255,
+      "opaque_pixels": 22147,
+      "aa_edge_pixels": 16957
+    }
+  },
+  "peak_rss_mb": 65.7
+}

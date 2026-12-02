@@ -1,0 +1,1674 @@
+{
+  "variant": "B",
+  "variant_label": "Balanced A2",
+  "design_meta": {
+    "variant": "B",
+    "variant_label": "Balanced A2",
+    "body_features": {
+      "collar": {
+        "collar_radius_mm": 4.4,
+        "collar_lift_mm": 0.38,
+        "lifted_verts": 94,
+        "max_s_near_shaft_mm": 0.12
+      },
+      "micro_vent_A1": {
+        "width_x_mm": 2.8919,
+        "height_z_mm": 0.4179,
+        "floor_y_range_mm": [
+          6.7342,
+          6.9942
+        ],
+        "nominal_depth_mm": 0.45,
+        "center_xz_mm": [
+          -6.0972,
+          25.1565
+        ],
+        "recess_faces": 7
+      }
+    },
+    "nozzle_B1_analytical": {
+      "D_shaft_mm": 4.5,
+      "D_flange_mm": 4.9,
+      "L_exposed_mm": 3.6,
+      "L_embedded_root_mm": 1.0,
+      "R_fillet_mm": 0.08,
+      "rear_shoulder_530_excluded": true
+    },
+    "tip_free_analytical": {
+      "s_min_mm": 1.0,
+      "s_max_mm": 8.3,
+      "L_tip_mm": 7.3,
+      "D_tip_ext_mm": 11.2,
+      "D_bore_mm": 4.1,
+      "D_core_ext_mm": 5.8,
+      "D_nose_mm": 5.5,
+      "nose_join_alpha_deg": 30.0,
+      "nose_join_discrete_angle_diff_deg": 9.454,
+      "profile_ring_count": 89
+    }
+  },
+  "surface_continuity": {
+    "outer_horizontal_band_max_dihedral_deg": 1.988,
+    "horizontal_band_eliminated_lt_3deg": true,
+    "inner_head_stem_neck_max_dihedral_deg": 22.695,
+    "neck_kink_reduced_vs_v005_40_88deg": false,
+    "outer_double_facet_max_transverse_dihedral_deg": 21.351
+  },
+  "objects": {
+    "NOVA_Earbud_R_Body": {
+      "name": "NOVA_Earbud_R_Body",
+      "parent": null,
+      "scale_local": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "scale_world": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "det": 1.0,
+      "ortho_err": 0.0,
+      "bbox_world_mm": {
+        "x": [
+          10.7,
+          23.5
+        ],
+        "y": [
+          -7.0,
+          8.0
+        ],
+        "z": [
+          9.5,
+          40.5
+        ],
+        "dims": [
+          12.8,
+          15.0,
+          31.0
+        ]
+      },
+      "bbox_local_mm": {
+        "x": [
+          -12.8,
+          -0.0
+        ],
+        "y": [
+          -7.5,
+          7.5
+        ],
+        "z": [
+          0.0,
+          31.0
+        ],
+        "dims": [
+          12.8,
+          15.0,
+          31.0
+        ]
+      },
+      "topology": {
+        "verts": 3650,
+        "faces": 3648,
+        "quads": 3648,
+        "tris": 0,
+        "ngons": 0
+      },
+      "integrity": {
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "zero_edges": 0,
+        "degenerate_faces": 0,
+        "self_intersections": 0,
+        "connected_islands": 1,
+        "signed_volume_mm3": 2089.067,
+        "normals_outward_ok": true,
+        "surface_area_mm2": 965.3986
+      }
+    },
+    "NOVA_Earbud_R_Nozzle": {
+      "name": "NOVA_Earbud_R_Nozzle",
+      "parent": "NOVA_Earbud_R_Body",
+      "scale_local": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "scale_world": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "det": 1.0,
+      "ortho_err": 5.96e-08,
+      "bbox_world_mm": {
+        "x": [
+          6.7382,
+          12.327
+        ],
+        "y": [
+          -3.1623,
+          2.1177
+        ],
+        "z": [
+          28.7306,
+          34.1256
+        ],
+        "dims": [
+          5.5888,
+          5.28,
+          5.3949
+        ]
+      },
+      "bbox_local_mm": {
+        "x": [
+          -2.45,
+          2.45
+        ],
+        "y": [
+          -2.45,
+          2.45
+        ],
+        "z": [
+          -1.0,
+          3.6
+        ],
+        "dims": [
+          4.9,
+          4.9,
+          4.6
+        ]
+      },
+      "topology": {
+        "verts": 2114,
+        "faces": 2176,
+        "quads": 2048,
+        "tris": 128,
+        "ngons": 0
+      },
+      "integrity": {
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "zero_edges": 0,
+        "degenerate_faces": 0,
+        "self_intersections": 0,
+        "connected_islands": 1,
+        "signed_volume_mm3": 57.8101,
+        "normals_outward_ok": true,
+        "surface_area_mm2": 121.9835
+      }
+    },
+    "NOVA_Earbud_R_Tip": {
+      "name": "NOVA_Earbud_R_Tip",
+      "parent": "NOVA_Earbud_R_Nozzle",
+      "scale_local": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "scale_world": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "det": 1.0,
+      "ortho_err": 5.96e-08,
+      "bbox_world_mm": {
+        "x": [
+          2.1476,
+          11.1554
+        ],
+        "y": [
+          -6.3327,
+          4.8273
+        ],
+        "z": [
+          25.5432,
+          36.7031
+        ],
+        "dims": [
+          9.0078,
+          11.16,
+          11.1599
+        ]
+      },
+      "bbox_local_mm": {
+        "x": [
+          -5.6,
+          5.6
+        ],
+        "y": [
+          -5.6,
+          5.6
+        ],
+        "z": [
+          1.0,
+          8.3
+        ],
+        "dims": [
+          11.2,
+          11.2,
+          7.3
+        ]
+      },
+      "topology": {
+        "verts": 5696,
+        "faces": 5696,
+        "quads": 5696,
+        "tris": 0,
+        "ngons": 0
+      },
+      "integrity": {
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "zero_edges": 0,
+        "degenerate_faces": 0,
+        "self_intersections": 0,
+        "connected_islands": 1,
+        "signed_volume_mm3": 238.442,
+        "normals_outward_ok": true,
+        "surface_area_mm2": 648.1393
+      }
+    },
+    "NOVA_Earbud_L_Body": {
+      "name": "NOVA_Earbud_L_Body",
+      "parent": null,
+      "scale_local": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "scale_world": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "det": 1.0,
+      "ortho_err": 0.0,
+      "bbox_world_mm": {
+        "x": [
+          -23.5,
+          -10.7
+        ],
+        "y": [
+          -7.0,
+          8.0
+        ],
+        "z": [
+          9.5,
+          40.5
+        ],
+        "dims": [
+          12.8,
+          15.0,
+          31.0
+        ]
+      },
+      "bbox_local_mm": {
+        "x": [
+          0.0,
+          12.8
+        ],
+        "y": [
+          -7.5,
+          7.5
+        ],
+        "z": [
+          0.0,
+          31.0
+        ],
+        "dims": [
+          12.8,
+          15.0,
+          31.0
+        ]
+      },
+      "topology": {
+        "verts": 3650,
+        "faces": 3648,
+        "quads": 3648,
+        "tris": 0,
+        "ngons": 0
+      },
+      "integrity": {
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "zero_edges": 0,
+        "degenerate_faces": 0,
+        "self_intersections": 0,
+        "connected_islands": 1,
+        "signed_volume_mm3": 2089.0634,
+        "normals_outward_ok": true,
+        "surface_area_mm2": 965.3986
+      }
+    },
+    "NOVA_Earbud_L_Nozzle": {
+      "name": "NOVA_Earbud_L_Nozzle",
+      "parent": "NOVA_Earbud_L_Body",
+      "scale_local": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "scale_world": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "det": 1.0,
+      "ortho_err": 1.19e-07,
+      "bbox_world_mm": {
+        "x": [
+          -12.327,
+          -6.7382
+        ],
+        "y": [
+          -3.1623,
+          2.1177
+        ],
+        "z": [
+          28.7306,
+          34.1256
+        ],
+        "dims": [
+          5.5888,
+          5.28,
+          5.3949
+        ]
+      },
+      "bbox_local_mm": {
+        "x": [
+          -2.45,
+          2.45
+        ],
+        "y": [
+          -2.45,
+          2.45
+        ],
+        "z": [
+          -1.0,
+          3.6
+        ],
+        "dims": [
+          4.9,
+          4.9,
+          4.6
+        ]
+      },
+      "topology": {
+        "verts": 2114,
+        "faces": 2176,
+        "quads": 2048,
+        "tris": 128,
+        "ngons": 0
+      },
+      "integrity": {
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "zero_edges": 0,
+        "degenerate_faces": 0,
+        "self_intersections": 0,
+        "connected_islands": 1,
+        "signed_volume_mm3": 57.8101,
+        "normals_outward_ok": true,
+        "surface_area_mm2": 121.9835
+      }
+    },
+    "NOVA_Earbud_L_Tip": {
+      "name": "NOVA_Earbud_L_Tip",
+      "parent": "NOVA_Earbud_L_Nozzle",
+      "scale_local": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "scale_world": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "det": 1.0,
+      "ortho_err": 1.19e-07,
+      "bbox_world_mm": {
+        "x": [
+          -11.1554,
+          -2.1476
+        ],
+        "y": [
+          -6.3327,
+          4.8273
+        ],
+        "z": [
+          25.5432,
+          36.7031
+        ],
+        "dims": [
+          9.0078,
+          11.16,
+          11.1599
+        ]
+      },
+      "bbox_local_mm": {
+        "x": [
+          -5.6,
+          5.6
+        ],
+        "y": [
+          -5.6,
+          5.6
+        ],
+        "z": [
+          1.0,
+          8.3
+        ],
+        "dims": [
+          11.2,
+          11.2,
+          7.3
+        ]
+      },
+      "topology": {
+        "verts": 5696,
+        "faces": 5696,
+        "quads": 5696,
+        "tris": 0,
+        "ngons": 0
+      },
+      "integrity": {
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "zero_edges": 0,
+        "degenerate_faces": 0,
+        "self_intersections": 0,
+        "connected_islands": 1,
+        "signed_volume_mm3": 238.442,
+        "normals_outward_ok": true,
+        "surface_area_mm2": 648.1393
+      }
+    },
+    "NOVA_Case_Base": {
+      "name": "NOVA_Case_Base",
+      "parent": null,
+      "scale_local": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "scale_world": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "det": 1.0,
+      "ortho_err": 0.0,
+      "bbox_world_mm": {
+        "x": [
+          -32.0,
+          32.0
+        ],
+        "y": [
+          -13.8,
+          13.8
+        ],
+        "z": [
+          0.0,
+          30.3
+        ],
+        "dims": [
+          64.0,
+          27.6,
+          30.3
+        ]
+      },
+      "bbox_local_mm": {
+        "x": [
+          -32.0,
+          32.0
+        ],
+        "y": [
+          -13.8,
+          13.8
+        ],
+        "z": [
+          0.0,
+          30.3
+        ],
+        "dims": [
+          64.0,
+          27.6,
+          30.3
+        ]
+      },
+      "topology": {
+        "verts": 3526,
+        "faces": 3496,
+        "quads": 3480,
+        "tris": 2,
+        "ngons": 14
+      },
+      "integrity": {
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "zero_edges": 0,
+        "degenerate_faces": 0,
+        "self_intersections": 0,
+        "connected_islands": 1,
+        "signed_volume_mm3": 14316.7907,
+        "normals_outward_ok": true,
+        "surface_area_mm2": 10818.803
+      }
+    },
+    "NOVA_Case_Lid": {
+      "name": "NOVA_Case_Lid",
+      "parent": "NOVA_Lid_Pivot",
+      "scale_local": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "scale_world": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "det": 1.0,
+      "ortho_err": 0.0,
+      "bbox_world_mm": {
+        "x": [
+          -32.0,
+          32.0
+        ],
+        "y": [
+          -13.8,
+          13.8
+        ],
+        "z": [
+          29.2,
+          47.0
+        ],
+        "dims": [
+          64.0,
+          27.6,
+          17.8
+        ]
+      },
+      "bbox_local_mm": {
+        "x": [
+          -32.0,
+          32.0
+        ],
+        "y": [
+          -27.2,
+          0.4
+        ],
+        "z": [
+          0.1,
+          17.9
+        ],
+        "dims": [
+          64.0,
+          27.6,
+          17.8
+        ]
+      },
+      "topology": {
+        "verts": 2847,
+        "faces": 2822,
+        "quads": 2814,
+        "tris": 0,
+        "ngons": 8
+      },
+      "integrity": {
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "zero_edges": 0,
+        "degenerate_faces": 0,
+        "self_intersections": 0,
+        "connected_islands": 1,
+        "signed_volume_mm3": 7188.1406,
+        "normals_outward_ok": true,
+        "surface_area_mm2": 7344.8875
+      }
+    },
+    "NOVA_Case_Lid_Liner": {
+      "name": "NOVA_Case_Lid_Liner",
+      "parent": "NOVA_Lid_Pivot",
+      "scale_local": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "scale_world": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "det": 1.0,
+      "ortho_err": 0.0,
+      "bbox_world_mm": {
+        "x": [
+          -29.55,
+          29.55
+        ],
+        "y": [
+          -11.35,
+          11.35
+        ],
+        "z": [
+          29.5,
+          45.22
+        ],
+        "dims": [
+          59.1,
+          22.7,
+          15.72
+        ]
+      },
+      "bbox_local_mm": {
+        "x": [
+          -29.55,
+          29.55
+        ],
+        "y": [
+          -24.75,
+          -2.05
+        ],
+        "z": [
+          0.4,
+          16.12
+        ],
+        "dims": [
+          59.1,
+          22.7,
+          15.72
+        ]
+      },
+      "topology": {
+        "verts": 2290,
+        "faces": 2288,
+        "quads": 2288,
+        "tris": 0,
+        "ngons": 0
+      },
+      "integrity": {
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "zero_edges": 0,
+        "degenerate_faces": 0,
+        "self_intersections": 0,
+        "connected_islands": 1,
+        "signed_volume_mm3": 1845.9484,
+        "normals_outward_ok": true,
+        "surface_area_mm2": 6143.4653
+      }
+    },
+    "NOVA_Case_Hinge_Base": {
+      "name": "NOVA_Case_Hinge_Base",
+      "parent": null,
+      "scale_local": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "scale_world": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "det": 1.0,
+      "ortho_err": 0.0,
+      "bbox_world_mm": {
+        "x": [
+          -13.6,
+          13.6
+        ],
+        "y": [
+          12.0,
+          14.5
+        ],
+        "z": [
+          26.6,
+          30.2
+        ],
+        "dims": [
+          27.2,
+          2.5,
+          3.6
+        ]
+      },
+      "bbox_local_mm": {
+        "x": [
+          -13.6,
+          13.6
+        ],
+        "y": [
+          12.0,
+          14.5
+        ],
+        "z": [
+          26.6,
+          30.2
+        ],
+        "dims": [
+          27.2,
+          2.5,
+          3.6
+        ]
+      },
+      "topology": {
+        "verts": 200,
+        "faces": 112,
+        "quads": 106,
+        "tris": 0,
+        "ngons": 6
+      },
+      "integrity": {
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "zero_edges": 0,
+        "degenerate_faces": 0,
+        "self_intersections": 308,
+        "connected_islands": 6,
+        "signed_volume_mm3": 158.359,
+        "normals_outward_ok": true,
+        "surface_area_mm2": 453.7925
+      }
+    },
+    "NOVA_Case_Hinge_Lid": {
+      "name": "NOVA_Case_Hinge_Lid",
+      "parent": "NOVA_Lid_Pivot",
+      "scale_local": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "scale_world": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "det": 1.0,
+      "ortho_err": 0.0,
+      "bbox_world_mm": {
+        "x": [
+          -13.5,
+          13.5
+        ],
+        "y": [
+          12.05,
+          14.5
+        ],
+        "z": [
+          28.0,
+          31.35
+        ],
+        "dims": [
+          27.0,
+          2.45,
+          3.35
+        ]
+      },
+      "bbox_local_mm": {
+        "x": [
+          -13.5,
+          13.5
+        ],
+        "y": [
+          -1.35,
+          1.1
+        ],
+        "z": [
+          -1.1,
+          2.25
+        ],
+        "dims": [
+          27.0,
+          2.45,
+          3.35
+        ]
+      },
+      "topology": {
+        "verts": 144,
+        "faces": 140,
+        "quads": 140,
+        "tris": 0,
+        "ngons": 0
+      },
+      "integrity": {
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "zero_edges": 0,
+        "degenerate_faces": 0,
+        "self_intersections": 43,
+        "connected_islands": 3,
+        "signed_volume_mm3": 71.2078,
+        "normals_outward_ok": true,
+        "surface_area_mm2": 320.9022
+      }
+    }
+  },
+  "audit_A_body_head_tip": {
+    "R_Body <-> R_Tip": {
+      "status": "SEPARATED",
+      "dist_mm": 1.28,
+      "d_vf_mm": 1.28,
+      "cand_pairs": 4910,
+      "overlap_pairs": 0,
+      "contained": false,
+      "pt_a_world_mm": [
+        11.017,
+        -2.701,
+        32.262
+      ],
+      "pt_b_world_mm": [
+        9.784,
+        -2.919,
+        31.996
+      ]
+    },
+    "L_Body <-> L_Tip": {
+      "status": "SEPARATED",
+      "dist_mm": 1.28,
+      "d_vf_mm": 1.28,
+      "cand_pairs": 4857,
+      "overlap_pairs": 0,
+      "contained": false,
+      "pt_a_world_mm": [
+        -10.9,
+        -2.583,
+        32.706
+      ],
+      "pt_b_world_mm": [
+        -9.667,
+        -2.801,
+        32.44
+      ]
+    },
+    "R_Tip <-> L_Tip": {
+      "status": "SEPARATED",
+      "dist_mm": 4.2953,
+      "d_vf_mm": 4.2953,
+      "cand_pairs": 10400,
+      "overlap_pairs": 0,
+      "contained": false,
+      "pt_a_world_mm": [
+        2.148,
+        -0.121,
+        31.96
+      ],
+      "pt_b_world_mm": [
+        -2.148,
+        -0.121,
+        31.96
+      ]
+    },
+    "R_Body <-> L_Body": {
+      "status": "SEPARATED",
+      "dist_mm": 21.4,
+      "d_vf_mm": 21.4,
+      "cand_pairs": 15441,
+      "overlap_pairs": 0,
+      "contained": false,
+      "pt_a_world_mm": [
+        10.7,
+        1.703,
+        31.921
+      ],
+      "pt_b_world_mm": [
+        -10.7,
+        1.703,
+        31.921
+      ]
+    },
+    "Assembly_R <-> Assembly_L": {
+      "status": "SEPARATED",
+      "dist_mm": 4.2953,
+      "d_vf_mm": 4.2953,
+      "cand_pairs": 10400,
+      "overlap_pairs": 0,
+      "contained": false,
+      "pt_a_world_mm": [
+        2.148,
+        -0.121,
+        31.96
+      ],
+      "pt_b_world_mm": [
+        -2.148,
+        -0.121,
+        31.96
+      ]
+    },
+    "R_Body <-> R_Nozzle (intentional_root_anchor)": {
+      "status": "OVERLAP",
+      "dist_mm": 0.0,
+      "overlap_pairs": 172,
+      "contained": false
+    },
+    "L_Body <-> L_Nozzle (intentional_root_anchor)": {
+      "status": "OVERLAP",
+      "dist_mm": 0.0,
+      "overlap_pairs": 171,
+      "contained": false
+    }
+  },
+  "audit_B_tip_nozzle": {
+    "R": {
+      "side": "R",
+      "full_Nozzle_vs_Tip": {
+        "status": "OVERLAP",
+        "dist_mm": 0.0,
+        "overlap_pairs": 416,
+        "contained": false
+      },
+      "1_intentional_Nozzle_vs_Tip_InnerBore": {
+        "status": "OVERLAP",
+        "dist_mm": 0.0,
+        "overlap_pairs": 416,
+        "contained": false
+      },
+      "2_Nozzle_vs_Tip_CoreExterior": {
+        "status": "SEPARATED",
+        "dist_mm": 0.4495,
+        "d_vf_mm": 0.4495,
+        "cand_pairs": 71343,
+        "overlap_pairs": 0,
+        "contained": false,
+        "pt_a_world_mm": [
+          7.536,
+          -0.938,
+          33.586
+        ],
+        "pt_b_world_mm": [
+          7.448,
+          -0.976,
+          34.025
+        ]
+      },
+      "3_Nozzle_vs_Tip_Bell": {
+        "status": "SEPARATED",
+        "dist_mm": 2.2715,
+        "d_vf_mm": 2.272,
+        "cand_pairs": 230477,
+        "overlap_pairs": 0,
+        "contained": false,
+        "pt_a_world_mm": [
+          8.947,
+          0.121,
+          33.629
+        ],
+        "pt_b_world_mm": [
+          8.4,
+          0.585,
+          35.784
+        ]
+      },
+      "overlap_triangle_zones": [
+        "inner_bore"
+      ],
+      "overlap_tip_s_range_mm": [
+        1.4,
+        3.65
+      ],
+      "overlap_tip_r_range_mm": [
+        2.05,
+        2.55
+      ],
+      "confined_strictly_to_intended_bore_clamp": true
+    },
+    "L": {
+      "side": "L",
+      "full_Nozzle_vs_Tip": {
+        "status": "OVERLAP",
+        "dist_mm": 0.0,
+        "overlap_pairs": 421,
+        "contained": false
+      },
+      "1_intentional_Nozzle_vs_Tip_InnerBore": {
+        "status": "OVERLAP",
+        "dist_mm": 0.0,
+        "overlap_pairs": 421,
+        "contained": false
+      },
+      "2_Nozzle_vs_Tip_CoreExterior": {
+        "status": "SEPARATED",
+        "dist_mm": 0.4495,
+        "d_vf_mm": 0.4495,
+        "cand_pairs": 71352,
+        "overlap_pairs": 0,
+        "contained": false,
+        "pt_a_world_mm": [
+          -7.592,
+          -0.28,
+          33.582
+        ],
+        "pt_b_world_mm": [
+          -7.484,
+          -0.188,
+          34.009
+        ]
+      },
+      "3_Nozzle_vs_Tip_Bell": {
+        "status": "SEPARATED",
+        "dist_mm": 2.2715,
+        "d_vf_mm": 2.272,
+        "cand_pairs": 230416,
+        "overlap_pairs": 0,
+        "contained": false,
+        "pt_a_world_mm": [
+          -8.947,
+          0.121,
+          33.629
+        ],
+        "pt_b_world_mm": [
+          -8.4,
+          0.585,
+          35.784
+        ]
+      },
+      "overlap_triangle_zones": [
+        "inner_bore"
+      ],
+      "overlap_tip_s_range_mm": [
+        1.4,
+        3.65
+      ],
+      "overlap_tip_r_range_mm": [
+        2.05,
+        2.55
+      ],
+      "confined_strictly_to_intended_bore_clamp": true
+    }
+  },
+  "audit_C_static_case_0deg": {
+    "R_Body": {
+      "NOVA_Case_Base": {
+        "status": "SEPARATED",
+        "dist_mm": 3.6424,
+        "d_vf_mm": 3.6424,
+        "cand_pairs": 4553,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "Base_HingeBoss": {
+        "status": "SEPARATED",
+        "dist_mm": 4.0572,
+        "d_vf_mm": 4.0719,
+        "cand_pairs": 2935,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Lid_Liner": {
+        "status": "SEPARATED",
+        "dist_mm": 1.9864,
+        "d_vf_mm": 1.9864,
+        "cand_pairs": 6115,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Lid": {
+        "status": "SEPARATED",
+        "dist_mm": 2.6471,
+        "d_vf_mm": 2.6471,
+        "cand_pairs": 4030,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Hinge_Base": {
+        "status": "SEPARATED",
+        "dist_mm": 5.5967,
+        "d_vf_mm": 5.5967,
+        "cand_pairs": 7414,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Hinge_Lid": {
+        "status": "SEPARATED",
+        "dist_mm": 4.8142,
+        "d_vf_mm": 4.8142,
+        "cand_pairs": 528,
+        "overlap_pairs": 0,
+        "contained": false
+      }
+    },
+    "R_Nozzle": {
+      "NOVA_Case_Base": {
+        "status": "SEPARATED",
+        "dist_mm": 8.6026,
+        "d_vf_mm": 8.6026,
+        "cand_pairs": 12248,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "Base_HingeBoss": {
+        "status": "SEPARATED",
+        "dist_mm": 8.9165,
+        "d_vf_mm": 8.9171,
+        "cand_pairs": 5447,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Lid_Liner": {
+        "status": "SEPARATED",
+        "dist_mm": 7.4908,
+        "d_vf_mm": 7.4908,
+        "cand_pairs": 11878,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Lid": {
+        "status": "SEPARATED",
+        "dist_mm": 8.1414,
+        "d_vf_mm": 8.1414,
+        "cand_pairs": 6464,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Hinge_Base": {
+        "status": "SEPARATED",
+        "dist_mm": 10.46,
+        "d_vf_mm": 10.46,
+        "cand_pairs": 14654,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Hinge_Lid": {
+        "status": "SEPARATED",
+        "dist_mm": 9.9415,
+        "d_vf_mm": 9.9415,
+        "cand_pairs": 14097,
+        "overlap_pairs": 0,
+        "contained": false
+      }
+    },
+    "R_Tip": {
+      "NOVA_Case_Base": {
+        "status": "SEPARATED",
+        "dist_mm": 5.4342,
+        "d_vf_mm": 5.4351,
+        "cand_pairs": 6113,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "Base_HingeBoss": {
+        "status": "SEPARATED",
+        "dist_mm": 5.9749,
+        "d_vf_mm": 5.9752,
+        "cand_pairs": 3136,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Lid_Liner": {
+        "status": "SEPARATED",
+        "dist_mm": 4.326,
+        "d_vf_mm": 4.326,
+        "cand_pairs": 6982,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Lid": {
+        "status": "SEPARATED",
+        "dist_mm": 4.9767,
+        "d_vf_mm": 4.9767,
+        "cand_pairs": 3577,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Hinge_Base": {
+        "status": "SEPARATED",
+        "dist_mm": 7.6114,
+        "d_vf_mm": 7.6114,
+        "cand_pairs": 17473,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Hinge_Lid": {
+        "status": "SEPARATED",
+        "dist_mm": 7.2227,
+        "d_vf_mm": 7.2227,
+        "cand_pairs": 17499,
+        "overlap_pairs": 0,
+        "contained": false
+      }
+    },
+    "L_Body": {
+      "NOVA_Case_Base": {
+        "status": "SEPARATED",
+        "dist_mm": 3.6424,
+        "d_vf_mm": 3.6424,
+        "cand_pairs": 4569,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "Base_HingeBoss": {
+        "status": "SEPARATED",
+        "dist_mm": 4.0572,
+        "d_vf_mm": 4.0719,
+        "cand_pairs": 2907,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Lid_Liner": {
+        "status": "SEPARATED",
+        "dist_mm": 1.9864,
+        "d_vf_mm": 1.9864,
+        "cand_pairs": 6124,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Lid": {
+        "status": "SEPARATED",
+        "dist_mm": 2.6471,
+        "d_vf_mm": 2.6471,
+        "cand_pairs": 4028,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Hinge_Base": {
+        "status": "SEPARATED",
+        "dist_mm": 5.5967,
+        "d_vf_mm": 5.5967,
+        "cand_pairs": 7209,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Hinge_Lid": {
+        "status": "SEPARATED",
+        "dist_mm": 4.8142,
+        "d_vf_mm": 4.8142,
+        "cand_pairs": 575,
+        "overlap_pairs": 0,
+        "contained": false
+      }
+    },
+    "L_Nozzle": {
+      "NOVA_Case_Base": {
+        "status": "SEPARATED",
+        "dist_mm": 8.6026,
+        "d_vf_mm": 8.6026,
+        "cand_pairs": 12165,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "Base_HingeBoss": {
+        "status": "SEPARATED",
+        "dist_mm": 8.9165,
+        "d_vf_mm": 8.9171,
+        "cand_pairs": 5348,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Lid_Liner": {
+        "status": "SEPARATED",
+        "dist_mm": 7.4908,
+        "d_vf_mm": 7.4908,
+        "cand_pairs": 12082,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Lid": {
+        "status": "SEPARATED",
+        "dist_mm": 8.1414,
+        "d_vf_mm": 8.1414,
+        "cand_pairs": 6483,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Hinge_Base": {
+        "status": "SEPARATED",
+        "dist_mm": 10.46,
+        "d_vf_mm": 10.46,
+        "cand_pairs": 14649,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Hinge_Lid": {
+        "status": "SEPARATED",
+        "dist_mm": 9.9415,
+        "d_vf_mm": 9.9415,
+        "cand_pairs": 14525,
+        "overlap_pairs": 0,
+        "contained": false
+      }
+    },
+    "L_Tip": {
+      "NOVA_Case_Base": {
+        "status": "SEPARATED",
+        "dist_mm": 5.4342,
+        "d_vf_mm": 5.4351,
+        "cand_pairs": 6044,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "Base_HingeBoss": {
+        "status": "SEPARATED",
+        "dist_mm": 5.9749,
+        "d_vf_mm": 5.9752,
+        "cand_pairs": 3128,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Lid_Liner": {
+        "status": "SEPARATED",
+        "dist_mm": 4.326,
+        "d_vf_mm": 4.326,
+        "cand_pairs": 7017,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Lid": {
+        "status": "SEPARATED",
+        "dist_mm": 4.9767,
+        "d_vf_mm": 4.9767,
+        "cand_pairs": 3614,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Hinge_Base": {
+        "status": "SEPARATED",
+        "dist_mm": 7.6114,
+        "d_vf_mm": 7.6114,
+        "cand_pairs": 17505,
+        "overlap_pairs": 0,
+        "contained": false
+      },
+      "NOVA_Case_Hinge_Lid": {
+        "status": "SEPARATED",
+        "dist_mm": 7.2227,
+        "d_vf_mm": 7.2227,
+        "cand_pairs": 17641,
+        "overlap_pairs": 0,
+        "contained": false
+      }
+    }
+  },
+  "audit_D_kinematics_0_to_minus95": {
+    "NOVA_Case_Lid <-> R_Body": {
+      "r_axis_mm": 29.7528,
+      "eps_chord_tot_mm": 0.1223,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 2.6471,
+      "min_dist_eff_mm": 2.5248,
+      "min_dist_angle_deg": 0.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Lid <-> R_Nozzle": {
+      "r_axis_mm": 29.7528,
+      "eps_chord_tot_mm": 0.1003,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 8.0312,
+      "min_dist_eff_mm": 7.9309,
+      "min_dist_angle_deg": -5.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Lid <-> R_Tip": {
+      "r_axis_mm": 29.7528,
+      "eps_chord_tot_mm": 0.1041,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 4.8725,
+      "min_dist_eff_mm": 4.7684,
+      "min_dist_angle_deg": -5.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Lid <-> L_Body": {
+      "r_axis_mm": 29.7528,
+      "eps_chord_tot_mm": 0.1223,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 2.6471,
+      "min_dist_eff_mm": 2.5248,
+      "min_dist_angle_deg": 0.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Lid <-> L_Nozzle": {
+      "r_axis_mm": 29.7528,
+      "eps_chord_tot_mm": 0.1003,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 8.0312,
+      "min_dist_eff_mm": 7.9309,
+      "min_dist_angle_deg": -5.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Lid <-> L_Tip": {
+      "r_axis_mm": 29.7528,
+      "eps_chord_tot_mm": 0.1041,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 4.8725,
+      "min_dist_eff_mm": 4.7684,
+      "min_dist_angle_deg": -5.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Lid_Liner <-> R_Body": {
+      "r_axis_mm": 27.715,
+      "eps_chord_tot_mm": 0.1223,
+      "angles_tested": 24,
+      "intervals_total": 23,
+      "min_dist_mm": 1.9864,
+      "min_dist_eff_mm": 1.8641,
+      "min_dist_angle_deg": 0.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Lid_Liner <-> R_Nozzle": {
+      "r_axis_mm": 27.715,
+      "eps_chord_tot_mm": 0.1003,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 7.3607,
+      "min_dist_eff_mm": 7.2604,
+      "min_dist_angle_deg": -5.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Lid_Liner <-> R_Tip": {
+      "r_axis_mm": 27.715,
+      "eps_chord_tot_mm": 0.1041,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 4.1985,
+      "min_dist_eff_mm": 4.0944,
+      "min_dist_angle_deg": -5.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Lid_Liner <-> L_Body": {
+      "r_axis_mm": 27.715,
+      "eps_chord_tot_mm": 0.1223,
+      "angles_tested": 24,
+      "intervals_total": 23,
+      "min_dist_mm": 1.9864,
+      "min_dist_eff_mm": 1.8641,
+      "min_dist_angle_deg": 0.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Lid_Liner <-> L_Nozzle": {
+      "r_axis_mm": 27.715,
+      "eps_chord_tot_mm": 0.1003,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 7.3607,
+      "min_dist_eff_mm": 7.2604,
+      "min_dist_angle_deg": -5.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Lid_Liner <-> L_Tip": {
+      "r_axis_mm": 27.715,
+      "eps_chord_tot_mm": 0.1041,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 4.1985,
+      "min_dist_eff_mm": 4.0944,
+      "min_dist_angle_deg": -5.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Hinge_Lid <-> R_Body": {
+      "r_axis_mm": 2.6239,
+      "eps_chord_tot_mm": 0.04,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 4.8142,
+      "min_dist_eff_mm": 4.7742,
+      "min_dist_angle_deg": 0.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Hinge_Lid <-> R_Nozzle": {
+      "r_axis_mm": 2.6239,
+      "eps_chord_tot_mm": 0.018,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 9.9415,
+      "min_dist_eff_mm": 9.9235,
+      "min_dist_angle_deg": 0.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Hinge_Lid <-> R_Tip": {
+      "r_axis_mm": 2.6239,
+      "eps_chord_tot_mm": 0.0218,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 7.2227,
+      "min_dist_eff_mm": 7.2009,
+      "min_dist_angle_deg": 0.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Hinge_Lid <-> L_Body": {
+      "r_axis_mm": 2.6239,
+      "eps_chord_tot_mm": 0.04,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 4.8142,
+      "min_dist_eff_mm": 4.7742,
+      "min_dist_angle_deg": 0.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Hinge_Lid <-> L_Nozzle": {
+      "r_axis_mm": 2.6239,
+      "eps_chord_tot_mm": 0.018,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 9.9415,
+      "min_dist_eff_mm": 9.9235,
+      "min_dist_angle_deg": 0.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    },
+    "NOVA_Case_Hinge_Lid <-> L_Tip": {
+      "r_axis_mm": 2.6239,
+      "eps_chord_tot_mm": 0.0218,
+      "angles_tested": 20,
+      "intervals_total": 19,
+      "min_dist_mm": 7.2227,
+      "min_dist_eff_mm": 7.2009,
+      "min_dist_angle_deg": 0.0,
+      "collision_count": 0,
+      "uncertified_eff_count": 0,
+      "status": "VALID\u00c9 TECHNIQUEMENT"
+    }
+  },
+  "audit_E_vertical_extraction": {
+    "axis": "+Z_world",
+    "lid_angle_deg": -95.0,
+    "dz_range_mm": [
+      0.0,
+      45.0
+    ],
+    "positions_tested": 24,
+    "intervals_total": 23,
+    "min_dist_mm": 3.6424,
+    "min_dist_at_dz_mm": 0.0,
+    "collision_count": 0,
+    "uncertified_count": 0,
+    "cleared_above_base_and_front_of_lid_at_45mm": true,
+    "status": "VALID\u00c9 TECHNIQUEMENT"
+  },
+  "audit_F_symmetry_L_vs_R": {
+    "NOVA_Earbud_L_Body <-> NOVA_Earbud_R_Body": {
+      "bbox_mirror_err_mm": 0.0,
+      "surface_hausdorff_mirror_err_mm": 0.0,
+      "volume_diff_mm3": 0.0036,
+      "vert_count_equal": true,
+      "face_count_equal": true,
+      "both_scale_unit_pos_det": true
+    },
+    "NOVA_Earbud_L_Nozzle <-> NOVA_Earbud_R_Nozzle": {
+      "bbox_mirror_err_mm": 0.0,
+      "surface_hausdorff_mirror_err_mm": 0.0,
+      "volume_diff_mm3": 0.0,
+      "vert_count_equal": true,
+      "face_count_equal": true,
+      "both_scale_unit_pos_det": true
+    },
+    "NOVA_Earbud_L_Tip <-> NOVA_Earbud_R_Tip": {
+      "bbox_mirror_err_mm": 0.0,
+      "surface_hausdorff_mirror_err_mm": 0.0,
+      "volume_diff_mm3": 0.0,
+      "vert_count_equal": true,
+      "face_count_equal": true,
+      "both_scale_unit_pos_det": true
+    }
+  },
+  "environment": {
+    "blender_version": "5.1.0",
+    "python_version": "3.13.9",
+    "render_device": "METAL (Apple M1 (GPU - 7 cores))",
+    "output_blend": "/Users/mac/Projects/motion_design/Motion Design Lab/Projects/NOVA_ONE/Greybox_v006_A2_Sculptural_Study/Blender/NOVA_ONE_v006_Variant_B.blend",
+    "rendered_views": [
+      "01_three_quarter_ext.png",
+      "02_ortho_front.png",
+      "03_ortho_profile.png",
+      "04_ortho_rear.png",
+      "05_ortho_top.png",
+      "06_ortho_bottom.png",
+      "07_closeup_head_stem.png",
+      "08_closeup_double_facet.png",
+      "09_closeup_nozzle.png",
+      "10_closeup_microvent.png",
+      "12_wireframe.png",
+      "11_section_tip_free.png"
+    ],
+    "timings_s": {
+      "load": 0.007,
+      "build": 0.053,
+      "save": 0.027,
+      "audit": 78.486,
+      "render": 16.917,
+      "total": 95.491
+    },
+    "peak_rss_mb": 663.22
+  }
+}
